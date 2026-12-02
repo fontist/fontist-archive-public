@@ -31,7 +31,7 @@ SRC="$1"
 # Fail loudly on a missing or wrong-shaped source. Every artifact below is
 # required; treating any of them as optional is what let an empty archive
 # ship to production unnoticed.
-for required in coverage details woff metadata fonts.json; do
+for required in coverage details woff metadata weights fonts.json; do
   if [ ! -e "$SRC/$required" ]; then
     echo "error: $SRC/$required not found — is '$SRC' a fontist-archive-private checkout?" >&2
     exit 1
@@ -75,6 +75,13 @@ rm -rf metadata
 mkdir -p metadata
 cp -r "$SRC/metadata/." metadata/
 
+echo "Syncing weights (per-formula OS/2 dataset, ALL including macos/)..."
+# Weight integers are facts read from the fonts themselves, not licensed
+# content — macOS faces are included, same reasoning as metadata/.
+rm -rf weights
+mkdir -p weights
+cp -r "$SRC/weights/." weights/
+
 echo "Syncing registry (fonts.json — the family index)..."
 # font-metadata.json (the per-face aggregate) is intentionally NOT published:
 # the per-style metadata/ files above are the per-face source of truth now, so
@@ -87,3 +94,4 @@ printf "  coverage: %s files\n" "$(find coverage -name '*.json' 2>/dev/null | wc
 printf "  details:  %s files\n" "$(find details -name '*.json' 2>/dev/null | wc -l | tr -d ' ')"
 printf "  woff:     %s files\n" "$(find woff -name '*.woff' 2>/dev/null | wc -l | tr -d ' ')"
 printf "  metadata: %s files\n" "$(find metadata -name '*.json' 2>/dev/null | wc -l | tr -d ' ')"
+printf "  weights:  %s files\n" "$(find weights -name '*.json' 2>/dev/null | wc -l | tr -d ' ')"
