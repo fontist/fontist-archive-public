@@ -33,6 +33,9 @@ woff/{formula_slug}/{PSName}.woff2     WOFF specimens (open-license ONLY)
 fonts.json                              Font registry (canonical name → formula slugs)
 font-metadata.json                      Per-face metadata (weight, style, etc.)
 
+weights/{formula_slug}.json             Per-face OS/2.usWeightClass dataset (ALL fonts)
+  keyed by post_script_name + font_file — consumed by formulas-repo weight sync
+
 unicode/                                ucode Unicode-only artifacts
   block-feed/                           compact per-block feed (consumed by fontist.org)
     unicode-blocks.json

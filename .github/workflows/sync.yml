@@ -1,8 +1,9 @@
 name: sync
 
 # Publishes the redistributable slice of fontist-archive-private into THIS
-# repo's main branch: coverage/, details/, woff/, per-style metadata/ + the
-# fonts.json family registry. jsDelivr serves them and the site pins by SHA.
+# repo's main branch: coverage/, details/, woff/, per-style metadata/, the
+# per-formula weights/ dataset + the fonts.json family registry. jsDelivr
+# serves them and the site pins by SHA.
 #
 # Layout follows coverage-architecture.md / TODO.archives/16:
 #   woff/{formula_slug}/{PSName}.woff   (per-face, open-license only)
@@ -15,8 +16,9 @@ on:
   repository_dispatch:
     types: [sync]
   # Auto-run when sync LOGIC lands on main (a merged PR). Path-filtered to code
-  # ONLY: the sync's own commits (coverage/, woff/, metadata/, fonts.json,
-  # .last-synced-sha) never touch these paths, so it cannot self-trigger a loop.
+  # ONLY: the sync's own commits (coverage/, woff/, metadata/, weights/,
+  # fonts.json, .last-synced-sha) never touch these paths, so it cannot
+  # self-trigger a loop.
   push:
     branches: [main]
     paths:
@@ -73,11 +75,12 @@ jobs:
           fi
 
       # Sparse-checkout omits raw/ (4.0 GB of the private repo's 6.1 GB) — the
-      # sync only publishes coverage/, details/, woff/ and metadata/. Cone mode
-      # still includes top-level files, so fonts.json comes along; the aggregate
-      # font-metadata.json is intentionally NOT published (per-style metadata/
-      # replaced it). actions/checkout handles auth and token masking; do not
-      # replace this with a hand-rolled clone embedding a token in the URL.
+      # sync only publishes coverage/, details/, woff/, metadata/ and weights/.
+      # Cone mode still includes top-level files, so fonts.json comes along;
+      # the aggregate font-metadata.json is intentionally NOT published
+      # (per-style metadata/ replaced it). actions/checkout handles auth and
+      # token masking; do not replace this with a hand-rolled clone embedding
+      # a token in the URL.
       - name: Check out fontist-archive-private
         if: steps.changed.outputs.run == 'true'
         uses: actions/checkout@v4
@@ -91,6 +94,7 @@ jobs:
             details
             woff
             metadata
+            weights
 
       - name: Sync from private repo
         if: steps.changed.outputs.run == 'true'
