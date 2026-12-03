@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/4851e9eed33a8c1b7a3a8c6a92e8c5c13e5013bc.zip"
       ],
       "sha256": "0dbade4635ff7c6a8c5f7846ac620832c5e03d86b24cf776deaf084603872767",
-      "file_size": 36301
+      "file_size": 36301,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Diwan Kufi PUA",
               "post_script_name": ".DiwanKufiPUA",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Diwan Kufi Regular",
               "post_script_name": "DiwanKufi",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

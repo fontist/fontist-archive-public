@@ -1,0 +1,177 @@
+{
+  "slug": "windows/devanagari_supplemental_fonts",
+  "name": "Devanagari Supplemental Fonts",
+  "description": "Devanagari Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "devanagari_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Deva~~~und-DEVA~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Aparajita",
+      "styles": [
+        {
+          "family_name": "Aparajita",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Aparaj.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Aparajita",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Aparaji.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Aparajita",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Aparajb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Aparajita",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Aparajbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kokila",
+      "styles": [
+        {
+          "family_name": "Kokila",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Kokila.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Kokila",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Kokilai.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Kokila",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Kokilab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Kokila",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Kokilabi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mangal",
+      "styles": [
+        {
+          "family_name": "Mangal",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mangal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Mangal",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "MangalB.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sanskrit Text",
+      "styles": [
+        {
+          "family_name": "Sanskrit Text",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Sanskr.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Utsaah",
+      "styles": [
+        {
+          "family_name": "Utsaah",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Utsaah.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Utsaah",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Utsaahi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Utsaah",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Utsaahb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Utsaah",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Utsaahbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T08:47:11Z",
+  "generated_at": "2026-12-01T08:35:01Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-qfptht/extracted/archive/AssetData/PTSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-zi6sjx/extracted/archive/AssetData/PTSans.ttc",
     "source_sha256": "e1202b797604a25ba1729c2f9e852abd4049e8957a2c77923c496001afe3a839",
     "source_format": "ttc",
-    "font_index": 6,
+    "font_index": 2,
     "num_fonts_in_source": 8,
-    "family_name": "PT Sans",
-    "subfamily_name": "Bold Italic",
-    "full_name": "PT Sans Bold Italic",
-    "postscript_name": "PTSans-BoldItalic",
+    "family_name": "PT Sans Narrow",
+    "subfamily_name": "Bold",
+    "full_name": "PT Sans Narrow Bold",
+    "postscript_name": "PTSans-NarrowBold",
     "version": "10.0d1e1",
     "font_revision": 2.0019989013671875,
     "weight_class": 700,
-    "width_class": 5,
-    "italic": true,
+    "width_class": 3,
+    "italic": null,
     "bold": true,
-    "panose": "2 11 7 3 2 2 3 9 2 4",
+    "panose": "2 11 7 6 2 2 3 2 2 4",
     "total_codepoints": 693,
-    "total_glyphs": 719,
+    "total_glyphs": 718,
     "cmap_subtables": [
       4,
       6
@@ -386,9 +386,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:47:11Z"
+    "generated_at": "2026-12-01T08:35:01Z"
   },
   "totals": {
     "assigned_codepoints_total": 8588,

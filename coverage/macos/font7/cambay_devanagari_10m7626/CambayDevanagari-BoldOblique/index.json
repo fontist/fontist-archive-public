@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T09:32:15Z",
+  "generated_at": "2026-12-01T09:16:32Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-85266-m0ecfk/extracted/archive/AssetData/CambayDevanagari.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-81729-syimwo/extracted/archive/AssetData/CambayDevanagari.ttc",
     "source_sha256": "a61429e740a07dd16da3ac359898650f83bc937bf7f1c9af5d8ccdb8edd2ed57",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 4,
     "family_name": "Cambay Devanagari",
-    "subfamily_name": "Regular",
-    "full_name": "Cambay Devanagari Regular",
-    "postscript_name": "CambayDevanagari-Regular",
+    "subfamily_name": "Bold Italic",
+    "full_name": "Cambay Devanagari Bold Oblique",
+    "postscript_name": "CambayDevanagari-BoldOblique",
     "version": "20.0d1e2 (1.180)",
-    "font_revision": 1.17999267578125,
-    "weight_class": 400,
+    "font_revision": 1.0049896240234375,
+    "weight_class": 700,
     "width_class": 5,
-    "italic": null,
-    "bold": null,
-    "panose": "0 0 5 0 0 0 0 0 0 0",
+    "italic": true,
+    "bold": true,
+    "panose": "0 0 8 0 0 0 0 0 0 0",
     "total_codepoints": 490,
-    "total_glyphs": 930,
+    "total_glyphs": 933,
     "cmap_subtables": [
       4
     ],
@@ -221,9 +221,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:32:15Z"
+    "generated_at": "2026-12-01T09:16:32Z"
   },
   "totals": {
     "assigned_codepoints_total": 1682,

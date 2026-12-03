@@ -14,7 +14,8 @@
         "https://github.com/stipub/stixfonts/raw/v2.13b171/zipfiles/static_otf.zip"
       ],
       "sha256": "b5ec34636e117ec97e71e6b89ad2718618184329bbb3d3be5d1e3b0f8ed52789",
-      "file_size": 2151632
+      "file_size": 2151632,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoMath-Regular.otf"
+          "font": "STIXTwoMath-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -44,7 +48,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-Bold.otf"
+          "font": "STIXTwoText-Bold.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "STIX Two Text",
@@ -54,7 +61,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-BoldItalic.otf"
+          "font": "STIXTwoText-BoldItalic.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "STIX Two Text",
@@ -64,7 +74,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-Italic.otf"
+          "font": "STIXTwoText-Italic.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "STIX Two Text",
@@ -74,7 +87,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-Regular.otf"
+          "font": "STIXTwoText-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -89,7 +105,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-MediumItalic.otf"
+          "font": "STIXTwoText-MediumItalic.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "STIX Two Text Medium",
@@ -99,7 +118,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-Medium.otf"
+          "font": "STIXTwoText-Medium.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -114,7 +136,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-SemiBoldItalic.otf"
+          "font": "STIXTwoText-SemiBoldItalic.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "STIX Two Text SemiBold",
@@ -124,7 +149,10 @@
           "version": "2.13 b171",
           "copyright": "Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)",
           "description": "The Scientific and Technical Information eXchange (STIX) fonts are intended to satisfy the demanding needs of authors, publishers, printers, and others working in the scientific, medical, and technical fields. They combine a comprehensive Unicode-based collection of mathematical symbols and alphabets with a set of text faces suitable for professional publishing. The fonts are available royalty-free under the SIL Open Font License.",
-          "font": "STIXTwoText-SemiBold.otf"
+          "font": "STIXTwoText-SemiBold.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

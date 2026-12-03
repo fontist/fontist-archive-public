@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/e7c9fcae6370ac7888989d835827600e106a597a.zip"
       ],
       "sha256": "62196d7ee57f313ad8673a2be9abe4a3d06389f0772eed9c02efc8b04db04a22",
-      "file_size": 4829516
+      "file_size": 4829516,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "SIL-Hei-Med-Jian",
           "version": "13.0d1e4",
           "copyright": "�Copyright Shanghai Ikarus Ltd. 1993 1994 1995",
-          "font": "Hei.ttf"
+          "font": "Hei.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

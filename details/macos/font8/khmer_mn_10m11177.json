@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/6afbfff68c71993004c4b831c8cdbba941a78e84.zip"
       ],
       "sha256": "62bab74307c37aa7e101fe48561972bebea5fc3bf70073809294428b7d729982",
-      "file_size": 150961
+      "file_size": 150961,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Khmer MN Bold",
               "post_script_name": "KhmerMN-Bold",
               "version": "14.0d1e1",
-              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Khmer MN",
@@ -38,7 +42,10 @@
               "full_name": "Khmer MN",
               "post_script_name": "KhmerMN",
               "version": "14.0d1e1",
-              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

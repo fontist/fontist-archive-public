@@ -1,0 +1,40 @@
+{
+  "slug": "windows/malayalam_supplemental_fonts",
+  "name": "Malayalam Supplemental Fonts",
+  "description": "Malayalam Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "malayalam_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Mlym~~~und-MLYM~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Kartika",
+      "styles": [
+        {
+          "family_name": "Kartika",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Kartika.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Kartika",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Kartikab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

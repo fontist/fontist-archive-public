@@ -13,7 +13,8 @@
         "https://web.archive.org/web/20231205123750/https://www.tiro.com/syllabics/resources/compiled_data_sources/Fonts/Euphemia/%202.6.6%20Euphemia%20UCAS.zip"
       ],
       "sha256": "3a8a7181faf1a50e4cab35ad128ff11df7980c45e9c57e1f190f4355433b59f7",
-      "file_size": 273720
+      "file_size": 273720,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "version": "2.660 2004",
           "copyright": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
           "description": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
-          "font": "Euphemia UCAS Italic 2.6.6.ttf"
+          "font": "Euphemia UCAS Italic 2.6.6.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Euphemia UCAS",
@@ -38,7 +42,10 @@
           "version": "2.660 2004",
           "copyright": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
           "description": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
-          "font": "Euphemia UCAS Regular 2.6.6.ttf"
+          "font": "Euphemia UCAS Regular 2.6.6.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Euphemia UCAS",
@@ -48,7 +55,10 @@
           "version": "2.660 2005",
           "copyright": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
           "description": "Copyright (c) 2004 by Tiro Typeworks. All rights reserved.",
-          "font": "Euphemia UCAS Bold 2.6.6.ttf"
+          "font": "Euphemia UCAS Bold 2.6.6.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

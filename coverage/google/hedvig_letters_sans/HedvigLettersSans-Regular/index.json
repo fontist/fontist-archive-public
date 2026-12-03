@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:22:45Z",
+  "generated_at": "2026-12-02T08:19:59Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/tmp/fa-20260722-7613-21800a/CHy_V_PfGVjobSBkihHWDT98RVp37w8jQJ1N3Twgi1w.ttf",
-    "source_sha256": "aee76d185bd3401cf2a22530838ce01595d1c7a44170939ea625526a7aec355c",
+    "source_file": "/tmp/fa-20261202-5456-jkoh6t/CHy_V_PfGVjobSBkihHWDT98RVp37w8jQJ1N3Twgi1w.ttf",
+    "source_sha256": "22d30e993ce491db878f4f2a12c9f1f13ff485c72853e1e222245c7e1181dd03",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Hedvig Letters Sans Regular",
     "postscript_name": "HedvigLettersSans-Regular",
-    "version": "Version 1.000; ttfautohint (v1.8.4.7-5d5b)",
-    "font_revision": 1.0,
+    "version": "Version 1.001; ttfautohint (v1.8.4.16-eb64)",
+    "font_revision": 1.001007080078125,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 414,
-    "total_glyphs": 457,
+    "total_codepoints": 416,
+    "total_glyphs": 459,
     "cmap_subtables": [
       4
     ],
@@ -149,6 +149,10 @@
         "last_cp": 8230
       },
       {
+        "first_cp": 8232,
+        "last_cp": 8233
+      },
+      {
         "first_cp": 8240,
         "last_cp": 8240
       },
@@ -241,13 +245,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:22:45Z"
+    "generated_at": "2026-12-02T08:19:59Z"
   },
   "totals": {
     "assigned_codepoints_total": 1991,
-    "covered_codepoints_total": 414,
+    "covered_codepoints_total": 416,
     "blocks_touched": 16,
     "blocks_complete": 0,
     "blocks_partial": 16,
@@ -259,8 +263,8 @@
       "plane": 0,
       "blocks_total": 16,
       "assigned_total": 1991,
-      "covered_total": 414,
-      "coverage_percent": 20.79
+      "covered_total": 416,
+      "coverage_percent": 20.89
     }
   ],
   "block_summaries": [
@@ -1063,9 +1067,9 @@
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 16,
-      "missing_count": 95,
-      "coverage_percent": 14.41,
+      "covered_count": 18,
+      "missing_count": 93,
+      "coverage_percent": 16.22,
       "status": "PARTIAL",
       "missing_codepoints": [
         8192,
@@ -1096,8 +1100,6 @@
         8228,
         8229,
         8231,
-        8232,
-        8233,
         8234,
         8235,
         8236,
@@ -2090,8 +2092,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 149,
-      "coverage_percent": 1.63,
+      "covered_total": 151,
+      "coverage_percent": 1.66,
       "status": "PARTIAL"
     }
   ]

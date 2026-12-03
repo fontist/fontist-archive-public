@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/0a033c92191251b0228b8f37c92b40760228bb32.zip"
       ],
       "sha256": "985ae750ac828a9c6e316356154b353a3f361b17a4dea4d7bb2d5bb56f5e4f3c",
-      "file_size": 117032
+      "file_size": 117032,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Kannada Sangam MN Bold",
               "post_script_name": "KannadaSangamMN-Bold",
               "version": "14.0d2e4",
-              "copyright": "Copyright (c) 2009 by Muthu Nedumaran. All rights reserved."
+              "copyright": "Copyright (c) 2009 by Muthu Nedumaran. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Kannada Sangam MN",
@@ -38,7 +42,10 @@
               "full_name": "Kannada Sangam MN",
               "post_script_name": "KannadaSangamMN",
               "version": "14.0d2e4",
-              "copyright": "Copyright (c) 2009 by Muthu Nedumaran. All rights reserved."
+              "copyright": "Copyright (c) 2009 by Muthu Nedumaran. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

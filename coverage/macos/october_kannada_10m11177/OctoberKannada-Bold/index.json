@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-07-24T10:52:06Z",
+  "generated_at": "2026-12-01T10:31:41Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4885-cgtlgb/extracted/archive/AssetData/OctoberKannada.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-95021-ioam5e/extracted/archive/AssetData/OctoberKannada.ttc",
     "source_sha256": "e3698aa1698ea25ffc1e1467c3a20632a0428ec2274e52bbabc38dd6952b8075",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 9,
     "family_name": "October Kannada",
-    "subfamily_name": "Regular",
-    "full_name": "October Kannada Regular",
-    "postscript_name": "OctoberKannada-Regular",
+    "subfamily_name": "Bold",
+    "full_name": "October Kannada Bold",
+    "postscript_name": "OctoberKannada-Bold",
     "version": "18.0d1e2",
     "font_revision": 1.0070037841796875,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
+    "bold": true,
     "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 1176,
     "total_glyphs": 2220,
@@ -814,9 +814,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:52:06Z"
+    "generated_at": "2026-12-01T10:31:41Z"
   },
   "totals": {
     "assigned_codepoints_total": 11443,

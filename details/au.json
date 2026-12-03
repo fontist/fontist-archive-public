@@ -13,7 +13,8 @@
         "https://web.archive.org/web/20260506003427/https://medarbejdere.au.dk/fileadmin/www.designmanual.au.dk/hent_filer/hent_skrifttyper/fonte.zip"
       ],
       "sha256": "474fd713f50b289d3db1bc68ddd472fe8d3a3886b65213729843fe936385a912",
-      "file_size": 175497
+      "file_size": 175497,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2015 by Aarhus University. All rights reserved.",
           "description": "AU Logo contains logo, seal and other trademarks of Aarhus University",
-          "font": "AULogoBold.ttf"
+          "font": "AULogoBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "AU Logo",
@@ -38,7 +42,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2015 by Aarhus University. All rights reserved.",
           "description": "AU Logo contains logo, seal and other trademarks of Aarhus University",
-          "font": "AULogoReg.ttf"
+          "font": "AULogoReg.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -52,7 +59,10 @@
           "post_script_name": "AUPassata-Bold",
           "version": "1.002",
           "copyright": "Copyright (c) 2008 by 1508 A/S. All rights reserved.",
-          "font": "AUPassata_Bold.ttf"
+          "font": "AUPassata_Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "AU Passata",
@@ -61,7 +71,10 @@
           "post_script_name": "AUPassata-Regular",
           "version": "1.002",
           "copyright": "Copyright (c) 2008 by 1508 A/S. All rights reserved.",
-          "font": "AUPassata_Rg.ttf"
+          "font": "AUPassata_Rg.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -75,7 +88,10 @@
           "post_script_name": "AUPassataLight-Regular",
           "version": "1.002",
           "copyright": "Copyright (c) 2008 by 1508 A/S. All rights reserved.",
-          "font": "AUPassata_Light.ttf"
+          "font": "AUPassata_Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -89,7 +105,10 @@
           "post_script_name": "AUPeto-Regular",
           "version": "1.000",
           "copyright": "Copyright (c) 2008 by 1508 A/S. All rights reserved.",
-          "font": "AU_Peto.ttf"
+          "font": "AU_Peto.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

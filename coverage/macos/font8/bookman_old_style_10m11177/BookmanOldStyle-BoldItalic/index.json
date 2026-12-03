@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:04:43Z",
+  "generated_at": "2026-12-01T09:48:07Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-29351-j04w3e/extracted/archive/AssetData/BookmanOldStyle.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-25305-pximr4/extracted/archive/AssetData/BookmanOldStyle.ttc",
     "source_sha256": "521f3b66da74908cb4c579a984009612ce9bec2f3b8569ff875793f300a45c52",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 3,
     "num_fonts_in_source": 4,
     "family_name": "Bookman Old Style",
-    "subfamily_name": "Bold",
-    "full_name": "Bookman Old Style Bold",
-    "postscript_name": "BookmanOldStyle-Bold",
+    "subfamily_name": "Bold Italic",
+    "full_name": "Bookman Old Style Bold Italic",
+    "postscript_name": "BookmanOldStyle-BoldItalic",
     "version": "13.0d1e3",
     "font_revision": 2.3600006103515625,
     "weight_class": 600,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": true,
-    "panose": "2 5 8 4 4 5 5 2 2 4",
-    "total_codepoints": 672,
-    "total_glyphs": 670,
+    "panose": "2 5 8 4 4 5 5 9 2 4",
+    "total_codepoints": 671,
+    "total_glyphs": 669,
     "cmap_subtables": [
       0,
       4
@@ -391,7 +391,7 @@
       },
       {
         "first_cp": 61440,
-        "last_cp": 61450
+        "last_cp": 61449
       },
       {
         "first_cp": 61696,
@@ -406,13 +406,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:04:43Z"
+    "generated_at": "2026-12-01T09:48:07Z"
   },
   "totals": {
     "assigned_codepoints_total": 9240,
-    "covered_codepoints_total": 672,
+    "covered_codepoints_total": 671,
     "blocks_touched": 22,
     "blocks_complete": 1,
     "blocks_partial": 21,
@@ -424,8 +424,8 @@
       "plane": 0,
       "blocks_total": 22,
       "assigned_total": 9240,
-      "covered_total": 672,
-      "coverage_percent": 7.27
+      "covered_total": 671,
+      "coverage_percent": 7.26
     }
   ],
   "block_summaries": [
@@ -2847,9 +2847,9 @@
       "range": "U+E000–U+F8FF",
       "plane": 0,
       "total_assigned": 6400,
-      "covered_count": 20,
-      "missing_count": 6380,
-      "coverage_percent": 0.31,
+      "covered_count": 19,
+      "missing_count": 6381,
+      "coverage_percent": 0.3,
       "status": "PARTIAL",
       "missing_codepoints": [
         57344,
@@ -6948,6 +6948,7 @@
         61437,
         61438,
         61439,
+        61450,
         61451,
         61452,
         61453,

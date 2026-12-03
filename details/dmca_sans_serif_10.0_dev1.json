@@ -14,7 +14,8 @@
         "https://typedesign.replit.app/DMCAsansserifv1000dev2_.zip"
       ],
       "sha256": "5736a4e47fee90f97ba0d5ec77b09784328cbd929e55699ff1c6c0f7cf74e60d",
-      "file_size": 12421664
+      "file_size": 12421664,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "full_name": "DMCA Sans Serif 10.0 dev1 Bold",
           "post_script_name": "DMCAsansserifv1000dev1bold",
           "version": "10.0",
-          "font": "DMCAsansserifv1000dev2bold.ttf"
+          "font": "DMCAsansserifv1000dev2bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DMCA Sans Serif 10.0 dev1",
@@ -35,7 +39,10 @@
           "full_name": "DMCA Sans Serif 10.0 dev1 Bold Italic",
           "post_script_name": "DMCAsansserifv1000dev1i-bold",
           "version": "10.0",
-          "font": "DMCAsansserifv1000dev2i-bold.ttf"
+          "font": "DMCAsansserifv1000dev2i-bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DMCA Sans Serif 10.0 dev1",
@@ -43,7 +50,10 @@
           "full_name": "DMCA Sans Serif 10.0 dev1",
           "post_script_name": "DMCAsansserifv1000dev1",
           "version": "10.0",
-          "font": "DMCAsansserifv1000dev2.ttf"
+          "font": "DMCAsansserifv1000dev2.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DMCA Sans Serif 10.0 dev1",
@@ -51,7 +61,10 @@
           "full_name": "DMCA Sans Serif 10.0 dev1 Italic",
           "post_script_name": "DMCAsansserifv1000dev1i",
           "version": "10.0",
-          "font": "DMCAsansserifv1000dev2i.ttf"
+          "font": "DMCAsansserifv1000dev2i.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

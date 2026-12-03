@@ -1,0 +1,69 @@
+{
+  "formula_path": "macos/pt_sans.yml",
+  "faces": [
+    {
+      "ps_name": "PTSans-Bold",
+      "family_name": "PT Sans",
+      "type": "Bold",
+      "font_file": "PTSans.ttc",
+      "font_index": 7,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "PTSans-BoldItalic",
+      "family_name": "PT Sans",
+      "type": "Bold Italic",
+      "font_file": "PTSans.ttc",
+      "font_index": 6,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "PTSans-Italic",
+      "family_name": "PT Sans",
+      "type": "Italic",
+      "font_file": "PTSans.ttc",
+      "font_index": 1,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "PTSans-Regular",
+      "family_name": "PT Sans",
+      "type": "Regular",
+      "font_file": "PTSans.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "PTSans-CaptionBold",
+      "family_name": "PT Sans Caption",
+      "type": "Bold",
+      "font_file": "PTSans.ttc",
+      "font_index": 4,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "PTSans-Caption",
+      "family_name": "PT Sans Caption",
+      "type": "Regular",
+      "font_file": "PTSans.ttc",
+      "font_index": 5,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "PTSans-NarrowBold",
+      "family_name": "PT Sans Narrow",
+      "type": "Bold",
+      "font_file": "PTSans.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "PTSans-Narrow",
+      "family_name": "PT Sans Narrow",
+      "type": "Regular",
+      "font_file": "PTSans.ttc",
+      "font_index": 3,
+      "weight_class": 400
+    }
+  ]
+}

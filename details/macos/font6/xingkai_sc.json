@@ -13,7 +13,8 @@
         "http://updates-http.cdn-apple.com/2019/ios/041-71823-20190919-727D8F22-D598-11E9-BBB9-A15472111DF7/com_apple_MobileAsset_Font6/fedef1896002be99406da1bf1a1a6104a1737b39.zip"
       ],
       "sha256": "d534cc7948caefd64d63180e30fc194751040e126f9dc8ca974784fdb0321a5d",
-      "file_size": 54770542
+      "file_size": 54770542,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Xingkai SC Bold",
               "post_script_name": "STXingkaiSC-Bold",
               "version": "13.0d3e3",
-              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved."
+              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Xingkai SC",
@@ -38,7 +42,10 @@
               "full_name": "Xingkai SC Light",
               "post_script_name": "STXingkaiSC-Light",
               "version": "13.0d3e3",
-              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved."
+              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -51,7 +58,10 @@
               "full_name": "Xingkai TC Bold",
               "post_script_name": "STXingkaiTC-Bold",
               "version": "13.0d3e3",
-              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved."
+              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Xingkai TC",
@@ -59,7 +69,10 @@
               "full_name": "Xingkai TC Light",
               "post_script_name": "STXingkaiTC-Light",
               "version": "13.0d3e3",
-              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved."
+              "copyright": "© 2010-2015 Changzhou SinoType Technology Co., Ltd.  All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

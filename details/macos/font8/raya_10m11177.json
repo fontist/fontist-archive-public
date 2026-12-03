@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/0134409dfc30ba9b7bf17128af782d38d654d85a.zip"
       ],
       "sha256": "5a05d1fe21489261d563dbe33834ff72bacd7926fed036f5c02fb7f1bd2e2fec",
-      "file_size": 27779
+      "file_size": 27779,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Raya PUA",
               "post_script_name": ".RayaPUA",
               "version": "13.0d1e4",
-              "copyright": ".Raya PUA (c) 2013 Diwan Software Ltd."
+              "copyright": ".Raya PUA (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Raya Regular",
               "post_script_name": "Raya",
               "version": "13.0d1e4",
-              "copyright": "Raya (c) 2013 Diwan Software Ltd."
+              "copyright": "Raya (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

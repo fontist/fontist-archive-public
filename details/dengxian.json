@@ -14,7 +14,8 @@
         "https://web.archive.org/web/20200705160250if_/https://download.microsoft.com/download/4/0/9/4094ABA6-1A50-4FFD-A8CC-846BD66573F0/eadengfontpack.exe"
       ],
       "sha256": "08ca36c8ac6be452523ffe38d82a7d60f227aea61ac9fda27a0a9ecdb5078aed",
-      "file_size": 30664304
+      "file_size": 30664304,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "DengXian-Bold",
           "version": "1.14",
           "copyright": "Copyright(c) Beijing Founder Electronics Co.,Ltd.2012",
-          "font": "DENGB.TTF"
+          "font": "DENGB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DengXian",
@@ -37,7 +41,10 @@
           "post_script_name": "DengXian-Regular",
           "version": "1.14",
           "copyright": "Copyright(c) Beijing Founder Electronics Co.,Ltd.2012",
-          "font": "DENG.TTF"
+          "font": "DENG.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -51,7 +58,10 @@
           "post_script_name": "DengXian-Light",
           "version": "1.14",
           "copyright": "Copyright(c) Beijing Founder Electronics Co.,Ltd.2012",
-          "font": "DENGL.TTF"
+          "font": "DENGL.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

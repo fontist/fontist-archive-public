@@ -14,7 +14,8 @@
         "https://github.com/cormullion/juliamono/releases/download/v0.060/JuliaMono-ttf.zip"
       ],
       "sha256": "9bc3f393f014131f63fc12b7905dba27b239535c6536bb61c0bbe2f7b6d91197",
-      "file_size": 21224364
+      "file_size": 21224364,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "JuliaMono-Bold",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-Bold.ttf"
+          "font": "JuliaMono-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono",
@@ -37,7 +41,10 @@
           "post_script_name": "JuliaMono-BoldItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-BoldItalic.ttf"
+          "font": "JuliaMono-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono",
@@ -46,7 +53,10 @@
           "post_script_name": "JuliaMono-RegularItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-RegularItalic.ttf"
+          "font": "JuliaMono-RegularItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono",
@@ -55,7 +65,10 @@
           "post_script_name": "JuliaMono-Regular",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-Regular.ttf"
+          "font": "JuliaMono-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -69,7 +82,10 @@
           "post_script_name": "JuliaMono-BlackItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-BlackItalic.ttf"
+          "font": "JuliaMono-BlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono Black",
@@ -78,7 +94,10 @@
           "post_script_name": "JuliaMono-Black",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-Black.ttf"
+          "font": "JuliaMono-Black.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -92,7 +111,10 @@
           "post_script_name": "JuliaMono-ExtraBoldItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-ExtraBoldItalic.ttf"
+          "font": "JuliaMono-ExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono ExtraBold",
@@ -101,7 +123,10 @@
           "post_script_name": "JuliaMono-ExtraBold",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-ExtraBold.ttf"
+          "font": "JuliaMono-ExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -115,7 +140,10 @@
           "post_script_name": "JuliaMono-LightItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-LightItalic.ttf"
+          "font": "JuliaMono-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono Light",
@@ -124,7 +152,10 @@
           "post_script_name": "JuliaMono-Light",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-Light.ttf"
+          "font": "JuliaMono-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -138,7 +169,10 @@
           "post_script_name": "JuliaMono-MediumItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-MediumItalic.ttf"
+          "font": "JuliaMono-MediumItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono Medium",
@@ -147,7 +181,10 @@
           "post_script_name": "JuliaMono-Medium",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-Medium.ttf"
+          "font": "JuliaMono-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -161,7 +198,10 @@
           "post_script_name": "JuliaMono-SemiBoldItalic",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2024 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-SemiBoldItalic.ttf"
+          "font": "JuliaMono-SemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "JuliaMono SemiBold",
@@ -170,7 +210,10 @@
           "post_script_name": "JuliaMono-SemiBold",
           "version": "0.060; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 - 2025 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)",
-          "font": "JuliaMono-SemiBold.ttf"
+          "font": "JuliaMono-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

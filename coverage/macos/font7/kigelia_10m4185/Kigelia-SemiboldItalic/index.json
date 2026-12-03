@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T09:41:04Z",
+  "generated_at": "2026-12-01T09:24:54Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-2242-n5lqs/extracted/archive/AssetData/Kigelia.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-97832-l4rt2b/extracted/archive/AssetData/Kigelia.ttc",
     "source_sha256": "f94c567052a8a0d286deab12381c1268aa36f7257609fa848ab7999cbf4722f6",
     "source_format": "otc",
-    "font_index": 8,
+    "font_index": 7,
     "num_fonts_in_source": 10,
-    "family_name": "Kigelia Light",
-    "subfamily_name": "Regular",
-    "full_name": "Kigelia Light",
-    "postscript_name": "Kigelia-Light",
+    "family_name": "Kigelia Semibold",
+    "subfamily_name": "Italic",
+    "full_name": "Kigelia Semibold Italic",
+    "postscript_name": "Kigelia-SemiboldItalic",
     "version": "18.0d1e5",
-    "font_revision": 1.003997802734375,
-    "weight_class": 300,
+    "font_revision": 1.00299072265625,
+    "weight_class": 600,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "2 11 3 3 2 2 2 2 2 3",
-    "total_codepoints": 1902,
-    "total_glyphs": 2615,
+    "panose": "2 11 7 3 6 5 2 9 2 3",
+    "total_codepoints": 1046,
+    "total_glyphs": 1629,
     "cmap_subtables": [
       4,
       12
@@ -410,78 +410,6 @@
         "last_cp": 3647
       },
       {
-        "first_cp": 4608,
-        "last_cp": 4680
-      },
-      {
-        "first_cp": 4682,
-        "last_cp": 4685
-      },
-      {
-        "first_cp": 4688,
-        "last_cp": 4694
-      },
-      {
-        "first_cp": 4696,
-        "last_cp": 4696
-      },
-      {
-        "first_cp": 4698,
-        "last_cp": 4701
-      },
-      {
-        "first_cp": 4704,
-        "last_cp": 4744
-      },
-      {
-        "first_cp": 4746,
-        "last_cp": 4749
-      },
-      {
-        "first_cp": 4752,
-        "last_cp": 4784
-      },
-      {
-        "first_cp": 4786,
-        "last_cp": 4789
-      },
-      {
-        "first_cp": 4792,
-        "last_cp": 4798
-      },
-      {
-        "first_cp": 4800,
-        "last_cp": 4800
-      },
-      {
-        "first_cp": 4802,
-        "last_cp": 4805
-      },
-      {
-        "first_cp": 4808,
-        "last_cp": 4822
-      },
-      {
-        "first_cp": 4824,
-        "last_cp": 4880
-      },
-      {
-        "first_cp": 4882,
-        "last_cp": 4885
-      },
-      {
-        "first_cp": 4888,
-        "last_cp": 4954
-      },
-      {
-        "first_cp": 4957,
-        "last_cp": 4988
-      },
-      {
-        "first_cp": 4992,
-        "last_cp": 5017
-      },
-      {
         "first_cp": 6107,
         "last_cp": 6107
       },
@@ -591,7 +519,7 @@
       },
       {
         "first_cp": 8203,
-        "last_cp": 8205
+        "last_cp": 8203
       },
       {
         "first_cp": 8210,
@@ -698,50 +626,6 @@
         "last_cp": 11379
       },
       {
-        "first_cp": 11568,
-        "last_cp": 11623
-      },
-      {
-        "first_cp": 11631,
-        "last_cp": 11632
-      },
-      {
-        "first_cp": 11647,
-        "last_cp": 11670
-      },
-      {
-        "first_cp": 11680,
-        "last_cp": 11686
-      },
-      {
-        "first_cp": 11688,
-        "last_cp": 11694
-      },
-      {
-        "first_cp": 11696,
-        "last_cp": 11702
-      },
-      {
-        "first_cp": 11704,
-        "last_cp": 11710
-      },
-      {
-        "first_cp": 11712,
-        "last_cp": 11718
-      },
-      {
-        "first_cp": 11720,
-        "last_cp": 11726
-      },
-      {
-        "first_cp": 11728,
-        "last_cp": 11734
-      },
-      {
-        "first_cp": 11736,
-        "last_cp": 11742
-      },
-      {
         "first_cp": 11804,
         "last_cp": 11805
       },
@@ -752,10 +636,6 @@
       {
         "first_cp": 11841,
         "last_cp": 11841
-      },
-      {
-        "first_cp": 42240,
-        "last_cp": 42539
       },
       {
         "first_cp": 42893,
@@ -772,26 +652,6 @@
       {
         "first_cp": 42932,
         "last_cp": 42933
-      },
-      {
-        "first_cp": 43777,
-        "last_cp": 43782
-      },
-      {
-        "first_cp": 43785,
-        "last_cp": 43790
-      },
-      {
-        "first_cp": 43793,
-        "last_cp": 43798
-      },
-      {
-        "first_cp": 43808,
-        "last_cp": 43814
-      },
-      {
-        "first_cp": 43816,
-        "last_cp": 43822
       },
       {
         "first_cp": 64257,
@@ -830,17 +690,17 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:41:04Z"
+    "generated_at": "2026-12-01T09:24:54Z"
   },
   "totals": {
-    "assigned_codepoints_total": 5217,
-    "covered_codepoints_total": 1902,
-    "blocks_touched": 39,
-    "blocks_complete": 9,
+    "assigned_codepoints_total": 4363,
+    "covered_codepoints_total": 1046,
+    "blocks_touched": 33,
+    "blocks_complete": 3,
     "blocks_partial": 30,
-    "scripts_touched": 17
+    "scripts_touched": 14
   },
   "discrepancies": [
     {
@@ -852,10 +712,10 @@
   "plane_summaries": [
     {
       "plane": 0,
-      "blocks_total": 37,
-      "assigned_total": 5089,
-      "covered_total": 1774,
-      "coverage_percent": 34.86
+      "blocks_total": 31,
+      "assigned_total": 4235,
+      "covered_total": 918,
+      "coverage_percent": 21.68
     },
     {
       "plane": 1,
@@ -2410,32 +2270,6 @@
       ]
     },
     {
-      "name": "Ethiopic",
-      "first_cp": 4608,
-      "last_cp": 4988,
-      "range": "U+1200–U+137C",
-      "plane": 0,
-      "total_assigned": 358,
-      "covered_count": 358,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
-    },
-    {
-      "name": "Ethiopic_Supplement",
-      "first_cp": 4992,
-      "last_cp": 5017,
-      "range": "U+1380–U+1399",
-      "plane": 0,
-      "total_assigned": 26,
-      "covered_count": 26,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
-    },
-    {
       "name": "Khmer",
       "first_cp": 6016,
       "last_cp": 6137,
@@ -2922,9 +2756,9 @@
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 23,
-      "missing_count": 88,
-      "coverage_percent": 20.72,
+      "covered_count": 21,
+      "missing_count": 90,
+      "coverage_percent": 18.92,
       "status": "PARTIAL",
       "missing_codepoints": [
         8192,
@@ -2938,6 +2772,8 @@
         8200,
         8201,
         8202,
+        8204,
+        8205,
         8206,
         8207,
         8208,
@@ -3589,32 +3425,6 @@
       ]
     },
     {
-      "name": "Tifinagh",
-      "first_cp": 11568,
-      "last_cp": 11647,
-      "range": "U+2D30–U+2D7F",
-      "plane": 0,
-      "total_assigned": 59,
-      "covered_count": 59,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
-    },
-    {
-      "name": "Ethiopic_Extended",
-      "first_cp": 11648,
-      "last_cp": 11742,
-      "range": "U+2D80–U+2DDE",
-      "plane": 0,
-      "total_assigned": 79,
-      "covered_count": 79,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
-    },
-    {
       "name": "Supplemental_Punctuation",
       "first_cp": 11776,
       "last_cp": 11869,
@@ -3716,19 +3526,6 @@
         11868,
         11869
       ]
-    },
-    {
-      "name": "Vai",
-      "first_cp": 42240,
-      "last_cp": 42539,
-      "range": "U+A500–U+A62B",
-      "plane": 0,
-      "total_assigned": 300,
-      "covered_count": 300,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
     },
     {
       "name": "Latin_Extended-D",
@@ -3941,19 +3738,6 @@
         43006,
         43007
       ]
-    },
-    {
-      "name": "Ethiopic_Extended-A",
-      "first_cp": 43777,
-      "last_cp": 43822,
-      "range": "U+AB01–U+AB2E",
-      "plane": 0,
-      "total_assigned": 32,
-      "covered_count": 32,
-      "missing_count": 0,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE",
-      "missing_codepoints": []
     },
     {
       "name": "Alphabetic_Presentation_Forms",
@@ -4766,15 +4550,6 @@
       "status": "PARTIAL"
     },
     {
-      "script_code": "Ethi",
-      "script_name": "Ethi",
-      "blocks_total": 5,
-      "assigned_total": 523,
-      "covered_total": 495,
-      "coverage_percent": 94.65,
-      "status": "PARTIAL"
-    },
-    {
       "script_code": "Grek",
       "script_name": "Grek",
       "blocks_total": 9,
@@ -4838,30 +4613,12 @@
       "status": "PARTIAL"
     },
     {
-      "script_code": "Tfng",
-      "script_name": "Tfng",
-      "blocks_total": 1,
-      "assigned_total": 59,
-      "covered_total": 59,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE"
-    },
-    {
-      "script_code": "Vaii",
-      "script_name": "Vaii",
-      "blocks_total": 1,
-      "assigned_total": 300,
-      "covered_total": 300,
-      "coverage_percent": 100.0,
-      "status": "COMPLETE"
-    },
-    {
       "script_code": "Zinh",
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 32,
-      "coverage_percent": 4.68,
+      "covered_total": 30,
+      "coverage_percent": 4.39,
       "status": "PARTIAL"
     },
     {

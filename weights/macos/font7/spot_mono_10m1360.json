@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font7/spot_mono_10m1360.yml",
+  "faces": [
+    {
+      "ps_name": "SpotMono-Regular",
+      "family_name": "Spot Mono",
+      "type": "Regular",
+      "font_file": "SpotMono.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SpotMono-Bold",
+      "family_name": "Spot Mono Bold",
+      "type": "Regular",
+      "font_file": "SpotMono.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SpotMono-Medium",
+      "family_name": "Spot Mono Medium",
+      "type": "Regular",
+      "font_file": "SpotMono.ttc",
+      "font_index": 1,
+      "weight_class": 500
+    }
+  ]
+}

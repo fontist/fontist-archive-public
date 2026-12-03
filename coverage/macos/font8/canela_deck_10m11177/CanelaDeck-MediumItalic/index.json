@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:06:16Z",
+  "generated_at": "2026-12-01T09:48:51Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-5d7hgc/extracted/archive/AssetData/CanelaDeck.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-hr73z1/extracted/archive/AssetData/CanelaDeck.ttc",
     "source_sha256": "b35bafeef0f7acbb51953e9068aad99ab7be0121c6bc3a835c07fb3edb924b03",
     "source_format": "otc",
-    "font_index": 4,
+    "font_index": 5,
     "num_fonts_in_source": 6,
     "family_name": "Canela Deck",
-    "subfamily_name": "Medium",
-    "full_name": "Canela Deck Medium",
-    "postscript_name": "CanelaDeck-Medium",
+    "subfamily_name": "Medium Italic",
+    "full_name": "Canela Deck Medium Italic",
+    "postscript_name": "CanelaDeck-MediumItalic",
     "version": "15.0d1e4",
     "font_revision": 1.0009918212890625,
     "weight_class": 500,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 378,
-    "total_glyphs": 493,
+    "total_codepoints": 385,
+    "total_glyphs": 536,
     "cmap_subtables": [
       4,
       6
@@ -158,6 +158,18 @@
         "last_cp": 57904
       },
       {
+        "first_cp": 58565,
+        "last_cp": 58565
+      },
+      {
+        "first_cp": 58570,
+        "last_cp": 58570
+      },
+      {
+        "first_cp": 58581,
+        "last_cp": 58585
+      },
+      {
         "first_cp": 63171,
         "last_cp": 63171
       },
@@ -170,13 +182,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:06:17Z"
+    "generated_at": "2026-12-01T09:48:51Z"
   },
   "totals": {
     "assigned_codepoints_total": 8087,
-    "covered_codepoints_total": 378,
+    "covered_codepoints_total": 385,
     "blocks_touched": 14,
     "blocks_complete": 0,
     "blocks_partial": 14,
@@ -188,8 +200,8 @@
       "plane": 0,
       "blocks_total": 14,
       "assigned_total": 8087,
-      "covered_total": 378,
-      "coverage_percent": 4.67
+      "covered_total": 385,
+      "coverage_percent": 4.76
     }
   ],
   "block_summaries": [
@@ -1635,9 +1647,9 @@
       "range": "U+E000–U+F8FF",
       "plane": 0,
       "total_assigned": 6400,
-      "covered_count": 11,
-      "missing_count": 6389,
-      "coverage_percent": 0.17,
+      "covered_count": 18,
+      "missing_count": 6382,
+      "coverage_percent": 0.28,
       "status": "PARTIAL",
       "missing_codepoints": [
         57344,
@@ -2851,12 +2863,10 @@
         58562,
         58563,
         58564,
-        58565,
         58566,
         58567,
         58568,
         58569,
-        58570,
         58571,
         58572,
         58573,
@@ -2867,11 +2877,6 @@
         58578,
         58579,
         58580,
-        58581,
-        58582,
-        58583,
-        58584,
-        58585,
         58586,
         58587,
         58588,

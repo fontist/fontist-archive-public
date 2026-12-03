@@ -1,0 +1,40 @@
+{
+  "slug": "windows/sinhala_supplemental_fonts",
+  "name": "Sinhala Supplemental Fonts",
+  "description": "Sinhala Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "sinhala_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Sinh~~~und-SINH~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Iskoola Pota",
+      "styles": [
+        {
+          "family_name": "Iskoola Pota",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Iskpota.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Iskoola Pota",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Iskpotab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

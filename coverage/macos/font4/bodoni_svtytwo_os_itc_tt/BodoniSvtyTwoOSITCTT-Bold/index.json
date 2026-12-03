@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T08:55:09Z",
+  "generated_at": "2026-12-01T08:41:48Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-2meea8/extracted/archive/AssetData/BodoniSvtyTwoOSITCTT.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-42170-1g7pi6/extracted/archive/AssetData/BodoniSvtyTwoOSITCTT.ttc",
     "source_sha256": "33ae1f9a073776f08441089a1948fe1522c3d83764cb40aa039ab2fbb03e385e",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 3,
     "family_name": "Bodoni SvtyTwo OS ITC TT",
-    "subfamily_name": "Book",
-    "full_name": "Bodoni SvtyTwo OS ITC TT Book",
-    "postscript_name": "BodoniSvtyTwoOSITCTT-Book",
+    "subfamily_name": "Bold",
+    "full_name": "Bodoni SvtyTwo OS ITC TT Bold",
+    "postscript_name": "BodoniSvtyTwoOSITCTT-Bold",
     "version": "13.0d2e1",
     "font_revision": 1.0,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "0 0 4 0 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "0 0 7 0 0 0 0 0 0 0",
     "total_codepoints": 248,
     "total_glyphs": 248,
     "cmap_subtables": [
@@ -202,9 +202,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:55:09Z"
+    "generated_at": "2026-12-01T08:41:48Z"
   },
   "totals": {
     "assigned_codepoints_total": 7808,

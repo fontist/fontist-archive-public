@@ -19,7 +19,8 @@
         "db5da6c17b02f1e6359aa8c019d9666abdf2e3438d08e77fb4b1576b6023b9f9",
         "c5fe8a36856c7aac913b5a64cf23c9ba1afc07ac538529d61b0e08dbefd2975a"
       ],
-      "file_size": 2778160
+      "file_size": 2778160,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -34,7 +35,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Malgun Gothic is a Korean font developed by taking advantage of ClearType technology, and it provides excellent reading experience particularly onscreen. Its elements are created based on the typeface of Hunminjeongeum, and streamlined with modern form of characters as well as upright and well-regulated strokes. The font is very legible at small sizes with its moderate open counters, and its even inter-character spacing and visual center line maximize the readability.",
-          "font": "malgun.ttf"
+          "font": "malgun.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Malgun Gothic",
@@ -44,7 +48,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Malgun Gothic is a Korean font developed by taking advantage of ClearType technology, and it provides excellent reading experience particularly onscreen. Its elements are created based on the typeface of Hunminjeongeum, and streamlined with modern form of characters as well as upright and well-regulated strokes. The font is very legible at small sizes with its moderate open counters, and its even inter-character spacing and visual center line maximize the readability.",
-          "font": "malgunbd.ttf"
+          "font": "malgunbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T09:53:49Z",
+  "generated_at": "2026-12-01T09:37:44Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-29351-ojlwn9/extracted/archive/AssetData/PTSerifCaption.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-25305-5za3b2/extracted/archive/AssetData/PTSerifCaption.ttc",
     "source_sha256": "2848fdac9b77a47983ce867bda6408b7cd4e3535c19e1e1a88aa7ae7b7b9c45e",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
     "family_name": "PT Serif Caption",
-    "subfamily_name": "Italic",
-    "full_name": "PT Serif Caption Italic",
-    "postscript_name": "PTSerif-CaptionItalic",
+    "subfamily_name": "Regular",
+    "full_name": "PT Serif Caption",
+    "postscript_name": "PTSerif-Caption",
     "version": "13.0d2e1",
     "font_revision": 1.001007080078125,
     "weight_class": 400,
     "width_class": 5,
-    "italic": true,
+    "italic": null,
     "bold": null,
-    "panose": "2 6 6 3 5 5 5 9 2 4",
+    "panose": "2 6 6 3 5 5 5 2 2 4",
     "total_codepoints": 692,
-    "total_glyphs": 720,
+    "total_glyphs": 719,
     "cmap_subtables": [
       4,
       6
@@ -382,9 +382,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:53:49Z"
+    "generated_at": "2026-12-01T09:37:44Z"
   },
   "totals": {
     "assigned_codepoints_total": 8588,

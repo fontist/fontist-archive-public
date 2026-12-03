@@ -1,0 +1,53 @@
+{
+  "formula_path": "macos/font6/sama_devanagari.yml",
+  "faces": [
+    {
+      "ps_name": "SamaDevanagari-Bold",
+      "family_name": "Sama Devanagari",
+      "type": "Bold",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 4,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SamaDevanagari-Regular",
+      "family_name": "Sama Devanagari",
+      "type": "Regular",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SamaDevanagari-Book",
+      "family_name": "Sama Devanagari Book",
+      "type": "Regular",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 1,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SamaDevanagari-ExtraBold",
+      "family_name": "Sama Devanagari ExtraBold",
+      "type": "Regular",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 5,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "SamaDevanagari-Medium",
+      "family_name": "Sama Devanagari Medium",
+      "type": "Regular",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 2,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SamaDevanagari-SemiBold",
+      "family_name": "Sama Devanagari SemiBold",
+      "type": "Regular",
+      "font_file": "SamaDevanagari.ttc",
+      "font_index": 3,
+      "weight_class": 600
+    }
+  ]
+}

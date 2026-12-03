@@ -1,0 +1,31 @@
+{
+  "slug": "windows/syriac_supplemental_fonts",
+  "name": "Syriac Supplemental Fonts",
+  "description": "Syriac Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "syriac_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Syrc~~~und-SYRC~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Estrangelo Edessa",
+      "styles": [
+        {
+          "family_name": "Estrangelo Edessa",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Estre.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

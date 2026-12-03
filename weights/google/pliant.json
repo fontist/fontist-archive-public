@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/pliant.yml",
+  "faces": [
+    {
+      "ps_name": "Pliant-Thin",
+      "family_name": "Pliant",
+      "type": "Regular",
+      "font_file": "Pliant[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Pliant-ThinItalic",
+      "family_name": "Pliant",
+      "type": "Italic",
+      "font_file": "Pliant-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

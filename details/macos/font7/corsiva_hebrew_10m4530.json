@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2023/mobileassets/042-21914/95EBC42B-0CA7-4ABE-9781-08B9B3546ED9/com_apple_MobileAsset_Font7/47741ac3be2633c618c2f2473f6ccb50e3888d35.zip"
       ],
       "sha256": "8b18e62470a7b38925087fde2e0ed285fb51c4fb7eb55f48969a910691fc5f7a",
-      "file_size": 44711
+      "file_size": 44711,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Corsiva Hebrew Bold",
               "post_script_name": "CorsivaHebrew-Bold",
               "version": "19.0d1e1",
-              "copyright": "Typeface � Monotype Typography ltd. Data � Monotype Typography ltd. /Type Solutions Inc. 1990-91-92-93 All rights reserved."
+              "copyright": "Typeface � Monotype Typography ltd. Data � Monotype Typography ltd. /Type Solutions Inc. 1990-91-92-93 All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Corsiva Hebrew",
@@ -38,7 +42,10 @@
               "full_name": "Corsiva Hebrew",
               "post_script_name": "CorsivaHebrew",
               "version": "19.0d1e1",
-              "copyright": "Typeface � Monotype Typography ltd. Data � Monotype Typography ltd. /Type Solutions Inc. 1990-91-92-93. All rights reserved."
+              "copyright": "Typeface � Monotype Typography ltd. Data � Monotype Typography ltd. /Type Solutions Inc. 1990-91-92-93. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

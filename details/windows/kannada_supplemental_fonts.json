@@ -1,0 +1,40 @@
+{
+  "slug": "windows/kannada_supplemental_fonts",
+  "name": "Kannada Supplemental Fonts",
+  "description": "Kannada Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "kannada_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Knda~~~und-KNDA~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Tunga",
+      "styles": [
+        {
+          "family_name": "Tunga",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Tunga.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Tunga",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Tungab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

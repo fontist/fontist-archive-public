@@ -14,7 +14,8 @@
         "https://dotcolon.net/files/fonts/penna_0100.zip"
       ],
       "sha256": "d4ab6bcadd70e323eea6c6ce54499627b931f2d8ef285a5030e80ba95390e9ed",
-      "file_size": 7541
+      "file_size": 7541,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "0.100",
           "copyright": "No Rights Reserved.",
           "description": "No Rights Reserved.",
-          "font": "penna.otf"
+          "font": "penna.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

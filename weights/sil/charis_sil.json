@@ -1,0 +1,37 @@
+{
+  "formula_path": "sil/charis_sil.yml",
+  "faces": [
+    {
+      "ps_name": "CharisSIL-Bold",
+      "family_name": "Charis SIL",
+      "type": "Bold",
+      "font_file": "CharisSIL-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSIL-BoldItalic",
+      "family_name": "Charis SIL",
+      "type": "Bold Italic",
+      "font_file": "CharisSIL-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSIL-Italic",
+      "family_name": "Charis SIL",
+      "type": "Italic",
+      "font_file": "CharisSIL-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSIL",
+      "family_name": "Charis SIL",
+      "type": "Regular",
+      "font_file": "CharisSIL-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

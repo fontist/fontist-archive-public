@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/epunda_slab.yml",
+  "faces": [
+    {
+      "ps_name": "EpundaSlab-Light",
+      "family_name": "Epunda Slab",
+      "type": "Regular",
+      "font_file": "EpundaSlab[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "EpundaSlab-LightItalic",
+      "family_name": "Epunda Slab",
+      "type": "Italic",
+      "font_file": "EpundaSlab-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

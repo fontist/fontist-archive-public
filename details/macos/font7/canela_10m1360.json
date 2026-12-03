@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/012-38072/C729B731-C859-46EA-855B-69F685A1339D/com_apple_MobileAsset_Font7/9f0660d41296f33288e92b6cc4a4574cfd4341ed.zip"
       ],
       "sha256": "352bd401796651eed2ba422f8a0d837dfe1f4d2a1c5b55b4d693aa5f3ca2db34",
-      "file_size": 159064
+      "file_size": 159064,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Canela Bold Regular",
               "post_script_name": "Canela-Bold",
               "version": "15.0d1e14",
-              "copyright": "Copyright (C)2016 Commercial Type."
+              "copyright": "Copyright (C)2016 Commercial Type.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Canela",
@@ -38,7 +42,10 @@
               "full_name": "Canela Bold Italic",
               "post_script_name": "Canela-BoldItalic",
               "version": "15.0d1e14",
-              "copyright": "Copyright (C)2016 Commercial Type."
+              "copyright": "Copyright (C)2016 Commercial Type.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Canela",
@@ -46,7 +53,10 @@
               "full_name": "Canela Regular Italic",
               "post_script_name": "Canela-RegularItalic",
               "version": "15.0d1e14",
-              "copyright": "Copyright (C)2016 Commercial Type."
+              "copyright": "Copyright (C)2016 Commercial Type.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Canela",
@@ -54,7 +64,10 @@
               "full_name": "Canela Regular Regular",
               "post_script_name": "Canela-Regular",
               "version": "15.0d1e14",
-              "copyright": "Copyright (C)2016 Commercial Type."
+              "copyright": "Copyright (C)2016 Commercial Type.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

@@ -5,9 +5,9 @@
   "range": "U+2100–U+214F",
   "plane": 0,
   "total_assigned": 80,
-  "covered_count": 1,
-  "missing_count": 79,
-  "coverage_percent": 1.25,
+  "covered_count": 4,
+  "missing_count": 76,
+  "coverage_percent": 5.0,
   "status": "PARTIAL",
   "missing_codepoints": [
     8448,
@@ -32,7 +32,6 @@
     8467,
     8468,
     8469,
-    8470,
     8471,
     8472,
     8473,
@@ -47,7 +46,6 @@
     8483,
     8484,
     8485,
-    8486,
     8487,
     8488,
     8489,
@@ -55,7 +53,6 @@
     8491,
     8492,
     8493,
-    8494,
     8495,
     8496,
     8497,
@@ -91,6 +88,9 @@
     8527
   ],
   "covered_codepoints": [
-    8482
+    8470,
+    8482,
+    8486,
+    8494
   ]
 }

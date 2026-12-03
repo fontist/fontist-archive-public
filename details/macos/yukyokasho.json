@@ -13,7 +13,8 @@
         "http://updates-http.cdn-apple.com/2019/ios/041-71823-20190919-727D8F22-D598-11E9-BBB9-A15472111DF7/com_apple_MobileAsset_Font6/0fc316ba64aa111ba93c9f223464a35006524100.zip"
       ],
       "sha256": "6a931c745da3f9bc2ede449837da59cab1ad763d72fac486f5e9c25f2d817c09",
-      "file_size": 9506097
+      "file_size": 9506097,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "YuKyokasho Bold",
               "post_script_name": "YuKyo-Bold",
               "version": "15.0d1e1",
-              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved."
+              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "YuKyokasho",
@@ -38,7 +42,10 @@
               "full_name": "YuKyokasho Medium",
               "post_script_name": "YuKyo-Medium",
               "version": "15.0d1e1",
-              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved."
+              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -51,7 +58,10 @@
               "full_name": "YuKyokasho Yoko Bold",
               "post_script_name": "YuKyo_Yoko-Bold",
               "version": "15.0d1e1",
-              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved."
+              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "YuKyokasho Yoko",
@@ -59,7 +69,10 @@
               "full_name": "YuKyokasho Yoko Medium",
               "post_script_name": "YuKyo_Yoko-Medium",
               "version": "15.0d1e1",
-              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved."
+              "copyright": "Copyright © 2016 JIYUKOBO Ltd. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

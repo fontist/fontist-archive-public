@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:15:37Z",
+  "generated_at": "2026-12-01T09:57:33Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-w2zm2x/extracted/archive/AssetData/MyriadArabic.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-6vvq0u/extracted/archive/AssetData/MyriadArabic.ttc",
     "source_sha256": "8ae6cffb6b9daef57a2bb33fbbb6b9095061b2056b1051ef7cac3352465b9d63",
     "source_format": "otc",
-    "font_index": 3,
+    "font_index": 0,
     "num_fonts_in_source": 10,
     "family_name": "Myriad Arabic",
-    "subfamily_name": "Bold Italic",
-    "full_name": "Myriad Arabic Bold Italic",
-    "postscript_name": "MyriadArabic-BoldIt",
+    "subfamily_name": "Regular",
+    "full_name": "Myriad Arabic",
+    "postscript_name": "MyriadArabic-Regular",
     "version": "20.0d1e2",
     "font_revision": 1.0319976806640625,
-    "weight_class": 700,
+    "weight_class": 400,
     "width_class": 5,
-    "italic": true,
-    "bold": true,
+    "italic": null,
+    "bold": null,
     "panose": "1 1 1 1 1 1 1 1 1 1",
     "total_codepoints": 515,
-    "total_glyphs": 977,
+    "total_glyphs": 900,
     "cmap_subtables": [
       4,
       6
@@ -530,9 +530,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:15:37Z"
+    "generated_at": "2026-12-01T09:57:33Z"
   },
   "totals": {
     "assigned_codepoints_total": 2818,

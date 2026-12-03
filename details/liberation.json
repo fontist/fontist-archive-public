@@ -14,7 +14,8 @@
         "https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz"
       ],
       "sha256": "7191c669bf38899f73a2094ed00f7b800553364f90e2637010a69c0e268f25d0",
-      "file_size": 2385008
+      "file_size": 2385008,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Cousine, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Courier New™. Cousine offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationMono-Bold.ttf"
+          "font": "LiberationMono-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Mono",
@@ -39,7 +43,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Cousine, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Courier New™. Cousine offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationMono-BoldItalic.ttf"
+          "font": "LiberationMono-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Mono",
@@ -49,7 +56,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Cousine, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Courier New™. Cousine offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationMono-Italic.ttf"
+          "font": "LiberationMono-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Mono",
@@ -59,7 +69,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Cousine, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Courier New™. Cousine offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationMono-Regular.ttf"
+          "font": "LiberationMono-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -74,7 +87,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Arimo, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSans-Bold.ttf"
+          "font": "LiberationSans-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Sans",
@@ -84,7 +100,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Arimo, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSans-BoldItalic.ttf"
+          "font": "LiberationSans-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Sans",
@@ -94,7 +113,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Arimo, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSans-Italic.ttf"
+          "font": "LiberationSans-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Sans",
@@ -104,7 +126,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Arimo, which was designed by Steve Matteson as an innovative, refreshing sans serif design that is metrically compatible with Arial™. Arimo offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSans-Regular.ttf"
+          "font": "LiberationSans-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -119,7 +144,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Tinos, which was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman™. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSerif-Bold.ttf"
+          "font": "LiberationSerif-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Serif",
@@ -129,7 +157,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Tinos, which was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman™. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSerif-BoldItalic.ttf"
+          "font": "LiberationSerif-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Serif",
@@ -139,7 +170,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Tinos, which was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman™. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSerif-Italic.ttf"
+          "font": "LiberationSerif-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Liberation Serif",
@@ -149,7 +183,10 @@
           "version": "2.1.5",
           "copyright": "Digitized data copyright (c) 2010 Google Corporation.",
           "description": "Based on Tinos, which was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman™. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms.",
-          "font": "LiberationSerif-Regular.ttf"
+          "font": "LiberationSerif-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/muna.yml",
+  "faces": [
+    {
+      "ps_name": "MunaBlack",
+      "family_name": "Muna",
+      "type": "Black",
+      "font_file": "Muna.ttc",
+      "font_index": 4,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "MunaBold",
+      "family_name": "Muna",
+      "type": "Bold",
+      "font_file": "Muna.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Muna",
+      "family_name": "Muna",
+      "type": "Regular",
+      "font_file": "Muna.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

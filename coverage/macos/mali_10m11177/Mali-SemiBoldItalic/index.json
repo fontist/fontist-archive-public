@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:46:11Z",
+  "generated_at": "2026-12-01T10:26:32Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4885-5cvg34/extracted/archive/AssetData/Mali.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-95021-ri5gu5/extracted/archive/AssetData/Mali.ttc",
     "source_sha256": "c867056c911d903929bbf3f7a614afbfe779f274e081e336a4837270acfe6a60",
     "source_format": "ttc",
-    "font_index": 10,
+    "font_index": 5,
     "num_fonts_in_source": 12,
-    "family_name": "Mali ExtraLight",
-    "subfamily_name": "Regular",
-    "full_name": "Mali ExtraLight",
-    "postscript_name": "Mali-ExtraLight",
+    "family_name": "Mali SemiBold",
+    "subfamily_name": "Italic",
+    "full_name": "Mali SemiBold Italic",
+    "postscript_name": "Mali-SemiBoldItalic",
     "version": "Version 1.010",
     "font_revision": 1.0099945068359375,
-    "weight_class": 275,
+    "weight_class": 600,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 3 0 0 0 0 0 0 0",
+    "panose": "0 0 7 0 0 0 0 0 0 0",
     "total_codepoints": 723,
     "total_glyphs": 773,
     "cmap_subtables": [
@@ -421,9 +421,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:46:11Z"
+    "generated_at": "2026-12-01T10:26:32Z"
   },
   "totals": {
     "assigned_codepoints_total": 8607,

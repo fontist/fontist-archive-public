@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:24:06Z",
+  "generated_at": "2026-12-02T11:33:47Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/tmp/fa-20260724-5637-a9cb5k/extracted/archive/NotoSansCJK.ttc",
+    "source_file": "/tmp/fa-20261202-8126-phhvod/extracted/archive/NotoSansCJK.ttc",
     "source_sha256": "063cdb343dc88ecb20d4b3dfa047327441af7f7f327dcd5be56812521c83f554",
     "source_format": "otc",
-    "font_index": 15,
+    "font_index": 26,
     "num_fonts_in_source": 45,
-    "family_name": "Noto Sans CJK JP Medium",
+    "family_name": "Noto Sans CJK KR",
     "subfamily_name": "Regular",
-    "full_name": "Noto Sans CJK JP Medium",
-    "postscript_name": "NotoSansCJKjp-Medium",
+    "full_name": "Noto Sans CJK KR",
+    "postscript_name": "NotoSansCJKkr-Regular",
     "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
     "font_revision": 2.003997802734375,
-    "weight_class": 500,
+    "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 11 6 0 0 0 0 0 0 0",
+    "panose": "2 11 5 0 0 0 0 0 0 0",
     "total_codepoints": 44810,
     "total_glyphs": 65535,
     "cmap_subtables": [
@@ -8160,9 +8160,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:24:11Z"
+    "generated_at": "2026-12-02T11:33:51Z"
   },
   "totals": {
     "assigned_codepoints_total": 111400,

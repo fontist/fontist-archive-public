@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-24T10:56:50Z",
+  "generated_at": "2026-12-01T10:36:03Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4885-p2yamf/extracted/archive/AssetData/ProximaNova.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-95021-cjs788/extracted/archive/AssetData/ProximaNova.ttc",
     "source_sha256": "095ae3a2eb68ff8773c9ad9afd11d8d019add09fe72eb635ae28c75c64183fd4",
     "source_format": "otc",
-    "font_index": 10,
+    "font_index": 11,
     "num_fonts_in_source": 12,
     "family_name": "Proxima Nova Semibold",
-    "subfamily_name": "Regular",
-    "full_name": "Proxima Nova Semibold",
-    "postscript_name": "ProximaNova-Semibold",
+    "subfamily_name": "Italic",
+    "full_name": "Proxima Nova Semibold It",
+    "postscript_name": "ProximaNova-SemiboldIt",
     "version": "15.0d2e3",
     "font_revision": 3.010986328125,
     "weight_class": 600,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
     "panose": "2 0 5 6 3 0 0 2 0 4",
     "total_codepoints": 1028,
@@ -514,9 +514,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:56:50Z"
+    "generated_at": "2026-12-01T10:36:03Z"
   },
   "totals": {
     "assigned_codepoints_total": 9622,

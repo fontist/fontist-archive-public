@@ -1,0 +1,37 @@
+{
+  "formula_path": "sil/apparatus_sil_1.0.yml",
+  "faces": [
+    {
+      "ps_name": "ApparatusSILBold",
+      "family_name": "Apparatus SIL",
+      "type": "Bold",
+      "font_file": "AppSILB.TTF",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "ApparatusSILBoldItalic",
+      "family_name": "Apparatus SIL",
+      "type": "Bold Italic",
+      "font_file": "AppSILBI.TTF",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "ApparatusSILItalic",
+      "family_name": "Apparatus SIL",
+      "type": "Italic",
+      "font_file": "AppSILI.TTF",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "ApparatusSIL",
+      "family_name": "Apparatus SIL",
+      "type": "Regular",
+      "font_file": "AppSILR.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

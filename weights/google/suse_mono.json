@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/suse_mono.yml",
+  "faces": [
+    {
+      "ps_name": "SUSEMono-Thin",
+      "family_name": "SUSE Mono",
+      "type": "Regular",
+      "font_file": "SUSEMono[wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "SUSEMono-ThinItalic",
+      "family_name": "SUSE Mono",
+      "type": "Italic",
+      "font_file": "SUSEMono-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

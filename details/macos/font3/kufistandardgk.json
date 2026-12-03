@@ -12,7 +12,8 @@
         "http://appldnld.apple.com/ios10.0/031-72027-2016008009-EE8C6F20-5AAD-11E6-B6EF-CCD8464FE3CA/com_apple_MobileAsset_Font3/ab8ad4817c7b97a7cf5aefd86dc980ef21f0ec9d.zip"
       ],
       "sha256": "e8818c786d2f4156eb5b75cfb3b0a2484756b693cffdc67ddbffa0775c2ac1e7",
-      "file_size": 38335
+      "file_size": 38335,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -25,7 +26,10 @@
           "styles": [
             {
               "family_name": "font20260104-81553-437rrj",
-              "type": "Regular"
+              "type": "Regular",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -34,7 +38,10 @@
           "styles": [
             {
               "family_name": "font20260104-81553-nfdp20",
-              "type": "Regular"
+              "type": "Regular",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

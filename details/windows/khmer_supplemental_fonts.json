@@ -1,0 +1,68 @@
+{
+  "slug": "windows/khmer_supplemental_fonts",
+  "name": "Khmer Supplemental Fonts",
+  "description": "Khmer Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "khmer_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Khmr~~~und-KHMR~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "DaunPenh",
+      "styles": [
+        {
+          "family_name": "DaunPenh",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Daunpenh.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Khmer UI",
+      "styles": [
+        {
+          "family_name": "Khmer UI",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "KhmerUI.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Khmer UI",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "KhmerUIB.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MoolBoran",
+      "styles": [
+        {
+          "family_name": "MoolBoran",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Moolbor.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

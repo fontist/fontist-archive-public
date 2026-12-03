@@ -14,7 +14,8 @@
         "http://updates-http.cdn-apple.com/2019/ios/041-71823-20190919-727D8F22-D598-11E9-BBB9-A15472111DF7/com_apple_MobileAsset_Font6/e1c398cc51a19115b37de7d5a100f4baff045823.zip"
       ],
       "sha256": "2a63f4a88ddd07773b19c4ec58fba5018aec7e153d2d9e96505e5b8f4ed94c4a",
-      "file_size": 164519
+      "file_size": 164519,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "1.443;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220; ttfautohint (v1.6)",
           "copyright": "Copyright (c) 2015 Ek Type (www.ektype.in)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
-          "font": "BalooBhai-Gujarati.ttf"
+          "font": "BalooBhai-Gujarati.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

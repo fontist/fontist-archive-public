@@ -11,12 +11,13 @@
       "urls": [
         "https://gitlab.com/fontmirror/archive/-/raw/master/andale32.exe",
         "https://web.archive.org/web/20260506003127/https://gitlab.com/fontmirror/archive/-/raw/master/andale32.exe",
-        "https://nchc.dl.sourceforge.net/project/corefonts/the%20fonts/final/andale32.exe",
+        "https://downloads.sourceforge.net/project/corefonts/the%20fonts/final/andale32.exe",
         "http://sft.if.usp.br/msttcorefonts/andale32.exe",
         "https://web.archive.org/web/20260506003253/http://sft.if.usp.br/msttcorefonts/andale32.exe"
       ],
       "sha256": "0524fe42951adc3a7eb870e32f0920313c71f170c859b5f770d82b4ee111e970",
-      "file_size": 198384
+      "file_size": 198384,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -31,7 +32,10 @@
           "version": "2.00",
           "copyright": "Digitized data copyright (C) 1993-1997 The Monotype Corporation. All rights reserved.",
           "description": "Andale Monospaced is a highly legible monospaced font.",
-          "font": "AndaleMo.TTF"
+          "font": "AndaleMo.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

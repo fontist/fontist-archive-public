@@ -14,7 +14,8 @@
         "http://appldnld.apple.com/ios10.0/031-72027-2016008009-EE8C6F20-5AAD-11E6-B6EF-CCD8464FE3CA/com_apple_MobileAsset_Font3/1d32a427ef729ec340c133118ec0d555fa0d6996.zip"
       ],
       "sha256": "1b6deec91ac32a98daaf524868f0b42d4bd95d2c211eac16f7fb6a6e5c7901ac",
-      "file_size": 7110061
+      "file_size": 7110061,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -32,7 +33,10 @@
               "post_script_name": "NanumGothicBold",
               "version": "10.0d1e1",
               "copyright": "Copyright © 2011 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-              "description": "NHN Corporation"
+              "description": "NHN Corporation",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "NanumGothic",
@@ -41,7 +45,10 @@
               "post_script_name": "NanumGothic",
               "version": "10.0d1e1",
               "copyright": "Copyright © 2011 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-              "description": "NHN Corporation"
+              "description": "NHN Corporation",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -55,7 +62,10 @@
               "post_script_name": "NanumGothicExtraBold",
               "version": "10.0d1e1",
               "copyright": "Copyright © 2011 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-              "description": "NHN Corporation"
+              "description": "NHN Corporation",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

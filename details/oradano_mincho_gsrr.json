@@ -13,7 +13,8 @@
         "http://www.asahi-net.or.jp/~sd5a-ucd/freefonts/Oradano-Mincho/OradanoGSRR2018.zip"
       ],
       "sha256": "6981a562be950808b317f6a2acf65fa65bfe970192070c88024e5b46a9ef71a3",
-      "file_size": 7220297
+      "file_size": 7220297,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "Oradano-mincho-GSRR",
           "version": "0.2018.0101",
           "copyright": "Public Domain",
-          "font": "OradanoGSRR.ttf"
+          "font": "OradanoGSRR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

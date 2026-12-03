@@ -5,14 +5,11 @@
   "range": "U+FB00–U+FB4F",
   "plane": 0,
   "total_assigned": 58,
-  "covered_count": 2,
-  "missing_count": 56,
-  "coverage_percent": 3.45,
+  "covered_count": 5,
+  "missing_count": 53,
+  "coverage_percent": 8.62,
   "status": "PARTIAL",
   "missing_codepoints": [
-    64256,
-    64259,
-    64260,
     64261,
     64262,
     64275,
@@ -68,7 +65,10 @@
     64335
   ],
   "covered_codepoints": [
+    64256,
     64257,
-    64258
+    64258,
+    64259,
+    64260
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "slug": "windows/cherokee_supplemental_fonts",
+  "name": "Cherokee Supplemental Fonts",
+  "description": "Cherokee Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "cherokee_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Cher~~~und-CHER~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Plantagenet Cherokee",
+      "styles": [
+        {
+          "family_name": "Plantagenet Cherokee",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Plantc.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

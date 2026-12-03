@@ -1,0 +1,91 @@
+{
+  "slug": "windows/chinese_simplified_supplemental_fonts",
+  "name": "Chinese Simplified Supplemental Fonts",
+  "description": "Chinese (Simplified) Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "chinese_simplified_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Hans~~~und-HANS~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "DengXian",
+      "styles": [
+        {
+          "family_name": "DengXian",
+          "type": "Light",
+          "variable_font": false,
+          "font": "Dengl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "DengXian",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Deng.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "DengXian",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Dengb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FangSong",
+      "styles": [
+        {
+          "family_name": "FangSong",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Simfang.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KaiTi",
+      "styles": [
+        {
+          "family_name": "KaiTi",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Simkai.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SimHei",
+      "styles": [
+        {
+          "family_name": "SimHei",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Simhei.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

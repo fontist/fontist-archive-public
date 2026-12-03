@@ -14,7 +14,8 @@
         "https://github.com/tonsky/FiraCode/releases/download/5.2/Fira_Code_v5.2.zip"
       ],
       "sha256": "521a72be00dd22678d248e63f817c0c79c1b6f23a4fbd377eba73d30cdca5efd",
-      "file_size": 2456757
+      "file_size": 2456757,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "FiraCode-Bold",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-Bold.ttf"
+          "font": "FiraCode-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Fira Code",
@@ -37,7 +41,10 @@
           "post_script_name": "FiraCode-Regular",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-Regular.ttf"
+          "font": "FiraCode-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -51,7 +58,10 @@
           "post_script_name": "FiraCode-Light",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-VF.ttf"
+          "font": "FiraCode-VF.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Fira Code Light",
@@ -60,7 +70,10 @@
           "post_script_name": "FiraCode-Light",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-Light.ttf"
+          "font": "FiraCode-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -74,7 +87,10 @@
           "post_script_name": "FiraCode-Medium",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-Medium.ttf"
+          "font": "FiraCode-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -88,7 +104,10 @@
           "post_script_name": "FiraCode-Retina",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-Retina.ttf"
+          "font": "FiraCode-Retina.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -102,7 +121,10 @@
           "post_script_name": "FiraCode-SemiBold",
           "version": "5.002",
           "copyright": "Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)",
-          "font": "FiraCode-SemiBold.ttf"
+          "font": "FiraCode-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

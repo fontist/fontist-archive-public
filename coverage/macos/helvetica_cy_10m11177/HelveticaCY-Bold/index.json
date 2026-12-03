@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:37:12Z",
+  "generated_at": "2026-12-01T10:18:34Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-6i51en/extracted/archive/AssetData/HelveticaCY.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-h2qpwk/extracted/archive/AssetData/HelveticaCY.ttc",
     "source_sha256": "98f541cb0d0e203abe879283e538ace2095907f22a8f9eed1d1853963a05260c",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 4,
     "family_name": "Helvetica CY",
-    "subfamily_name": "Plain",
-    "full_name": "Helvetica CY Plain",
-    "postscript_name": "HelveticaCY-Plain",
+    "subfamily_name": "Bold",
+    "full_name": "Helvetica CY Bold",
+    "postscript_name": "HelveticaCY-Bold",
     "version": "13.0d1e2",
     "font_revision": 1.0,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "0 0 4 0 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "0 0 7 0 0 0 0 0 0 0",
     "total_codepoints": 132,
     "total_glyphs": 231,
     "cmap_subtables": [
@@ -146,9 +146,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:37:12Z"
+    "generated_at": "2026-12-01T10:18:34Z"
   },
   "totals": {
     "assigned_codepoints_total": 1046,

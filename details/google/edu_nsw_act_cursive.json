@@ -4,50 +4,44 @@
   "description": "Edu NSW ACT Cursive font family",
   "homepage": "https://fonts.google.com/specimen/Edu+NSW+ACT+Cursive",
   "copyright": "Copyright 2023 The NSW ACT School Hand Australia Project Authors (https://github.com/SorkinType/NSWACTSchoolHandAustralia)",
-  "spdx_license": "OFL-1.1-no-RFN",
+  "spdx_license": "SIL Open Font License v1.1",
   "license_url": "https://scripts.sil.org/OFL",
-  "redistributable": true,
-  "source_format": "woff2",
+  "redistributable": false,
+  "source_format": "ttf",
   "resources": {
-    "woff2_variable": {
+    "ttf_static": {
       "source": "google",
       "family": "Edu NSW ACT Cursive",
       "files": [
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiQjXBs6BMb.woff2"
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiVjXBs6BMb.ttf"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiQjXBs6BMb.woff2",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiQjXBs6BMb.woff2"
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiVjXBs6BMb.ttf",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiVjXBs6BMb.ttf"
       ],
-      "format": "woff2",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "ttf"
     },
-    "ttf_variable": {
+    "woff2_static": {
       "source": "google",
       "family": "Edu NSW ACT Cursive",
       "files": [
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiVjXBs6BMb.ttf"
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiQjXBs6BMb.woff2"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiVjXBs6BMb.ttf",
-        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiVjXBs6BMb.ttf"
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiQjXBs6BMb.woff2",
+        "https://fonts.gstatic.com/s/edunswactcursive/v3/xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiQjXBs6BMb.woff2"
       ],
-      "format": "ttf",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "woff2"
     }
   },
   "fonts": [
@@ -62,8 +56,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The NSW ACT School Hand Australia Project Authors (https://github.com/SorkinType/NSWACTSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrd5giiVjXBs6BMb.ttf",
+          "variable_font": false,
+          "font": "EduNSWACTCursive-Regular.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -77,8 +71,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The NSW ACT School Hand Australia Project Authors (https://github.com/SorkinType/NSWACTSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCreehSiVjXBs6BMb.ttf",
+          "variable_font": false,
+          "font": "EduNSWACTCursive-Bold.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -97,8 +91,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The NSW ACT School Hand Australia Project Authors (https://github.com/SorkinType/NSWACTSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrdLgiiVjXBs6BMb.ttf",
+          "variable_font": false,
+          "font": "EduNSWACTCursive-Medium.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -117,8 +111,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The NSW ACT School Hand Australia Project Authors (https://github.com/SorkinType/NSWACTSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "xn7LYGUw02PnIPEjskHSG_2fCaz9DzhQbcTNLWxkwsHVCrenhSiVjXBs6BMb.ttf",
+          "variable_font": false,
+          "font": "EduNSWACTCursive-SemiBold.ttf",
           "formats": [
             "ttf",
             "woff2"

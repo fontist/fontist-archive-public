@@ -1,0 +1,170 @@
+{
+  "slug": "windows/hebrew_supplemental_fonts",
+  "name": "Hebrew Supplemental Fonts",
+  "description": "Hebrew Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "hebrew_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Hebr~~~und-HEBR~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Aharoni Bold",
+      "styles": [
+        {
+          "family_name": "Aharoni Bold",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Ahronbd.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "David",
+      "styles": [
+        {
+          "family_name": "David",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "David.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "David",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Davidbd.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FrankRuehl",
+      "styles": [
+        {
+          "family_name": "FrankRuehl",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Frank.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gisha",
+      "styles": [
+        {
+          "family_name": "Gisha",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gisha.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gisha",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Gishabd.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Levenim MT",
+      "styles": [
+        {
+          "family_name": "Levenim MT",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Lvnm.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Levenim MT",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Lvnmbd.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Miriam",
+      "styles": [
+        {
+          "family_name": "Miriam",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mriam.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Miriam Fixed",
+      "styles": [
+        {
+          "family_name": "Miriam Fixed",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mriamc.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Narkisim",
+      "styles": [
+        {
+          "family_name": "Narkisim",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Nrkis.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rod",
+      "styles": [
+        {
+          "family_name": "Rod",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Rod.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

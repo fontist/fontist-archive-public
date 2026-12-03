@@ -1,0 +1,37 @@
+{
+  "formula_path": "courier_prime.yml",
+  "faces": [
+    {
+      "ps_name": "CourierPrime-Bold",
+      "family_name": "Courier Prime",
+      "type": "Bold",
+      "font_file": "Courier Prime Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CourierPrime-BoldItalic",
+      "family_name": "Courier Prime",
+      "type": "Bold Italic",
+      "font_file": "Courier Prime Bold Italic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CourierPrime-Italic",
+      "family_name": "Courier Prime",
+      "type": "Italic",
+      "font_file": "Courier Prime Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CourierPrime",
+      "family_name": "Courier Prime",
+      "type": "Regular",
+      "font_file": "Courier Prime.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

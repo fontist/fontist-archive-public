@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font3/stone_sans_sem_itc_tt.yml",
+  "faces": [
+    {
+      "ps_name": "StoneSansITCTT-Bold",
+      "family_name": "Stone Sans ITC TT",
+      "type": "Bold",
+      "font_file": "Stone Sans.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "StoneSansITCTT-Semi",
+      "family_name": "Stone Sans Sem ITC TT",
+      "type": "Semi",
+      "font_file": "Stone Sans.ttc",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "StoneSansITCTT-SemiIta",
+      "family_name": "Stone Sans Sem ITC TT",
+      "type": "SemiIta",
+      "font_file": "Stone Sans.ttc",
+      "font_index": 1,
+      "weight_class": 600
+    }
+  ]
+}

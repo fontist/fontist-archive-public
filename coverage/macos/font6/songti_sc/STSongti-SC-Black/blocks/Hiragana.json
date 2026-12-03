@@ -5,9 +5,9 @@
   "range": "U+3041–U+309F",
   "plane": 0,
   "total_assigned": 93,
-  "covered_count": 87,
-  "missing_count": 6,
-  "coverage_percent": 93.55,
+  "covered_count": 83,
+  "missing_count": 10,
+  "coverage_percent": 89.25,
   "status": "PARTIAL",
   "missing_codepoints": [
     12436,
@@ -15,6 +15,10 @@
     12438,
     12441,
     12442,
+    12443,
+    12444,
+    12445,
+    12446,
     12447
   ],
   "covered_codepoints": [
@@ -100,10 +104,6 @@
     12432,
     12433,
     12434,
-    12435,
-    12443,
-    12444,
-    12445,
-    12446
+    12435
   ]
 }

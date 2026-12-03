@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/saira_stencil.yml",
+  "faces": [
+    {
+      "ps_name": "SairaStencil-Thin",
+      "family_name": "Saira Stencil",
+      "type": "Regular",
+      "font_file": "SairaStencil[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "SairaStencil-ThinItalic",
+      "family_name": "Saira Stencil",
+      "type": "Italic",
+      "font_file": "SairaStencil-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

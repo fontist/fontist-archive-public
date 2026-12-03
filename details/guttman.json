@@ -14,7 +14,8 @@
         "http://web.archive.org/web/20200629072451/http://download.microsoft.com/download/9/5/B/95BAE548-5892-462C-9AA4-F938FC0F36FB/OfficeLangPack2013_HE_x86.exe"
       ],
       "sha256": "10cdf6bf1bc4c61c41176f9cffac88fce09126babe1917c43c73630a5b0ae317",
-      "file_size": 234319936
+      "file_size": 234319936,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "GuttmanAharoni",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GAHROM.ttf"
+          "font": "GAHROM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "GuttmanDrogolin-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "DROGB.ttf"
+          "font": "DROGB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Drogolin",
@@ -51,7 +58,10 @@
           "post_script_name": "GuttmanDrogolin-Normal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "DROGM.ttf"
+          "font": "DROGM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -65,7 +75,10 @@
           "post_script_name": "GuttmanFrank-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "FRANKB.ttf"
+          "font": "FRANKB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Frank",
@@ -74,7 +87,10 @@
           "post_script_name": "GuttmanFrank",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GFRANK.ttf"
+          "font": "GFRANK.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -88,7 +104,10 @@
           "post_script_name": "GuttmanFrnew-Normal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "FRNEW.ttf"
+          "font": "FRNEW.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -102,7 +121,10 @@
           "post_script_name": "GuttmanHaim",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GHAIM.ttf"
+          "font": "GHAIM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -116,7 +138,10 @@
           "post_script_name": "GuttmanHaim-Condensed",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GHAIMC.ttf"
+          "font": "GHAIMC.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -130,7 +155,10 @@
           "post_script_name": "GuttmanHatzvi-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "TZVIB.ttf"
+          "font": "TZVIB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Hatzvi",
@@ -139,7 +167,10 @@
           "post_script_name": "GuttmanHatzvi",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "TZVIM.ttf"
+          "font": "TZVIM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -153,7 +184,10 @@
           "post_script_name": "GuttmanKav-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GKAVBLD.ttf"
+          "font": "GKAVBLD.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Kav",
@@ -162,7 +196,10 @@
           "post_script_name": "GuttmanKav",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GKAVMED.ttf"
+          "font": "GKAVMED.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -176,7 +213,10 @@
           "post_script_name": "GuttmanKav-Light",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GKAVLIT.ttf"
+          "font": "GKAVLIT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -190,7 +230,10 @@
           "post_script_name": "GuttmanLogo1",
           "version": "2.20",
           "copyright": "Copyright 1992 - 1998 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "LOGO1.ttf"
+          "font": "LOGO1.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -204,7 +247,10 @@
           "post_script_name": "GuttmanMantovaBold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MANTB.ttf"
+          "font": "MANTB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Mantova",
@@ -213,7 +259,10 @@
           "post_script_name": "GuttmanMantova",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MANTM.ttf"
+          "font": "MANTM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -227,7 +276,10 @@
           "post_script_name": "GuttmanMantovaDecor",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MANTDEC.ttf"
+          "font": "MANTDEC.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -241,7 +293,10 @@
           "post_script_name": "GuttmanMiryam-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MIRB.ttf"
+          "font": "MIRB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Miryam",
@@ -250,7 +305,10 @@
           "post_script_name": "GuttmanMiryamLight",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MIRL.ttf"
+          "font": "MIRL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -264,7 +322,10 @@
           "post_script_name": "GuttmanMyamfix",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GMYAMFIX.ttf"
+          "font": "GMYAMFIX.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -278,7 +339,10 @@
           "post_script_name": "GuttmanRashiNormal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "RASHI.ttf"
+          "font": "RASHI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Rashi",
@@ -287,7 +351,10 @@
           "post_script_name": "GuttmanRashi-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "RASHIB.ttf"
+          "font": "RASHIB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Rashi",
@@ -296,7 +363,10 @@
           "post_script_name": "GuttmanRashiXBold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "RASHIXB.ttf"
+          "font": "RASHIXB.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -310,7 +380,10 @@
           "post_script_name": "GuttmanStamNormal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "STAM.ttf"
+          "font": "STAM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -324,7 +397,10 @@
           "post_script_name": "GuttmanStam1Normal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "STAM1.ttf"
+          "font": "STAM1.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -338,7 +414,10 @@
           "post_script_name": "GuttmanVilna",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "VILNA.ttf"
+          "font": "VILNA.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Guttman Vilna",
@@ -347,7 +426,10 @@
           "post_script_name": "GuttmanVilna-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "VILNAB.ttf"
+          "font": "VILNAB.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -361,7 +443,10 @@
           "post_script_name": "GuttmanYad",
           "version": "2.21",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GYADL.ttf"
+          "font": "GYADL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -375,7 +460,10 @@
           "post_script_name": "GuttmanYad-Brush",
           "version": "2.21",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GYADBR.ttf"
+          "font": "GYADBR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -389,7 +477,10 @@
           "post_script_name": "GuttmanYadLight",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "GYADXL.ttf"
+          "font": "GYADXL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -403,7 +494,10 @@
           "post_script_name": "GuttmanAharoni-Bold",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "AHROB.ttf"
+          "font": "AHROB.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -417,7 +511,10 @@
           "post_script_name": "GuttmanAram-Normal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "ARAM.ttf"
+          "font": "ARAM.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -431,7 +528,10 @@
           "post_script_name": "GuttmanCourMirNormal",
           "version": "2.20",
           "copyright": "Copyright 1992-2000 by Shmuel Guttman P.O.Box 13038 Jerusalem 91130",
-          "font": "MIRFX.ttf"
+          "font": "MIRFX.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -445,7 +545,10 @@
           "post_script_name": "MT-Extra",
           "version": "3.01",
           "copyright": "Copyright 1990-92 by Design Science, Inc. (310) 433-0685; part of MathType mathematical equation editor",
-          "font": "MTEXTRA.ttf"
+          "font": "MTEXTRA.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -459,7 +562,10 @@
           "post_script_name": "MonotypeHadassah",
           "version": "1.0 - March 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "HDAS.ttf"
+          "font": "HDAS.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Monotype Hadassah",
@@ -468,7 +574,10 @@
           "post_script_name": "MonotypeHadassah-Bold",
           "version": "1.0 - April 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "HDASBD.ttf"
+          "font": "HDASBD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

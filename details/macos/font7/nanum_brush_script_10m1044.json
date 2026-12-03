@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/6f4c91728bb824d6960725ec479c355eab7eeba8.zip"
       ],
       "sha256": "8cc2a25f8cdac21fcb4e0b9dda792fe146cfa4cdb03d7dce769a755e5be75fe3",
-      "file_size": 2934617
+      "file_size": 2934617,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -32,7 +33,10 @@
               "post_script_name": "NanumBrush",
               "version": "13.0d1e3",
               "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-              "description": "NHN Corporation"
+              "description": "NHN Corporation",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -46,7 +50,10 @@
               "post_script_name": "NanumPen",
               "version": "13.0d1e3",
               "copyright": "Copyright © 2010 NHN Corporation. All rights reserved. Font designed by Sandoll Communications Inc.",
-              "description": "NHN Corporation"
+              "description": "NHN Corporation",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

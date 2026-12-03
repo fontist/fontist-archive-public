@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:10:56Z",
+  "generated_at": "2026-12-02T08:16:16Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/tmp/fa-20260722-4341-v5koh9/buEupouwccj03leTfjUAhEZWlrNqYgckeo9RMw.ttf",
-    "source_sha256": "89b54daf0cce2b760f3c8951525ff01a9e678275de4604a112f994a9f1bc1575",
+    "source_file": "/tmp/fa-20261202-3308-cx6ucg/buEupouwccj03leTfjUAhEZWlrNqYgckeo9RMw.ttf",
+    "source_sha256": "1cc3e133834bf69be418433e853552806a9533f49e0d2bcb5db3621b9af6ef4a",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Castoro Titling Regular",
     "postscript_name": "CastoroTitling-Regular",
-    "version": "Version 2.04",
-    "font_revision": 2.0399932861328125,
+    "version": "Version 3.000; ttfautohint (v1.8.4.16-eb64)",
+    "font_revision": 3.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "2 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 490,
-    "total_glyphs": 407,
+    "total_codepoints": 491,
+    "total_glyphs": 408,
     "cmap_subtables": [
       4
     ],
@@ -38,6 +38,10 @@
       },
       {
         "first_cp": 160,
+        "last_cp": 172
+      },
+      {
+        "first_cp": 174,
         "last_cp": 311
       },
       {
@@ -205,6 +209,10 @@
         "last_cp": 8230
       },
       {
+        "first_cp": 8232,
+        "last_cp": 8233
+      },
+      {
         "first_cp": 8239,
         "last_cp": 8240
       },
@@ -269,13 +277,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:10:56Z"
+    "generated_at": "2026-12-02T08:16:16Z"
   },
   "totals": {
     "assigned_codepoints_total": 1659,
-    "covered_codepoints_total": 490,
+    "covered_codepoints_total": 491,
     "blocks_touched": 13,
     "blocks_complete": 0,
     "blocks_partial": 13,
@@ -287,8 +295,8 @@
       "plane": 0,
       "blocks_total": 13,
       "assigned_total": 1659,
-      "covered_total": 490,
-      "coverage_percent": 29.54
+      "covered_total": 491,
+      "coverage_percent": 29.6
     }
   ],
   "block_summaries": [
@@ -344,9 +352,9 @@
       "range": "U+0080–U+00FF",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 96,
-      "missing_count": 32,
-      "coverage_percent": 75.0,
+      "covered_count": 95,
+      "missing_count": 33,
+      "coverage_percent": 74.22,
       "status": "PARTIAL",
       "missing_codepoints": [
         128,
@@ -380,7 +388,8 @@
         156,
         157,
         158,
-        159
+        159,
+        173
       ]
     },
     {
@@ -1007,9 +1016,9 @@
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 36,
-      "missing_count": 75,
-      "coverage_percent": 32.43,
+      "covered_count": 38,
+      "missing_count": 73,
+      "coverage_percent": 34.23,
       "status": "PARTIAL",
       "missing_codepoints": [
         8206,
@@ -1024,8 +1033,6 @@
         8228,
         8229,
         8231,
-        8232,
-        8233,
         8234,
         8235,
         8236,
@@ -1668,8 +1675,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 145,
-      "coverage_percent": 1.59,
+      "covered_total": 146,
+      "coverage_percent": 1.6,
       "status": "PARTIAL"
     }
   ]

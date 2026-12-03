@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/a8de5783a4a1baed96d06ac7f136e3ccfe5b504e.zip"
       ],
       "sha256": "cc7fecfed9c2c4acb6a89a6a6d1debb9d21174b011bd1b4be633ac9f19fbd69d",
-      "file_size": 77085
+      "file_size": 77085,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Myanmar MN Bold",
               "post_script_name": "MyanmarMN-Bold",
               "version": "13.0d1e2",
-              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Myanmar MN",
@@ -38,7 +42,10 @@
               "full_name": "Myanmar MN",
               "post_script_name": "MyanmarMN",
               "version": "13.0d1e2",
-              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

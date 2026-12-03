@@ -12,7 +12,7 @@
         "http://ftp.lysator.liu.se/pub/opensuse/repositories/home:/alteratio:/Common/openSUSE_13.2/src/webcore-fonts-3.0-2.1.src.rpm",
         "https://download.opensuse.org/repositories/home:/alteratio:/Common/openSUSE_13.2/src/webcore-fonts-3.0-2.1.src.rpm",
         "http://plug-mirror.rcac.purdue.edu/opensuse/repositories/home:/alteratio:/Common/openSUSE_13.2/src/webcore-fonts-3.0-2.1.src.rpm",
-        "https://web.archive.org/web/20210122154443/http://plug-mirror.rcac.purdue.edu/opensuse/repositories/home:/alteratio:/Common/openSUSE_13.2/src/webcore-fonts-3.0-2.1.src.rpm"
+        "https://web.archive.org/web/20210122154443id_/http://plug-mirror.rcac.purdue.edu/opensuse/repositories/home:/alteratio:/Common/openSUSE_13.2/src/webcore-fonts-3.0-2.1.src.rpm"
       ],
       "sha256": "75aab1edd72bb2e65592346ad54b78089cddedaa9801c8c133cba79677482fb2",
       "file_size": 7962466
@@ -30,7 +30,10 @@
           "version": "2.00",
           "copyright": "Digitized data copyright (C) 1993-1997 The Monotype Corporation. All rights reserved.",
           "description": "Andale Monospaced is a highly legible monospaced font.",
-          "font": "andalemo.ttf"
+          "font": "andalemo.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -45,7 +48,10 @@
           "version": "3.00",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arial.ttf"
+          "font": "arial.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -55,7 +61,10 @@
           "version": "3.00",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arialbd.ttf"
+          "font": "arialbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -65,7 +74,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arialbi.ttf"
+          "font": "arialbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -75,7 +87,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "ariali.ttf"
+          "font": "ariali.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -90,7 +105,10 @@
           "version": "2.35",
           "copyright": "Digitized data copyright The Monotype Corporation 1991-1995. All rights reserved. Arial® is a trademark of The Monotype Corporation which may be registered in certain jurisdictions.",
           "description": "Monotype Drawing Office 1982. A contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century. The overall treatment of curves is softer and fuller than in most industrial-style sans serif faces. Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance. Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "ariblk.ttf"
+          "font": "ariblk.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -105,7 +123,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRI.ttf"
+          "font": "CALIBRI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -115,7 +136,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRIB.ttf"
+          "font": "CALIBRIB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -125,7 +149,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRII.ttf"
+          "font": "CALIBRII.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -135,7 +162,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRIZ.ttf"
+          "font": "CALIBRIZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -150,7 +180,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAB.ttf"
+          "font": "CAMBRIAB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Cambria",
@@ -160,7 +193,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAI.ttf"
+          "font": "CAMBRIAI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Cambria",
@@ -170,7 +206,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAZ.ttf"
+          "font": "CAMBRIAZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -185,7 +224,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARA.ttf"
+          "font": "CANDARA.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -195,7 +237,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAB.ttf"
+          "font": "CANDARAB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -205,7 +250,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAI.ttf"
+          "font": "CANDARAI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -215,7 +263,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAZ.ttf"
+          "font": "CANDARAZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -230,7 +281,10 @@
           "version": "2.20",
           "copyright": "Copyright (c) 1995 Microsoft Corporation. All rights reserved.",
           "description": "Designed by Microsoft's Vincent Connare, this is a face based on the lettering from comic magazines. This casual but legible face has proved very popular with a wide variety of people.",
-          "font": "comic.ttf"
+          "font": "comic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Comic Sans MS",
@@ -240,7 +294,10 @@
           "version": "2.10",
           "copyright": "Copyright (c) 1995 Microsoft Corporation. All rights reserved.",
           "description": "Designed by Microsoft's Vincent Connare, this is a face based on the lettering from comic magazines. This casual but legible face has proved very popular with a wide variety of people.",
-          "font": "comicbd.ttf"
+          "font": "comicbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -255,7 +312,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLA.ttf"
+          "font": "CONSOLA.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -265,7 +325,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAB.ttf"
+          "font": "CONSOLAB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -275,7 +338,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAI.ttf"
+          "font": "CONSOLAI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -285,7 +351,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAZ.ttf"
+          "font": "CONSOLAZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -300,7 +369,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTAN.ttf"
+          "font": "CONSTAN.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -310,7 +382,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANB.ttf"
+          "font": "CONSTANB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -320,7 +395,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANI.ttf"
+          "font": "CONSTANI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -330,7 +408,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANZ.ttf"
+          "font": "CONSTANZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -345,7 +426,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBEL.ttf"
+          "font": "CORBEL.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -355,7 +439,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELB.ttf"
+          "font": "CORBELB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -365,7 +452,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELI.ttf"
+          "font": "CORBELI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -375,7 +465,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELZ.ttf"
+          "font": "CORBELZ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -390,7 +483,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1994. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "cour.ttf"
+          "font": "cour.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -400,7 +496,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "courbd.ttf"
+          "font": "courbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -410,7 +509,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "courbi.ttf"
+          "font": "courbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -420,7 +522,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "couri.ttf"
+          "font": "couri.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -434,7 +539,10 @@
           "post_script_name": "Georgia",
           "version": "2.12",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "georgia.ttf"
+          "font": "georgia.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -443,7 +551,10 @@
           "post_script_name": "Georgia-Bold",
           "version": "2.10",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "georgiab.ttf"
+          "font": "georgiab.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -452,7 +563,10 @@
           "post_script_name": "Georgia-Italic",
           "version": "2.10",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "georgiai.ttf"
+          "font": "georgiai.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -461,7 +575,10 @@
           "post_script_name": "Georgia-BoldItalic",
           "version": "2.10",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "georgiaz.ttf"
+          "font": "georgiaz.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -476,7 +593,10 @@
           "version": "2.35",
           "copyright": "Digitized data copyright (C) 1991-1996 The Monotype Corporation. All rights reserved. Impact is a trademark of Stephenson Blake (Holdings) Ltd.",
           "description": "1965. Designed for the Stephenson Blake type foundry. A very heavy, narrow, sans serif face intended for use in newspapers, for headlines and in advertisements. Aptly named, this face has a very large \"x\" height with short ascenders and descenders.",
-          "font": "impact.ttf"
+          "font": "impact.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -490,7 +610,10 @@
           "post_script_name": "LucidaConsole",
           "version": "1.60",
           "copyright": "Copyright © 1993 Bigelow & Holmes Inc. All rights reserved.",
-          "font": "lucon.ttf"
+          "font": "lucon.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -505,7 +628,10 @@
           "version": "2.00",
           "copyright": "Copyright © 1993 Bigelow & Holmes Inc. All rights reserved. Pat. Des. 289,420. Pats. Pend.",
           "description": "Characteristics:",
-          "font": "l_10646.ttf"
+          "font": "l_10646.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -519,7 +645,10 @@
           "post_script_name": "MicrosoftSansSerif",
           "version": "1.41",
           "copyright": "Copyright © 1997 Microsoft Corporation. All rights reserved.",
-          "font": "micross.ttf"
+          "font": "micross.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -534,7 +663,10 @@
           "version": "1.60",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This font contains Times New Roman Greek capitals and lowercase, figures and basic punctuation together with a collection of mathematical signs and general purpose Pi characters.  Use for setting mathematical and scientific work and as a compliment to the symbols found in standard fonts.",
-          "font": "symbol.ttf"
+          "font": "symbol.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -549,7 +681,10 @@
           "version": "3.14",
           "copyright": "© 2004 Microsoft Corporation. All rights reserved.",
           "description": "Tahoma is one of Microsoft's new sans serif typeface families. It consists of two Windows TrueType fonts (regular and bold), and was created to address the challenges of on-screen display, particularly at small sizes in dialog boxes and menus.",
-          "font": "tahoma.ttf"
+          "font": "tahoma.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Tahoma",
@@ -559,7 +694,10 @@
           "version": "3.14",
           "copyright": "© 2004 Microsoft Corporation. All rights reserved.",
           "description": "Tahoma is one of Microsoft's new sans serif typeface families. It consists of two Windows TrueType fonts (regular and bold), and was created to address the challenges of on-screen display, particularly at small sizes in dialog boxes and menus.",
-          "font": "tahomabd.ttf"
+          "font": "tahomabd.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -574,7 +712,10 @@
           "version": "3.00",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "times.ttf"
+          "font": "times.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -584,7 +725,10 @@
           "version": "3.00",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesbd.ttf"
+          "font": "timesbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -594,7 +738,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesbi.ttf"
+          "font": "timesbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -604,7 +751,10 @@
           "version": "2.90",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesi.ttf"
+          "font": "timesi.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -619,7 +769,10 @@
           "version": "1.23",
           "copyright": "Copyright (c) 1996 Microsoft Corporation. All rights reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebuc.ttf"
+          "font": "trebuc.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -629,7 +782,10 @@
           "version": "1.22",
           "copyright": "Copyright (c) 1996 Microsoft Corporation. All rights reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucbd.ttf"
+          "font": "trebucbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -639,7 +795,10 @@
           "version": "1.22",
           "copyright": "Copyright (c) 1996 Microsoft Corporation. All rights reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucbi.ttf"
+          "font": "trebucbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -649,7 +808,10 @@
           "version": "1.22",
           "copyright": "Copyright (c) 1996 Microsoft Corporation. All rights reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucit.ttf"
+          "font": "trebucit.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -663,7 +825,10 @@
           "post_script_name": "Verdana",
           "version": "2.43",
           "copyright": "Typeface and data © 1996 Microsoft Corporation. All Rights Reserved",
-          "font": "verdana.ttf"
+          "font": "verdana.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -672,7 +837,10 @@
           "post_script_name": "Verdana-Bold",
           "version": "2.40",
           "copyright": "Typeface and data © 1996 Microsoft Corporation. All Rights Reserved",
-          "font": "verdanab.ttf"
+          "font": "verdanab.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -681,7 +849,10 @@
           "post_script_name": "Verdana-Italic",
           "version": "2.40",
           "copyright": "Typeface and data © 1996 Microsoft Corporation. All Rights Reserved",
-          "font": "verdanai.ttf"
+          "font": "verdanai.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -690,7 +861,10 @@
           "post_script_name": "Verdana-BoldItalic",
           "version": "2.40",
           "copyright": "Typeface and data © 1996 Microsoft Corporation. All Rights Reserved",
-          "font": "verdanaz.ttf"
+          "font": "verdanaz.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -704,7 +878,10 @@
           "post_script_name": "Webdings",
           "version": "1.03",
           "copyright": "Copyright (c) 1997 Microsoft Corporation. All rights reserved.",
-          "font": "webdings.ttf"
+          "font": "webdings.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -719,7 +896,10 @@
           "version": "2.55",
           "copyright": "Copyright © 1992-1995 Microsoft Corp. All Rights Reserved. © 1990-1991 Type Solutions, Inc. All Rights Reserved.",
           "description": "The Wingdings fonts were designed by Kris Holmes and Charles Bigelow in",
-          "font": "wingding.ttf"
+          "font": "wingding.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -733,7 +913,10 @@
           "post_script_name": "Wingdings2",
           "version": "1.55",
           "copyright": "Wingdings 2 designed by Bigelow & Holmes Inc. for Microsoft Corporation. Copyright © 1992 Microsoft Corporation. Pat. Pend. All Rights Reserved. © 1990-1991 Type Solutions, Inc. All Rights Reserved.",
-          "font": "WINGDNG2.ttf"
+          "font": "WINGDNG2.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -747,7 +930,10 @@
           "post_script_name": "Wingdings3",
           "version": "1.55",
           "copyright": "Wingdings 3 designed by Bigelow & Holmes Inc. for Microsoft Corporation. Copyright © 1992 Microsoft Corporation. Pat. pend. All Rights Reserved. © 1990-1991 Type Solutions, Inc. All Rights Reserved.",
-          "font": "WINGDNG3.ttf"
+          "font": "WINGDNG3.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }
@@ -766,7 +952,10 @@
               "post_script_name": "Cambria",
               "version": "1.02",
               "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design."
+              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -780,7 +969,10 @@
               "post_script_name": "CambriaMath",
               "version": "1.02",
               "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design."
+              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

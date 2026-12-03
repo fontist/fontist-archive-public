@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/21b25e659e1fd8bc7ad8d4591154929e2e85888c.zip"
       ],
       "sha256": "4b77774a4d581d76120c904d572177131c677aacccb1f4d04a66c0d859727dc9",
-      "file_size": 5169195
+      "file_size": 5169195,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "JCkg",
           "version": "13.0d1e3",
           "copyright": "Copyright (c) 1994-2003 Apple Computer, Inc. All rights reserved.",
-          "font": "Gungseouche.ttf"
+          "font": "Gungseouche.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:13:16Z",
+  "generated_at": "2026-12-01T09:55:17Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-ppg5q2/extracted/archive/AssetData/Krub.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-ldmd3x/extracted/archive/AssetData/Krub.ttc",
     "source_sha256": "ade2ca1a8ab933fc14e4150f51b964c711627acec496235e69f2e3799824559f",
     "source_format": "ttc",
-    "font_index": 4,
+    "font_index": 11,
     "num_fonts_in_source": 12,
-    "family_name": "Krub SemiBold",
-    "subfamily_name": "Regular",
-    "full_name": "Krub SemiBold",
-    "postscript_name": "Krub-SemiBold",
+    "family_name": "Krub ExtraLight",
+    "subfamily_name": "Italic",
+    "full_name": "Krub ExtraLight Italic",
+    "postscript_name": "Krub-ExtraLightItalic",
     "version": "Version 1.000",
     "font_revision": 1.0,
-    "weight_class": 600,
+    "weight_class": 275,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 7 0 0 0 0 0 0 0",
+    "panose": "0 0 3 0 0 0 0 0 0 0",
     "total_codepoints": 725,
     "total_glyphs": 772,
     "cmap_subtables": [
@@ -425,9 +425,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:13:16Z"
+    "generated_at": "2026-12-01T09:55:17Z"
   },
   "totals": {
     "assigned_codepoints_total": 8607,

@@ -1,0 +1,63 @@
+{
+  "slug": "windows/telugu_supplemental_fonts",
+  "name": "Telugu Supplemental Fonts",
+  "description": "Telugu Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "telugu_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Telu~~~und-TELU~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Gautami",
+      "styles": [
+        {
+          "family_name": "Gautami",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gautami.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gautami",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Gautamib.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vani",
+      "styles": [
+        {
+          "family_name": "Vani",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Vani.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Vani",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Vanib.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

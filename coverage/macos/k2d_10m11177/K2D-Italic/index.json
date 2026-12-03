@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:39:29Z",
+  "generated_at": "2026-12-01T10:20:38Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-4g4ecw/extracted/archive/AssetData/K2D.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-pkx7d9/extracted/archive/AssetData/K2D.ttc",
     "source_sha256": "e75bd79a6b7636484f536cda2bee04096d613871487446227595775dd03a0938",
     "source_format": "ttc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 16,
-    "family_name": "K2D Medium",
-    "subfamily_name": "Regular",
-    "full_name": "K2D Medium",
-    "postscript_name": "K2D-Medium",
+    "family_name": "K2D",
+    "subfamily_name": "Italic",
+    "full_name": "K2D Italic",
+    "postscript_name": "K2D-Italic",
     "version": "Version 1.000",
     "font_revision": 1.0,
-    "weight_class": 500,
+    "weight_class": 400,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 6 0 0 0 0 0 0 0",
+    "panose": "0 0 5 0 0 0 0 0 0 0",
     "total_codepoints": 725,
     "total_glyphs": 772,
     "cmap_subtables": [
@@ -425,9 +425,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:39:29Z"
+    "generated_at": "2026-12-01T10:20:38Z"
   },
   "totals": {
     "assigned_codepoints_total": 8607,

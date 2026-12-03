@@ -14,7 +14,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/c1d3ff82458a311e54a2d1431e07a9dba18f6b33.zip"
       ],
       "sha256": "5309d20a883b0a282023b731cafcedee72da0ca1e6170a126cbede434070ec2f",
-      "file_size": 11596241
+      "file_size": 11596241,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "13.0d1e2",
           "copyright": "© 2012 DynaComware Taiwan Inc. All rights reserved.",
           "description": "This font may be installed on one machine only, you can not sell or give these fonts to anyone else.",
-          "font": "WawaSC-Regular.otf"
+          "font": "WawaSC-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

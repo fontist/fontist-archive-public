@@ -1,0 +1,31 @@
+{
+  "slug": "windows/ethiopic_supplemental_fonts",
+  "name": "Ethiopic Supplemental Fonts",
+  "description": "Ethiopic Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "ethiopic_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Ethi~~~und-ETHI~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Nyala",
+      "styles": [
+        {
+          "family_name": "Nyala",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Nyala.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

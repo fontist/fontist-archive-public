@@ -1,0 +1,21 @@
+{
+  "formula_path": "macos/font3/hiragino_sans_cns.yml",
+  "faces": [
+    {
+      "ps_name": "HiraginoSansCNS-W3",
+      "family_name": "Hiragino Sans CNS W3",
+      "type": "Regular",
+      "font_file": "Hiragino Sans CNS.ttc",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "HiraginoSansCNS-W6",
+      "family_name": "Hiragino Sans CNS W6",
+      "type": "Bold",
+      "font_file": "Hiragino Sans CNS.ttc",
+      "font_index": 1,
+      "weight_class": 600
+    }
+  ]
+}

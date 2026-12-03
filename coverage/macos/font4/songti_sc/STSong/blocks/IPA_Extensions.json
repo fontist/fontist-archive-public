@@ -5,9 +5,9 @@
   "range": "U+0250–U+02AF",
   "plane": 0,
   "total_assigned": 96,
-  "covered_count": 2,
-  "missing_count": 94,
-  "coverage_percent": 2.08,
+  "covered_count": 3,
+  "missing_count": 93,
+  "coverage_percent": 3.13,
   "status": "PARTIAL",
   "missing_codepoints": [
     592,
@@ -18,7 +18,6 @@
     598,
     599,
     600,
-    601,
     602,
     603,
     604,
@@ -107,6 +106,7 @@
   ],
   "covered_codepoints": [
     593,
+    601,
     609
   ]
 }

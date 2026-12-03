@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:24:05Z",
+  "generated_at": "2026-12-01T10:05:32Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-82q3am/extracted/archive/AssetData/SamaKannada.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-85kbwn/extracted/archive/AssetData/SamaKannada.ttc",
     "source_sha256": "e35eab0752dd275e002c985e0e80561d0af7267eb0a8a9855624a39af4c17b48",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 4,
     "num_fonts_in_source": 6,
     "family_name": "Sama Kannada",
-    "subfamily_name": "Regular",
-    "full_name": "Sama Kannada Regular",
-    "postscript_name": "SamaKannada-Regular",
+    "subfamily_name": "Bold",
+    "full_name": "Sama Kannada Bold",
+    "postscript_name": "SamaKannada-Bold",
     "version": "20.0d1e2",
     "font_revision": 1.404998779296875,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 15 6 3 4 5 7 6 3 3",
+    "bold": true,
+    "panose": "2 15 9 3 4 5 7 6 3 3",
     "total_codepoints": 149,
     "total_glyphs": 528,
     "cmap_subtables": [
@@ -182,9 +182,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:24:05Z"
+    "generated_at": "2026-12-01T10:05:32Z"
   },
   "totals": {
     "assigned_codepoints_total": 925,

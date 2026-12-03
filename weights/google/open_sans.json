@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/open_sans.yml",
+  "faces": [
+    {
+      "ps_name": "OpenSans-Regular",
+      "family_name": "Open Sans",
+      "type": "Regular",
+      "font_file": "OpenSans[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "OpenSans-Italic",
+      "family_name": "Open Sans",
+      "type": "Italic",
+      "font_file": "OpenSans-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

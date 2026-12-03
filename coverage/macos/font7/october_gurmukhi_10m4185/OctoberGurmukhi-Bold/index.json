@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-07-24T09:47:55Z",
+  "generated_at": "2026-12-01T09:32:32Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-2242-jidkkn/extracted/archive/AssetData/OctoberGurmukhi.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-97832-ngikg7/extracted/archive/AssetData/OctoberGurmukhi.ttc",
     "source_sha256": "539a5eb725c5c401d0c358cf3dfa4a0a2af885c263340385660a0389a380fa19",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 9,
     "family_name": "October Gurmukhi",
-    "subfamily_name": "Regular",
-    "full_name": "October Gurmukhi Regular",
-    "postscript_name": "OctoberGurmukhi-Regular",
+    "subfamily_name": "Bold",
+    "full_name": "October Gurmukhi Bold",
+    "postscript_name": "OctoberGurmukhi-Bold",
     "version": "18.0d1e2",
     "font_revision": 1.001007080078125,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
+    "bold": true,
     "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 1168,
     "total_glyphs": 1858,
@@ -830,9 +830,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:47:55Z"
+    "generated_at": "2026-12-01T09:32:32Z"
   },
   "totals": {
     "assigned_codepoints_total": 11431,

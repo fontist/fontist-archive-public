@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/1f1766852a003b91e26db3aabea4d799adec53a6.zip"
       ],
       "sha256": "4659734da1b327122aa96e883fcfcf025b7728b19a3313e0467ad7fc5cecace4",
-      "file_size": 100508
+      "file_size": 100508,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "14.0d1e1",
           "copyright": "(C)1999 House Industries/Brand Design Co., Inc.",
           "description": "Apple distribution of Sign Painter House Script by House Industries",
-          "font": "SignPainter-Regular.otf"
+          "font": "SignPainter-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/331eabac8a15ba1226af56622ceb1a753ddc1366.zip"
       ],
       "sha256": "a847fafc584a7724a98b30164ae71ef2eb4420d918932f06dfb73a73a6177ec1",
-      "file_size": 36351
+      "file_size": 36351,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Diwan Kufi PUA",
               "post_script_name": ".DiwanKufiPUA",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Diwan Kufi Regular",
               "post_script_name": "DiwanKufi",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

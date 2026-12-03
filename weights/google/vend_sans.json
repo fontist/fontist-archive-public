@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/vend_sans.yml",
+  "faces": [
+    {
+      "ps_name": "VendSans-Light",
+      "family_name": "Vend Sans",
+      "type": "Regular",
+      "font_file": "VendSans[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "VendSans-LightItalic",
+      "family_name": "Vend Sans",
+      "type": "Italic",
+      "font_file": "VendSans-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

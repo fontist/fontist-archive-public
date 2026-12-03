@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260506004109/https://quoteunquoteapps.com/courierprime/downloads/courier-prime-sans.zip"
       ],
       "sha256": "754b3937340f5522ccf96be7832efbd809ef93f373d51b12919adbd9c0a468d7",
-      "file_size": 1289309
+      "file_size": 1289309,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "post_script_name": "CourierPrimeSans-Bold",
           "version": "3.020",
           "copyright": "Copyright (c) 2015 Quote-Unquote Apps.",
-          "font": "Courier Prime Sans Bold.ttf"
+          "font": "Courier Prime Sans Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier Prime Sans",
@@ -38,7 +42,10 @@
           "post_script_name": "CourierPrimeSans-BoldItalic",
           "version": "3.020",
           "copyright": "Copyright (c) 2015 Quote-Unquote Apps.",
-          "font": "Courier Prime Sans Bold Italic.ttf"
+          "font": "Courier Prime Sans Bold Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier Prime Sans",
@@ -47,7 +54,10 @@
           "post_script_name": "CourierPrimeSans-Italic",
           "version": "3.020",
           "copyright": "Copyright (c) 2015 Quote-Unquote Apps.",
-          "font": "Courier Prime Sans Italic.ttf"
+          "font": "Courier Prime Sans Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier Prime Sans",
@@ -56,7 +66,10 @@
           "post_script_name": "CourierPrimeSans-Regular",
           "version": "3.020",
           "copyright": "Copyright (c) 2015 Quote-Unquote Apps.",
-          "font": "Courier Prime Sans.ttf"
+          "font": "Courier Prime Sans.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

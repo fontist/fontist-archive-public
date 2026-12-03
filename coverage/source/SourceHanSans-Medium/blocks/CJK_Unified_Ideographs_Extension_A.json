@@ -5,22 +5,10 @@
   "range": "U+3400–U+4DBF",
   "plane": 0,
   "total_assigned": 6592,
-  "covered_count": 6582,
-  "missing_count": 10,
-  "coverage_percent": 99.85,
-  "status": "PARTIAL",
-  "missing_codepoints": [
-    19894,
-    19895,
-    19896,
-    19897,
-    19898,
-    19899,
-    19900,
-    19901,
-    19902,
-    19903
-  ],
+  "covered_count": 6592,
+  "missing_count": 0,
+  "coverage_percent": 100.0,
+  "status": "COMPLETE",
   "covered_codepoints": [
     13312,
     13313,
@@ -6603,6 +6591,17 @@
     19890,
     19891,
     19892,
-    19893
-  ]
+    19893,
+    19894,
+    19895,
+    19896,
+    19897,
+    19898,
+    19899,
+    19900,
+    19901,
+    19902,
+    19903
+  ],
+  "missing_codepoints": []
 }

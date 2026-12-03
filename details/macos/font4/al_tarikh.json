@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/b0f395134dc9976924e118a291aa0349c08e4016.zip"
       ],
       "sha256": "8efec7593b69f5f5832ad9fd6373576b64bc526b68129c9e76a4fa909b80bfb2",
-      "file_size": 43080
+      "file_size": 43080,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Al Tarikh PUA",
               "post_script_name": ".AlTarikhPUA",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Al Tarikh Regular",
               "post_script_name": "AlTarikh",
               "version": "13.0d2e1",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

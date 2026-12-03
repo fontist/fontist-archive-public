@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:31:47Z",
+  "generated_at": "2026-12-01T10:13:21Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-uzecp7/extracted/archive/AssetData/Graphik.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-o1xkso/extracted/archive/AssetData/Graphik.ttc",
     "source_sha256": "d7a590f323af14461d7f466408af20f5754db5b0d3bd0baed2205a3ce77896b1",
     "source_format": "otc",
-    "font_index": 4,
+    "font_index": 7,
     "num_fonts_in_source": 10,
     "family_name": "Graphik",
-    "subfamily_name": "Medium",
-    "full_name": "Graphik-Medium",
-    "postscript_name": "Graphik-Medium",
+    "subfamily_name": "Light Italic",
+    "full_name": "Graphik-LightItalic",
+    "postscript_name": "Graphik-LightItalic",
     "version": "15.0d2e1",
     "font_revision": 1.0009918212890625,
-    "weight_class": 500,
+    "weight_class": 300,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "2 11 6 3 3 2 2 6 2 3",
+    "panose": "2 11 4 3 3 2 2 13 2 3",
     "total_codepoints": 378,
     "total_glyphs": 569,
     "cmap_subtables": [
@@ -170,9 +170,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:31:47Z"
+    "generated_at": "2026-12-01T10:13:21Z"
   },
   "totals": {
     "assigned_codepoints_total": 8087,

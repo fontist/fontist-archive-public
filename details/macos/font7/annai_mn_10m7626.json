@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2024/mobileassets/062-14283/992898D8-65BC-436B-B9F9-EB2D576A24BC/com_apple_MobileAsset_Font7/5d0add7d16e666bc8481ceaa16014eae1eeb2ef9.zip"
       ],
       "sha256": "3de6568e18a07233008dd4a6015b9645ce05e39cef74bb96504fd4a99892aa81",
-      "file_size": 334180
+      "file_size": 334180,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "AnnaiMN-Regular",
           "version": "20.0d1e2",
           "copyright": "Copyright (c) 2010, 2020 by Murasu Systems Sdn. Bhd. All rights reserved.",
-          "font": "AnnaiMN.ttf"
+          "font": "AnnaiMN.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

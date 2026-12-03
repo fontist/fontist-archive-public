@@ -10,7 +10,7 @@
     "PowerPointViewer.exe": {
       "urls": [
         "https://gitlab.com/fontmirror/archive/-/raw/master/PowerPointViewer.exe",
-        "https://nchc.dl.sourceforge.net/project/mscorefonts2/cabs/PowerPointViewer.exe",
+        "https://downloads.sourceforge.net/project/mscorefonts2/cabs/PowerPointViewer.exe",
         "https://sourceforge.net/projects/mscorefonts2/files/cabs/PowerPointViewer.exe/download",
         "https://web.archive.org/web/20171225132744if_/http://download.microsoft.com/download/E/6/7/E675FFFC-2A6D-4AB0-B3EB-27C9F8C8F696/PowerPointViewer.exe",
         "https://archive.org/download/PowerPointViewer_201801/PowerPointViewer.exe"
@@ -34,7 +34,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAB.TTF"
+          "font": "CAMBRIAB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Cambria",
@@ -44,7 +47,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAI.TTF"
+          "font": "CAMBRIAI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Cambria",
@@ -54,7 +60,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
-          "font": "CAMBRIAZ.TTF"
+          "font": "CAMBRIAZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -69,7 +78,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRI.TTF"
+          "font": "CALIBRI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -79,7 +91,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRIB.TTF"
+          "font": "CALIBRIB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -89,7 +104,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRII.TTF"
+          "font": "CALIBRII.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Calibri",
@@ -99,7 +117,10 @@
           "version": "1.02",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Calibri is a modern sans serif family with subtle roundings on stems and corners. It features real italics, small caps, and multiple numeral sets. Its proportions allow high impact in tightly set lines of big and small text alike. Calibri's many curves and the new rasteriser team up in bigger sizes to reveal a warm and soft character.",
-          "font": "CALIBRIZ.TTF"
+          "font": "CALIBRIZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -114,7 +135,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARA.TTF"
+          "font": "CANDARA.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -124,7 +148,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAB.TTF"
+          "font": "CANDARAB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -134,7 +161,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAI.TTF"
+          "font": "CANDARAI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Candara",
@@ -144,7 +174,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Candara is a casual humanist sans with verticals showing a graceful entasis on stems, high-branching arcades in the lowercase, large apertures in all open forms, and unique ogee curves on diagonals. The resultant texture is lively but not intrusive, and makes for a  friendly and readable text.",
-          "font": "CANDARAZ.TTF"
+          "font": "CANDARAZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -159,7 +192,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLA.TTF"
+          "font": "CONSOLA.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -169,7 +205,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAB.TTF"
+          "font": "CONSOLAB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -179,7 +218,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAI.TTF"
+          "font": "CONSOLAI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Consolas",
@@ -189,7 +231,10 @@
           "version": "1.00",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Consolas is aimed for use in programming environments and other circumstances where a monospaced font is specified. All characters have the same width, like old typewriters, making it a good choice for personal and business correspondance. The improved Windows font display allowed a design with proportions closer to normal text than traditional monospaced fonts like Courier. This allows for more comfortably reading of extended text on screen. OpenType features include hanging or lining numerals; slashed, dotted and normal zeros; and alternative shapes for a number of lowercase letters. The look of text can be tuned to personal taste by varying the number of bars and waves.",
-          "font": "CONSOLAZ.TTF"
+          "font": "CONSOLAZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -204,7 +249,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTAN.TTF"
+          "font": "CONSTAN.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -214,7 +262,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANB.TTF"
+          "font": "CONSTANB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -224,7 +275,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANI.TTF"
+          "font": "CONSTANI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Constantia",
@@ -234,7 +288,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Constantia is a modulated wedge-serif typeface designed primarily for continuous text in both electronic and paper publishing. The design responds to the recent narrowing of the gap between screen readability and traditional print media, exploiting specific aspects of the most recent advances in ClearType rendering, such as sub-pixel positioning. The classic proportions of relatively small x-height and long extenders make Constantia ideal for book and journal publishing, while the slight squareness and open counters ensure that it remains legible even at small sizes.",
-          "font": "CONSTANZ.TTF"
+          "font": "CONSTANZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -249,7 +306,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBEL.TTF"
+          "font": "CORBEL.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -259,7 +319,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELB.TTF"
+          "font": "CORBELB.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -269,7 +332,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELI.TTF"
+          "font": "CORBELI.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Corbel",
@@ -279,7 +345,10 @@
           "version": "1.01",
           "copyright": "© 2005 Microsoft Corporation. All Rights Reserved.",
           "description": "Corbel is designed to give an uncluttered and clean appearance on screen. The letter forms are open with soft, flowing curves. It is legible, clear and functional at small sizes. At larger sizes the detailing and style of the shapes is more apparent resulting in a modern sans serif type with a wide range of possible uses.",
-          "font": "CORBELZ.TTF"
+          "font": "CORBELZ.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }
@@ -298,7 +367,10 @@
               "post_script_name": "Cambria",
               "version": "1.02",
               "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design."
+              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -312,7 +384,10 @@
               "post_script_name": "CambriaMath",
               "version": "1.02",
               "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design."
+              "description": "Cambria has been designed for on-screen reading and to look good when printed at small sizes. It has very even spacing and proportions. Diagonal and vertical hairlines and serifs are relatively strong, while horizontal serifs are small and intend to emphasize stroke endings rather than stand out themselves. This principle is most noticeable in the italics where the lowercase characters are subdued in style to be at their best as elements of word-images. When Cambria is used for captions at sizes over 20 point, the  inter-character spacing should be slightly reduced for best results. The design isn't just intended for business documents: The regular weight has been extended with a large set of math and science symbols. The Greek and Cyrillic has been designed under close supervision of an international team of experts, who aimed to set a historical new standard in multi-script type design.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

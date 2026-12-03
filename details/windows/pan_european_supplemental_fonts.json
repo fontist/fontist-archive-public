@@ -1,0 +1,828 @@
+{
+  "slug": "windows/pan_european_supplemental_fonts",
+  "name": "Pan European Supplemental Fonts",
+  "description": "Pan-European Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "pan_european_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.PanEuropeanSupplementalFonts~~~~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Arial Nova",
+      "styles": [
+        {
+          "family_name": "Arial Nova",
+          "type": "Light",
+          "variable_font": false,
+          "font": "ArialNova-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "ArialNova-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "ArialNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "ArialNova-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "ArialNova-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "ArialNova-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arial Nova Cond",
+      "styles": [
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Light",
+          "variable_font": false,
+          "font": "ArialNovaCond-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "ArialNovaCond-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "ArialNovaCond.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "ArialNovaCond-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "ArialNovaCond-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Arial Nova Cond",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "ArialNovaCond-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Georgia Pro",
+      "styles": [
+        {
+          "family_name": "Georgia Pro",
+          "type": "Light",
+          "variable_font": false,
+          "font": "GeorgiaPro-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "GeorgiaPro-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Semibold",
+          "variable_font": false,
+          "font": "GeorgiaPro-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Semibold Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-SemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "GeorgiaPro-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Black",
+          "variable_font": false,
+          "font": "GeorgiaPro-Black.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro",
+          "type": "Black Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-BlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Georgia Pro Cond",
+      "styles": [
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Light",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondRegular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Semibold",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Semibold Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Black",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondBlack.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Georgia Pro Cond",
+          "type": "Black Italic",
+          "variable_font": false,
+          "font": "GeorgiaPro-CondBlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gill Sans Nova",
+      "styles": [
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Light",
+          "variable_font": false,
+          "font": "GillSansLightNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "GillSansLightItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "GillSansNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "GillSansItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "GillSansBoNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "GillSansBoItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova",
+          "type": "Ultra Bold",
+          "variable_font": false,
+          "font": "GillSansUltraBoNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gill Sans Nova Cond",
+      "styles": [
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Light",
+          "variable_font": false,
+          "font": "GillSansCondLightNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "GillSansCondLightItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "GillSansCondNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "GillSansCondItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "GillSansCondBoNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "GillSansCondBoItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Extra Bold",
+          "variable_font": false,
+          "font": "GillSansCondExtraNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Extra Bold Italic",
+          "variable_font": false,
+          "font": "GillSansCondExtraItNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Gill Sans Nova Cond",
+          "type": "Ultra Bold",
+          "variable_font": false,
+          "font": "GillSansCondUltraBoNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Neue Haas Grotesk Text Pro",
+      "styles": [
+        {
+          "family_name": "Neue Haas Grotesk Text Pro",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "NHaasGroteskTXPro-Rg.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Neue Haas Grotesk Text Pro",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "NHaasGroteskTXPro-It.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rockwell Nova",
+      "styles": [
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "RockwellNova.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "RockwellNova-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "RockwellNova-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "RockwellNova-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Extra Bold",
+          "variable_font": false,
+          "font": "RockwellNova-ExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Extra Bold Italic",
+          "variable_font": false,
+          "font": "RockwellNova-ExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Light",
+          "variable_font": false,
+          "font": "RockwellNova-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "RockwellNova-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rockwell Nova Cond",
+      "styles": [
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "RockwellNovaCond.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "RockwellNovaCond-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "RockwellNovaCond-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "RockwellNovaCond-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Light",
+          "variable_font": false,
+          "font": "RockwellNovaCond-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Rockwell Nova Cond",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "RockwellNovaCond-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Verdana Pro",
+      "styles": [
+        {
+          "family_name": "Verdana Pro",
+          "type": "Light",
+          "variable_font": false,
+          "font": "VerdanaPro-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "VerdanaPro-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "SemiBold",
+          "variable_font": false,
+          "font": "VerdanaPro-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "SemiBold Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-SemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "VerdanaPro-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Black",
+          "variable_font": false,
+          "font": "VerdanaPro-Black.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro",
+          "type": "Black Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-BlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Verdana Pro Cond",
+      "styles": [
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Light",
+          "variable_font": false,
+          "font": "VerdanaPro-CondLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Light Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-CondLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "VerdanaPro-CondRegular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-CondItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "SemiBold",
+          "variable_font": false,
+          "font": "VerdanaPro-CondSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "SemiBold Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-CondSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "VerdanaPro-CondBold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-CondBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Black",
+          "variable_font": false,
+          "font": "VerdanaPro-CondBlack.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Verdana Pro Cond",
+          "type": "Black Italic",
+          "variable_font": false,
+          "font": "VerdanaPro-CondBlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

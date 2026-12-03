@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T08:51:36Z",
+  "generated_at": "2026-12-01T08:39:07Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-xez27p/extracted/archive/AssetData/YuMincho.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-8imorz/extracted/archive/AssetData/YuMincho.ttc",
     "source_sha256": "f6a6b8a8637b1abd04ceac4d8a4d21c47f229ce8318a13487add6bf3615dbbd4",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 4,
     "num_fonts_in_source": 6,
-    "family_name": "YuMincho Medium",
+    "family_name": "YuMincho +36p Kana Demibold",
     "subfamily_name": "Regular",
-    "full_name": "YuMincho Medium",
-    "postscript_name": "YuMin-Medium",
+    "full_name": "YuMincho +36p Kana Demibold",
+    "postscript_name": "YuMin_36pKn-Demibold",
     "version": "11.1d4e1",
     "font_revision": 2.1999969482421875,
-    "weight_class": 500,
+    "weight_class": 600,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 2 5 0 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "2 2 6 0 0 0 0 0 0 0",
     "total_codepoints": 15882,
     "total_glyphs": 23268,
     "cmap_subtables": [
@@ -19756,9 +19756,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:51:39Z"
+    "generated_at": "2026-12-01T08:39:10Z"
   },
   "totals": {
     "assigned_codepoints_total": 87974,

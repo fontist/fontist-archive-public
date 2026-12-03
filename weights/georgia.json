@@ -1,0 +1,37 @@
+{
+  "formula_path": "georgia.yml",
+  "faces": [
+    {
+      "ps_name": "Georgia",
+      "family_name": "Georgia",
+      "type": "Regular",
+      "font_file": "Georgia.TTF",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Georgia-Italic",
+      "family_name": "Georgia",
+      "type": "Italic",
+      "font_file": "Georgiai.TTF",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Georgia-Bold",
+      "family_name": "Georgia",
+      "type": "Bold",
+      "font_file": "Georgiab.TTF",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Georgia-BoldItalic",
+      "family_name": "Georgia",
+      "type": "Bold Italic",
+      "font_file": "Georgiaz.TTF",
+      "font_index": 0,
+      "weight_class": 700
+    }
+  ]
+}

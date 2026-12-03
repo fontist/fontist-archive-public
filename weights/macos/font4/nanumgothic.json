@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font4/nanumgothic.yml",
+  "faces": [
+    {
+      "ps_name": "NanumGothicBold",
+      "family_name": "NanumGothic",
+      "type": "Bold",
+      "font_file": "NanumGothic.ttc",
+      "font_index": 1,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NanumGothic",
+      "family_name": "NanumGothic",
+      "type": "Regular",
+      "font_file": "NanumGothic.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NanumGothicExtraBold",
+      "family_name": "NanumGothic ExtraBold",
+      "type": "ExtraBold",
+      "font_file": "NanumGothic.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    }
+  ]
+}

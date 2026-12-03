@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T08:55:19Z",
+  "generated_at": "2026-12-01T08:41:56Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-wswtx1/extracted/archive/AssetData/BookmanOldStyle.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-42170-9ele2a/extracted/archive/AssetData/BookmanOldStyle.ttc",
     "source_sha256": "167aea2d6c934d29bd701b43075d50633bdfdd99ec3c3d2fcdaf9c2a14650eac",
     "source_format": "ttc",
-    "font_index": 3,
+    "font_index": 0,
     "num_fonts_in_source": 4,
     "family_name": "Bookman Old Style",
-    "subfamily_name": "Bold Italic",
-    "full_name": "Bookman Old Style Bold Italic",
-    "postscript_name": "BookmanOldStyle-BoldItalic",
+    "subfamily_name": "Regular",
+    "full_name": "Bookman Old Style",
+    "postscript_name": "BookmanOldStyle",
     "version": "13.0d1e3",
     "font_revision": 2.3600006103515625,
-    "weight_class": 600,
+    "weight_class": 300,
     "width_class": 5,
-    "italic": true,
-    "bold": true,
-    "panose": "2 5 8 4 4 5 5 9 2 4",
+    "italic": null,
+    "bold": null,
+    "panose": "2 5 6 4 5 5 5 2 2 4",
     "total_codepoints": 671,
     "total_glyphs": 669,
     "cmap_subtables": [
@@ -406,9 +406,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:55:19Z"
+    "generated_at": "2026-12-01T08:41:56Z"
   },
   "totals": {
     "assigned_codepoints_total": 9240,

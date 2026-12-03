@@ -1,0 +1,129 @@
+{
+  "slug": "windows/korean_supplemental_fonts",
+  "name": "Korean Supplemental Fonts",
+  "description": "Korean Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "korean_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Kore~~~und-KORE~0.0.1.0",
+      "format": "ttc"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Batang",
+      "styles": [
+        {
+          "family_name": "Batang",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Batang.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BatangChe",
+      "styles": [
+        {
+          "family_name": "BatangChe",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Batang.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dotum",
+      "styles": [
+        {
+          "family_name": "Dotum",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gulim.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DotumChe",
+      "styles": [
+        {
+          "family_name": "DotumChe",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gulim.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gulim",
+      "styles": [
+        {
+          "family_name": "Gulim",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gulim.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GulimChe",
+      "styles": [
+        {
+          "family_name": "GulimChe",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Gulim.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gungsuh",
+      "styles": [
+        {
+          "family_name": "Gungsuh",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Batang.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GungsuhChe",
+      "styles": [
+        {
+          "family_name": "GungsuhChe",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Batang.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

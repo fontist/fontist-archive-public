@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-07-24T10:59:09Z",
+  "generated_at": "2026-12-01T10:38:01Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4885-t4g9em/extracted/archive/AssetData/Shree714.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-95021-l8q23w/extracted/archive/AssetData/Shree714.ttc",
     "source_sha256": "33aa7bd99829cb4f29e5023d224078a26d5947bb89c031a440410b8ebbde47b4",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 4,
     "family_name": "Shree Devanagari 714",
-    "subfamily_name": "Regular",
-    "full_name": "Shree Devanagari 714",
-    "postscript_name": "ShreeDev0714",
+    "subfamily_name": "Bold",
+    "full_name": "Shree Devanagari 714 Bold",
+    "postscript_name": "ShreeDev0714-Bold",
     "version": "20.0d1e2",
     "font_revision": 1.0,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 0 6 0 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "2 0 8 0 0 0 0 0 0 0",
     "total_codepoints": 345,
     "total_glyphs": 563,
     "cmap_subtables": [
-      0,
-      4
+      4,
+      6
     ],
     "codepoint_ranges": [
       {
@@ -130,9 +130,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:59:09Z"
+    "generated_at": "2026-12-01T10:38:01Z"
   },
   "totals": {
     "assigned_codepoints_total": 1377,

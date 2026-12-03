@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260506003727/https://codeload.github.com/googlefonts/carlito/zip/64cab86c9b602088697294736b86f2831f3f44be"
       ],
       "sha256": "98f42810c77c77a9b3495066dcdb831edfbdbfd65c16caf4c849bf42d440607a",
-      "file_size": 1168773
+      "file_size": 1168773,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "version": "1.103; Beta1; all basic design good, some composites may be off;; ttfautohint (v0.96) -l 8 -r 50 -G 200 -x 0 -w \"G\" -W -f",
           "copyright": "Copyright (c) 2010-2013 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Carlito\". Licensed under the SIL Open Font License, Version 1.1.",
           "description": "Carlito is a sanserif typeface family based on Lato.",
-          "font": "Carlito-Bold.ttf"
+          "font": "Carlito-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Carlito",
@@ -40,7 +44,10 @@
           "version": "1.103; Beta1; Latin basic design good, other scripts temporary, some composites may be off;; ttfautohint (v0.96) -l 8 -r 50 -G 200 -x 0 -w \"G\" -W -f",
           "copyright": "Copyright (c) 2010-2013 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Carlito\". Licensed under the SIL Open Font License, Version 1.1.",
           "description": "Carlito is a sanserif typeface family based on Lato.",
-          "font": "Carlito-BoldItalic.ttf"
+          "font": "Carlito-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Carlito",
@@ -50,7 +57,10 @@
           "version": "1.103; Beta1; Latin basic design good, other scripts temporary, some composites may be off;; ttfautohint (v0.96) -l 8 -r 50 -G 200 -x 0 -w \"G\" -W -f",
           "copyright": "Copyright (c) 2010-2013 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Carlito\". Licensed under the SIL Open Font License, Version 1.1.",
           "description": "Carlito is a sanserif typeface family based on Lato.",
-          "font": "Carlito-Italic.ttf"
+          "font": "Carlito-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Carlito",
@@ -60,7 +70,10 @@
           "version": "1.103; Beta1; all basic design good, some composites may be off;; ttfautohint (v0.96) -l 8 -r 50 -G 200 -x 0 -w \"G\" -W -f",
           "copyright": "Copyright (c) 2010-2013 by tyPoland Lukasz Dziedzic with Reserved Font Name \"Carlito\". Licensed under the SIL Open Font License, Version 1.1.",
           "description": "Carlito is a sanserif typeface family based on Lato.",
-          "font": "Carlito-Regular.ttf"
+          "font": "Carlito-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

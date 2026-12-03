@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/ibm_plex_sans.yml",
+  "faces": [
+    {
+      "ps_name": "IBMPlexSans-Regular",
+      "family_name": "IBM Plex Sans",
+      "type": "Regular",
+      "font_file": "IBMPlexSans[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "IBMPlexSans-Italic",
+      "family_name": "IBM Plex Sans",
+      "type": "Italic",
+      "font_file": "IBMPlexSans-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

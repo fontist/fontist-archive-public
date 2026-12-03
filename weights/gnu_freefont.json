@@ -1,0 +1,101 @@
+{
+  "formula_path": "gnu_freefont.yml",
+  "faces": [
+    {
+      "ps_name": "FreeMono",
+      "family_name": "FreeMono",
+      "type": "Regular",
+      "font_file": "FreeMono.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FreeMonoBold",
+      "family_name": "FreeMono",
+      "type": "Bold",
+      "font_file": "FreeMonoBold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "FreeMonoBoldOblique",
+      "family_name": "FreeMono",
+      "type": "Bold Oblique",
+      "font_file": "FreeMonoBoldOblique.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "FreeMonoOblique",
+      "family_name": "FreeMono",
+      "type": "Oblique",
+      "font_file": "FreeMonoOblique.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FreeSans",
+      "family_name": "FreeSans",
+      "type": "Regular",
+      "font_file": "FreeSans.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FreeSansBold",
+      "family_name": "FreeSans",
+      "type": "Bold",
+      "font_file": "FreeSansBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "FreeSansBoldOblique",
+      "family_name": "FreeSans",
+      "type": "Bold Oblique",
+      "font_file": "FreeSansBoldOblique.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "FreeSansOblique",
+      "family_name": "FreeSans",
+      "type": "Oblique",
+      "font_file": "FreeSansOblique.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FreeSerif",
+      "family_name": "FreeSerif",
+      "type": "Regular",
+      "font_file": "FreeSerif.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FreeSerifBold",
+      "family_name": "FreeSerif",
+      "type": "Bold",
+      "font_file": "FreeSerifBold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "FreeSerifBoldItalic",
+      "family_name": "FreeSerif",
+      "type": "Bold Italic",
+      "font_file": "FreeSerifBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "FreeSerifItalic",
+      "family_name": "FreeSerif",
+      "type": "Italic",
+      "font_file": "FreeSerifItalic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

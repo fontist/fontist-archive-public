@@ -1,0 +1,63 @@
+{
+  "slug": "windows/bangla_script_supplemental_fonts",
+  "name": "Bangla Script Supplemental Fonts",
+  "description": "Bangla Script Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "bangla_script_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Beng~~~und-BENG~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Shonar Bangla",
+      "styles": [
+        {
+          "family_name": "Shonar Bangla",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Shonar.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Shonar Bangla",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Shonarb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vrinda",
+      "styles": [
+        {
+          "family_name": "Vrinda",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Vrinda.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Vrinda",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Vrindab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

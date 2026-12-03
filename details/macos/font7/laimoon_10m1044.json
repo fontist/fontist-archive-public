@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/afa1f1fc662e4a42e821d73937c5191fea969a06.zip"
       ],
       "sha256": "076ca14e592aaa0b9e41a1ac62ca1ff7afa0e95cded3bb89df6383b7a25362f8",
-      "file_size": 30194
+      "file_size": 30194,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Laimoon PUA",
               "post_script_name": ".LaimoonPUA",
               "version": "13.0d1e5",
-              "copyright": ".Laimoon PUA (c) 2013 Diwan Software Ltd."
+              "copyright": ".Laimoon PUA (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Laimoon Regular",
               "post_script_name": "Laimoon",
               "version": "13.0d1e5",
-              "copyright": "Laimoon (c) 2013 Diwan Software Ltd."
+              "copyright": "Laimoon (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

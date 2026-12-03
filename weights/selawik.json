@@ -1,0 +1,45 @@
+{
+  "formula_path": "selawik.yml",
+  "faces": [
+    {
+      "ps_name": "Selawik-Bold",
+      "family_name": "Selawik",
+      "type": "Bold",
+      "font_file": "selawkb.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Selawik-Regular",
+      "family_name": "Selawik",
+      "type": "Regular",
+      "font_file": "selawk.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Selawik-Light",
+      "family_name": "Selawik Light",
+      "type": "Regular",
+      "font_file": "selawkl.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Selawik-Semibold",
+      "family_name": "Selawik Semibold",
+      "type": "Regular",
+      "font_file": "selawksb.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Selawik-Semilight",
+      "family_name": "Selawik Semilight",
+      "type": "Regular",
+      "font_file": "selawksl.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

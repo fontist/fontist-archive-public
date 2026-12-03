@@ -1,0 +1,572 @@
+{
+  "slug": "windows/thai_supplemental_fonts",
+  "name": "Thai Supplemental Fonts",
+  "description": "Thai Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "thai_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Thai~~~und-THAI~0.0.1.0"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Angsana New",
+      "styles": [
+        {
+          "family_name": "Angsana New",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Angsana New",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Angsana New",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Angsana New",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AngsanaUPC",
+      "styles": [
+        {
+          "family_name": "AngsanaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "AngsanaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "AngsanaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "AngsanaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Angsana.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Browallia New",
+      "styles": [
+        {
+          "family_name": "Browallia New",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Browallia New",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Browallia New",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Browallia New",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BrowalliaUPC",
+      "styles": [
+        {
+          "family_name": "BrowalliaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "BrowalliaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "BrowalliaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "BrowalliaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Browalia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cordia New",
+      "styles": [
+        {
+          "family_name": "Cordia New",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Cordia New",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Cordia New",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Cordia New",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CordiaUPC",
+      "styles": [
+        {
+          "family_name": "CordiaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "CordiaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "CordiaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "CordiaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Cordia.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DilleniaUPC",
+      "styles": [
+        {
+          "family_name": "DilleniaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcdl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "DilleniaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcdi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "DilleniaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upcdb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "DilleniaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upcdbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EucrosiaUPC",
+      "styles": [
+        {
+          "family_name": "EucrosiaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcel.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "EucrosiaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcei.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "EucrosiaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upceb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "EucrosiaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upcebi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FreesiaUPC",
+      "styles": [
+        {
+          "family_name": "FreesiaUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcfl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "FreesiaUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcfi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "FreesiaUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upcfb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "FreesiaUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upcfbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IrisUPC",
+      "styles": [
+        {
+          "family_name": "IrisUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcil.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "IrisUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcii.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "IrisUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upcib.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "IrisUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upcibi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JasmineUPC",
+      "styles": [
+        {
+          "family_name": "JasmineUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcjl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "JasmineUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcji.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "JasmineUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upcjb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "JasmineUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upcjbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KodchiangUPC",
+      "styles": [
+        {
+          "family_name": "KodchiangUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upckl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "KodchiangUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcki.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "KodchiangUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upckb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "KodchiangUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upckbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Leelawadee",
+      "styles": [
+        {
+          "family_name": "Leelawadee",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Leelawad.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Leelawadee",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Leelawdb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LilyUPC",
+      "styles": [
+        {
+          "family_name": "LilyUPC",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Upcll.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "LilyUPC",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Upcli.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "LilyUPC",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Upclb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "LilyUPC",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Upclbi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

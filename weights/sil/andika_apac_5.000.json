@@ -1,0 +1,517 @@
+{
+  "formula_path": "sil/andika_apac_5.000.yml",
+  "faces": [
+    {
+      "ps_name": "AndikaAPac-Regular",
+      "family_name": "Andika APac",
+      "type": "Regular",
+      "font_file": "AndikaAPac-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaAfr-Regular",
+      "family_name": "Andika Afr",
+      "type": "Regular",
+      "font_file": "AndikaAfr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaAm-Regular",
+      "family_name": "Andika Am",
+      "type": "Regular",
+      "font_file": "AndikaAm-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaCyr-Regular",
+      "family_name": "Andika Cyr",
+      "type": "Regular",
+      "font_file": "AndikaCyr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaCyrE-Regular",
+      "family_name": "Andika CyrE",
+      "type": "Regular",
+      "font_file": "AndikaCyrE-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaEur-Regular",
+      "family_name": "Andika Eur",
+      "type": "Regular",
+      "font_file": "AndikaEur-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaPhon-Regular",
+      "family_name": "Andika Phon",
+      "type": "Regular",
+      "font_file": "AndikaPhon-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AndikaViet-Regular",
+      "family_name": "Andika Viet",
+      "type": "Regular",
+      "font_file": "AndikaViet-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAPac-Bold",
+      "family_name": "Charis SIL APac",
+      "type": "Bold",
+      "font_file": "CharisSILAPac-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAPac-BoldItalic",
+      "family_name": "Charis SIL APac",
+      "type": "Bold Italic",
+      "font_file": "CharisSILAPac-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAPac-Italic",
+      "family_name": "Charis SIL APac",
+      "type": "Italic",
+      "font_file": "CharisSILAPac-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAPac-Regular",
+      "family_name": "Charis SIL APac",
+      "type": "Regular",
+      "font_file": "CharisSILAPac-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAfr-Bold",
+      "family_name": "Charis SIL Afr",
+      "type": "Bold",
+      "font_file": "CharisSILAfr-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAfr-BoldItalic",
+      "family_name": "Charis SIL Afr",
+      "type": "Bold Italic",
+      "font_file": "CharisSILAfr-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAfr-Italic",
+      "family_name": "Charis SIL Afr",
+      "type": "Italic",
+      "font_file": "CharisSILAfr-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAfr-Regular",
+      "family_name": "Charis SIL Afr",
+      "type": "Regular",
+      "font_file": "CharisSILAfr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAm-Bold",
+      "family_name": "Charis SIL Am",
+      "type": "Bold",
+      "font_file": "CharisSILAm-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAm-BoldItalic",
+      "family_name": "Charis SIL Am",
+      "type": "Bold Italic",
+      "font_file": "CharisSILAm-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILAm-Italic",
+      "family_name": "Charis SIL Am",
+      "type": "Italic",
+      "font_file": "CharisSILAm-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILAm-Regular",
+      "family_name": "Charis SIL Am",
+      "type": "Regular",
+      "font_file": "CharisSILAm-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILCyr-Bold",
+      "family_name": "Charis SIL Cyr",
+      "type": "Bold",
+      "font_file": "CharisSILCyr-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILCyr-BoldItalic",
+      "family_name": "Charis SIL Cyr",
+      "type": "Bold Italic",
+      "font_file": "CharisSILCyr-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILCyr-Italic",
+      "family_name": "Charis SIL Cyr",
+      "type": "Italic",
+      "font_file": "CharisSILCyr-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILCyr-Regular",
+      "family_name": "Charis SIL Cyr",
+      "type": "Regular",
+      "font_file": "CharisSILCyr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILCyrE-Bold",
+      "family_name": "Charis SIL CyrE",
+      "type": "Bold",
+      "font_file": "CharisSILCyrE-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILCyrE-BoldItalic",
+      "family_name": "Charis SIL CyrE",
+      "type": "Bold Italic",
+      "font_file": "CharisSILCyrE-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILCyrE-Italic",
+      "family_name": "Charis SIL CyrE",
+      "type": "Italic",
+      "font_file": "CharisSILCyrE-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILCyrE-Regular",
+      "family_name": "Charis SIL CyrE",
+      "type": "Regular",
+      "font_file": "CharisSILCyrE-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILEur-Bold",
+      "family_name": "Charis SIL Eur",
+      "type": "Bold",
+      "font_file": "CharisSILEur-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILEur-BoldItalic",
+      "family_name": "Charis SIL Eur",
+      "type": "Bold Italic",
+      "font_file": "CharisSILEur-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILEur-Italic",
+      "family_name": "Charis SIL Eur",
+      "type": "Italic",
+      "font_file": "CharisSILEur-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILEur-Regular",
+      "family_name": "Charis SIL Eur",
+      "type": "Regular",
+      "font_file": "CharisSILEur-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILPhon-Bold",
+      "family_name": "Charis SIL Phon",
+      "type": "Bold",
+      "font_file": "CharisSILPhon-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILPhon-BoldItalic",
+      "family_name": "Charis SIL Phon",
+      "type": "Bold Italic",
+      "font_file": "CharisSILPhon-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILPhon-Italic",
+      "family_name": "Charis SIL Phon",
+      "type": "Italic",
+      "font_file": "CharisSILPhon-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILPhon-Regular",
+      "family_name": "Charis SIL Phon",
+      "type": "Regular",
+      "font_file": "CharisSILPhon-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILViet-Bold",
+      "family_name": "Charis SIL Viet",
+      "type": "Bold",
+      "font_file": "CharisSILViet-B.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILViet-BoldItalic",
+      "family_name": "Charis SIL Viet",
+      "type": "Bold Italic",
+      "font_file": "CharisSILViet-BI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CharisSILViet-Italic",
+      "family_name": "Charis SIL Viet",
+      "type": "Italic",
+      "font_file": "CharisSILViet-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CharisSILViet-Regular",
+      "family_name": "Charis SIL Viet",
+      "type": "Regular",
+      "font_file": "CharisSILViet-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILAPac-Regular",
+      "family_name": "Doulos SIL APac",
+      "type": "Regular",
+      "font_file": "DoulosSILAPac-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILAfr-Regular",
+      "family_name": "Doulos SIL Afr",
+      "type": "Regular",
+      "font_file": "DoulosSILAfr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILAm-Regular",
+      "family_name": "Doulos SIL Am",
+      "type": "Regular",
+      "font_file": "DoulosSILAm-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILCyr-Regular",
+      "family_name": "Doulos SIL Cyr",
+      "type": "Regular",
+      "font_file": "DoulosSILCyr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILCyrE-Regular",
+      "family_name": "Doulos SIL CyrE",
+      "type": "Regular",
+      "font_file": "DoulosSILCyrE-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILEur-Regular",
+      "family_name": "Doulos SIL Eur",
+      "type": "Regular",
+      "font_file": "DoulosSILEur-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILPhon-Regular",
+      "family_name": "Doulos SIL Phon",
+      "type": "Regular",
+      "font_file": "DoulosSILPhon-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DoulosSILViet-Regular",
+      "family_name": "Doulos SIL Viet",
+      "type": "Regular",
+      "font_file": "DoulosSILViet-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAPac-Italic",
+      "family_name": "Gentium Plus APac",
+      "type": "Italic",
+      "font_file": "GentiumPlusAPac-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAPac-Regular",
+      "family_name": "Gentium Plus APac",
+      "type": "Regular",
+      "font_file": "GentiumPlusAPac-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAfr-Italic",
+      "family_name": "Gentium Plus Afr",
+      "type": "Italic",
+      "font_file": "GentiumPlusAfr-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAfr-Regular",
+      "family_name": "Gentium Plus Afr",
+      "type": "Regular",
+      "font_file": "GentiumPlusAfr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAm-Italic",
+      "family_name": "Gentium Plus Am",
+      "type": "Italic",
+      "font_file": "GentiumPlusAm-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusAm-Regular",
+      "family_name": "Gentium Plus Am",
+      "type": "Regular",
+      "font_file": "GentiumPlusAm-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusCyr-Italic",
+      "family_name": "Gentium Plus Cyr",
+      "type": "Italic",
+      "font_file": "GentiumPlusCyr-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusCyr-Regular",
+      "family_name": "Gentium Plus Cyr",
+      "type": "Regular",
+      "font_file": "GentiumPlusCyr-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusCyrE-Italic",
+      "family_name": "Gentium Plus CyrE",
+      "type": "Italic",
+      "font_file": "GentiumPlusCyrE-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusCyrE-Regular",
+      "family_name": "Gentium Plus CyrE",
+      "type": "Regular",
+      "font_file": "GentiumPlusCyrE-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusEur-Italic",
+      "family_name": "Gentium Plus Eur",
+      "type": "Italic",
+      "font_file": "GentiumPlusEur-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusEur-Regular",
+      "family_name": "Gentium Plus Eur",
+      "type": "Regular",
+      "font_file": "GentiumPlusEur-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusPhon-Italic",
+      "family_name": "Gentium Plus Phon",
+      "type": "Italic",
+      "font_file": "GentiumPlusPhon-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusPhon-Regular",
+      "family_name": "Gentium Plus Phon",
+      "type": "Regular",
+      "font_file": "GentiumPlusPhon-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusViet-Italic",
+      "family_name": "Gentium Plus Viet",
+      "type": "Italic",
+      "font_file": "GentiumPlusViet-I.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "GentiumPlusViet-Regular",
+      "family_name": "Gentium Plus Viet",
+      "type": "Regular",
+      "font_file": "GentiumPlusViet-R.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

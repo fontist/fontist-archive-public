@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260505160340/https://software.sil.org/downloads/r/shimenkan/Shimenkan-1.000.zip"
       ],
       "sha256": "8bc2a4c152d0cefaa983deaccb9aeb7cd9b06901579d27ec0ca37b5d3cb7fe1f",
-      "file_size": 651133
+      "file_size": 651133,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "Shimenkan-Bold.ttf"
+          "font": "Shimenkan-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Shimenkan",
@@ -40,7 +44,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "Shimenkan-Regular.ttf"
+          "font": "Shimenkan-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -55,7 +62,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanBook-Bold.ttf"
+          "font": "ShimenkanBook-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Shimenkan Book",
@@ -65,7 +75,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanBook-Regular.ttf"
+          "font": "ShimenkanBook-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -80,7 +93,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanExtraLight-Bold.ttf"
+          "font": "ShimenkanExtraLight-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Shimenkan Extra Light",
@@ -90,7 +106,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanExtraLight-Regular.ttf"
+          "font": "ShimenkanExtraLight-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -105,7 +124,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanLight-Bold.ttf"
+          "font": "ShimenkanLight-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Shimenkan Light",
@@ -115,7 +137,10 @@
           "version": "1.000",
           "copyright": "Copyright (c) 2018-2019, SIL International (http://scripts.sil.org), with Reserved Font Names 'Shimenkan', 'Sapushan', 'Salaowu', and 'Taogu'. Latin glyphs copyright (c) 2010, 2012, 2014 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
           "description": "The Shimenkan family of fonts supports the broad variety of writing systems that use the Miao (Pollard) script.",
-          "font": "ShimenkanLight-Regular.ttf"
+          "font": "ShimenkanLight-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

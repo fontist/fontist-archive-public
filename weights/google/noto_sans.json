@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/noto_sans.yml",
+  "faces": [
+    {
+      "ps_name": "NotoSans-Regular",
+      "family_name": "Noto Sans",
+      "type": "Regular",
+      "font_file": "NotoSans[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-Italic",
+      "family_name": "Noto Sans",
+      "type": "Italic",
+      "font_file": "NotoSans-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

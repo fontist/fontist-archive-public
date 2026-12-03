@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/playfair.yml",
+  "faces": [
+    {
+      "ps_name": "Playfair-5ptSemiExpandedLight",
+      "family_name": "Playfair",
+      "type": "Regular",
+      "font_file": "Playfair[opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Playfair-5ptSemiExpandedLightItalic",
+      "family_name": "Playfair",
+      "type": "Italic",
+      "font_file": "Playfair-Italic[opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/031-72027-2016008009-EE8C6F20-5AAD-11E6-B6EF-CCD8464FE3CA/com_apple_MobileAsset_Font3/849abc59bfd2de1ff8c30180a3e7514becfad1f3.zip"
       ],
       "sha256": "fe20d244d2c1723a11a951b074789fe7ac11acec0ce2ca1bb6c5cff1e81b29b0",
-      "file_size": 7457399
+      "file_size": 7457399,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "DFKaiShu-SB-Estd-BF",
           "version": "12.0d1e4",
           "copyright": "(c) Copyright DynaLab Inc. 1995",
-          "font": "BiauKai.ttf"
+          "font": "BiauKai.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

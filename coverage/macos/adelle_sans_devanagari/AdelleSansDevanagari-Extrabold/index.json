@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T08:54:16Z",
+  "generated_at": "2026-12-01T08:15:51Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-dmu5iz/extracted/archive/AssetData/AdelleSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-5059-veel2/extracted/archive/AssetData/AdelleSans.ttc",
     "source_sha256": "b4e1f36b10b6c3a00f25ad605031ad2c03fae461432b33df64874dc40d760ca9",
     "source_format": "otc",
-    "font_index": 2,
+    "font_index": 3,
     "num_fonts_in_source": 7,
-    "family_name": "Adelle Sans Devanagari",
-    "subfamily_name": "Bold",
-    "full_name": "Adelle Sans Devanagari Bold",
-    "postscript_name": "AdelleSansDevanagari-Bold",
+    "family_name": "Adelle Sans Devanagari Extrabold",
+    "subfamily_name": "Regular",
+    "full_name": "Adelle Sans Devanagari Extrabold",
+    "postscript_name": "AdelleSansDevanagari-Extrabold",
     "version": "15.0d2e1",
     "font_revision": 2.0999908447265625,
-    "weight_class": 700,
+    "weight_class": 800,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 0 5 3 0 0 0 2 0 4",
-    "total_codepoints": 1017,
-    "total_glyphs": 2152,
+    "panose": "0 0 9 0 0 0 0 0 0 0",
+    "total_codepoints": 1028,
+    "total_glyphs": 2151,
     "cmap_subtables": [
       4
     ],
@@ -493,12 +493,20 @@
         "last_cp": 11019
       },
       {
+        "first_cp": 63171,
+        "last_cp": 63171
+      },
+      {
         "first_cp": 63201,
         "last_cp": 63202
       },
       {
         "first_cp": 63205,
         "last_cp": 63208
+      },
+      {
+        "first_cp": 63518,
+        "last_cp": 63527
       },
       {
         "first_cp": 64256,
@@ -709,13 +717,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:54:16Z"
+    "generated_at": "2026-12-01T08:15:51Z"
   },
   "totals": {
     "assigned_codepoints_total": 10221,
-    "covered_codepoints_total": 1017,
+    "covered_codepoints_total": 1028,
     "blocks_touched": 26,
     "blocks_complete": 3,
     "blocks_partial": 23,
@@ -727,8 +735,8 @@
       "plane": 0,
       "blocks_total": 26,
       "assigned_total": 10221,
-      "covered_total": 1017,
-      "coverage_percent": 9.95
+      "covered_total": 1028,
+      "coverage_percent": 10.06
     }
   ],
   "block_summaries": [
@@ -3124,9 +3132,9 @@
       "range": "U+E000–U+F8FF",
       "plane": 0,
       "total_assigned": 6400,
-      "covered_count": 6,
-      "missing_count": 6394,
-      "coverage_percent": 0.09,
+      "covered_count": 17,
+      "missing_count": 6383,
+      "coverage_percent": 0.27,
       "status": "PARTIAL",
       "missing_codepoints": [
         57344,
@@ -8956,7 +8964,6 @@
         63168,
         63169,
         63170,
-        63171,
         63172,
         63173,
         63174,
@@ -9297,16 +9304,6 @@
         63515,
         63516,
         63517,
-        63518,
-        63519,
-        63520,
-        63521,
-        63522,
-        63523,
-        63524,
-        63525,
-        63526,
-        63527,
         63528,
         63529,
         63530,

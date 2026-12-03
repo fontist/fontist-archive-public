@@ -1,9 +1,9 @@
 {
   "slug": "macos/font6/gurmukhi_mn",
   "redistributable": false,
-  "total_codepoints": 197,
-  "supported_blocks": 10,
-  "total_blocks": 10,
+  "total_codepoints": 196,
+  "supported_blocks": 9,
+  "total_blocks": 9,
   "planes": {
     "bmp": true,
     "smp": false,
@@ -202,7 +202,6 @@
     8220,
     8221,
     8226,
-    8377,
     8729,
     9676,
     9772,
@@ -343,15 +342,6 @@
         124,
         125,
         126
-      ]
-    },
-    {
-      "name": "Currency_Symbols",
-      "range": "U+20A0–U+20C1",
-      "start": 8352,
-      "end": 8385,
-      "codepoints": [
-        8377
       ]
     },
     {

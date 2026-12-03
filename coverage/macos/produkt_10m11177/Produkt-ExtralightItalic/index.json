@@ -1,30 +1,34 @@
 {
-  "generated_at": "2026-07-24T10:56:29Z",
+  "generated_at": "2026-12-01T10:35:45Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4885-81cegz/extracted/archive/AssetData/Produkt.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-95021-xsxfzb/extracted/archive/AssetData/Produkt.ttc",
     "source_sha256": "c3f204deb6cb062d392ff34f9a4d4845400b7a9615ab9d8582495ab4bdde748c",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 7,
     "num_fonts_in_source": 8,
-    "family_name": "Produkt Regular",
-    "subfamily_name": "Regular",
-    "full_name": "Produkt Regular Regular",
-    "postscript_name": "Produkt-Regular",
+    "family_name": "Produkt Extralight",
+    "subfamily_name": "Italic",
+    "full_name": "Produkt Extralight Italic",
+    "postscript_name": "Produkt-ExtralightItalic",
     "version": "15.0d1e7",
     "font_revision": 1.0009918212890625,
-    "weight_class": 400,
+    "weight_class": 200,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 402,
-    "total_glyphs": 527,
+    "total_codepoints": 403,
+    "total_glyphs": 528,
     "cmap_subtables": [
       4,
       6
     ],
     "codepoint_ranges": [
+      {
+        "first_cp": 0,
+        "last_cp": 0
+      },
       {
         "first_cp": 32,
         "last_cp": 126
@@ -182,13 +186,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:56:29Z"
+    "generated_at": "2026-12-01T10:35:45Z"
   },
   "totals": {
     "assigned_codepoints_total": 8087,
-    "covered_codepoints_total": 402,
+    "covered_codepoints_total": 403,
     "blocks_touched": 14,
     "blocks_complete": 0,
     "blocks_partial": 14,
@@ -200,8 +204,8 @@
       "plane": 0,
       "blocks_total": 14,
       "assigned_total": 8087,
-      "covered_total": 402,
-      "coverage_percent": 4.97
+      "covered_total": 403,
+      "coverage_percent": 4.98
     }
   ],
   "block_summaries": [
@@ -212,12 +216,11 @@
       "range": "U+0000–U+007F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 95,
-      "missing_count": 33,
-      "coverage_percent": 74.22,
+      "covered_count": 96,
+      "missing_count": 32,
+      "coverage_percent": 75.0,
       "status": "PARTIAL",
       "missing_codepoints": [
-        0,
         1,
         2,
         3,
@@ -8102,8 +8105,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 112,
-      "coverage_percent": 1.23,
+      "covered_total": 113,
+      "coverage_percent": 1.24,
       "status": "PARTIAL"
     }
   ]

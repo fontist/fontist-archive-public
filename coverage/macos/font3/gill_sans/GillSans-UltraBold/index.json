@@ -1,88 +1,140 @@
 {
-  "generated_at": "2026-07-24T08:40:46Z",
+  "generated_at": "2026-12-01T08:28:34Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-tcio1/extracted/archive/AssetData/GillSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-e8rwx0/extracted/archive/AssetData/GillSans.ttc",
     "source_sha256": "37d6fabe1a85ccbb3426b7fd0b36066ccc18ff4bbfe55867b8957a21a84dbc98",
     "source_format": "ttc",
-    "font_index": 8,
+    "font_index": 6,
     "num_fonts_in_source": 9,
     "family_name": "Gill Sans",
-    "subfamily_name": "Light Italic",
-    "full_name": "Gill Sans Light Italic",
-    "postscript_name": "GillSans-LightItalic",
+    "subfamily_name": "UltraBold",
+    "full_name": "Gill Sans UltraBold",
+    "postscript_name": "GillSans-UltraBold",
     "version": "9.0d7e8",
     "font_revision": 1.0,
-    "weight_class": 300,
+    "weight_class": 1000,
     "width_class": 5,
-    "italic": true,
-    "bold": null,
-    "panose": "2 11 3 2 2 1 4 9 2 3",
-    "total_codepoints": 397,
-    "total_glyphs": 423,
+    "italic": null,
+    "bold": true,
+    "panose": "2 11 11 4 2 1 4 2 2 3",
+    "total_codepoints": 1216,
+    "total_glyphs": 1322,
     "cmap_subtables": [
       4
     ],
     "codepoint_ranges": [
-      {
-        "first_cp": 0,
-        "last_cp": 0
-      },
-      {
-        "first_cp": 8,
-        "last_cp": 10
-      },
-      {
-        "first_cp": 13,
-        "last_cp": 13
-      },
-      {
-        "first_cp": 29,
-        "last_cp": 29
-      },
       {
         "first_cp": 32,
         "last_cp": 126
       },
       {
         "first_cp": 160,
-        "last_cp": 255
-      },
-      {
-        "first_cp": 260,
-        "last_cp": 263
-      },
-      {
-        "first_cp": 280,
-        "last_cp": 281
-      },
-      {
-        "first_cp": 305,
-        "last_cp": 305
-      },
-      {
-        "first_cp": 321,
-        "last_cp": 324
-      },
-      {
-        "first_cp": 338,
-        "last_cp": 339
-      },
-      {
-        "first_cp": 346,
-        "last_cp": 347
-      },
-      {
-        "first_cp": 352,
-        "last_cp": 353
-      },
-      {
-        "first_cp": 376,
         "last_cp": 382
       },
       {
         "first_cp": 402,
         "last_cp": 402
+      },
+      {
+        "first_cp": 416,
+        "last_cp": 417
+      },
+      {
+        "first_cp": 431,
+        "last_cp": 432
+      },
+      {
+        "first_cp": 448,
+        "last_cp": 449
+      },
+      {
+        "first_cp": 451,
+        "last_cp": 483
+      },
+      {
+        "first_cp": 486,
+        "last_cp": 493
+      },
+      {
+        "first_cp": 496,
+        "last_cp": 501
+      },
+      {
+        "first_cp": 504,
+        "last_cp": 537
+      },
+      {
+        "first_cp": 542,
+        "last_cp": 543
+      },
+      {
+        "first_cp": 550,
+        "last_cp": 563
+      },
+      {
+        "first_cp": 592,
+        "last_cp": 596
+      },
+      {
+        "first_cp": 598,
+        "last_cp": 609
+      },
+      {
+        "first_cp": 613,
+        "last_cp": 619
+      },
+      {
+        "first_cp": 621,
+        "last_cp": 621
+      },
+      {
+        "first_cp": 623,
+        "last_cp": 630
+      },
+      {
+        "first_cp": 632,
+        "last_cp": 641
+      },
+      {
+        "first_cp": 643,
+        "last_cp": 645
+      },
+      {
+        "first_cp": 647,
+        "last_cp": 655
+      },
+      {
+        "first_cp": 658,
+        "last_cp": 658
+      },
+      {
+        "first_cp": 660,
+        "last_cp": 664
+      },
+      {
+        "first_cp": 666,
+        "last_cp": 666
+      },
+      {
+        "first_cp": 668,
+        "last_cp": 668
+      },
+      {
+        "first_cp": 670,
+        "last_cp": 676
+      },
+      {
+        "first_cp": 678,
+        "last_cp": 679
+      },
+      {
+        "first_cp": 681,
+        "last_cp": 685
+      },
+      {
+        "first_cp": 699,
+        "last_cp": 700
       },
       {
         "first_cp": 710,
@@ -97,100 +149,80 @@
         "last_cp": 733
       },
       {
+        "first_cp": 750,
+        "last_cp": 750
+      },
+      {
         "first_cp": 768,
         "last_cp": 772
       },
       {
         "first_cp": 774,
-        "last_cp": 776
-      },
-      {
-        "first_cp": 778,
         "last_cp": 780
       },
       {
-        "first_cp": 807,
+        "first_cp": 783,
+        "last_cp": 783
+      },
+      {
+        "first_cp": 785,
+        "last_cp": 785
+      },
+      {
+        "first_cp": 795,
+        "last_cp": 795
+      },
+      {
+        "first_cp": 803,
         "last_cp": 808
       },
       {
-        "first_cp": 824,
-        "last_cp": 824
+        "first_cp": 813,
+        "last_cp": 814
       },
       {
-        "first_cp": 1025,
-        "last_cp": 1036
+        "first_cp": 816,
+        "last_cp": 817
       },
       {
-        "first_cp": 1038,
-        "last_cp": 1103
+        "first_cp": 832,
+        "last_cp": 833
       },
       {
-        "first_cp": 1105,
-        "last_cp": 1116
+        "first_cp": 836,
+        "last_cp": 836
       },
       {
-        "first_cp": 1118,
+        "first_cp": 894,
+        "last_cp": 894
+      },
+      {
+        "first_cp": 901,
+        "last_cp": 906
+      },
+      {
+        "first_cp": 908,
+        "last_cp": 908
+      },
+      {
+        "first_cp": 910,
+        "last_cp": 929
+      },
+      {
+        "first_cp": 931,
         "last_cp": 1119
       },
       {
-        "first_cp": 1122,
-        "last_cp": 1123
+        "first_cp": 1162,
+        "last_cp": 1273
       },
       {
-        "first_cp": 1138,
-        "last_cp": 1141
+        "first_cp": 7680,
+        "last_cp": 7833
       },
       {
-        "first_cp": 1168,
-        "last_cp": 1171
-      },
-      {
-        "first_cp": 1174,
-        "last_cp": 1175
-      },
-      {
-        "first_cp": 1178,
-        "last_cp": 1179
-      },
-      {
-        "first_cp": 1186,
-        "last_cp": 1187
-      },
-      {
-        "first_cp": 1198,
-        "last_cp": 1203
-      },
-      {
-        "first_cp": 1206,
-        "last_cp": 1207
-      },
-      {
-        "first_cp": 1210,
-        "last_cp": 1211
-      },
-      {
-        "first_cp": 1216,
-        "last_cp": 1216
-      },
-      {
-        "first_cp": 1231,
-        "last_cp": 1231
-      },
-      {
-        "first_cp": 1240,
-        "last_cp": 1241
-      },
-      {
-        "first_cp": 1250,
-        "last_cp": 1251
-      },
-      {
-        "first_cp": 1256,
-        "last_cp": 1257
-      },
-      {
-        "first_cp": 1262,
-        "last_cp": 1263
+        "first_cp": 7840,
+        "last_cp": 7929
       },
       {
         "first_cp": 8211,
@@ -209,12 +241,12 @@
         "last_cp": 8226
       },
       {
-        "first_cp": 8230,
+        "first_cp": 8228,
         "last_cp": 8230
       },
       {
         "first_cp": 8240,
-        "last_cp": 8240
+        "last_cp": 8241
       },
       {
         "first_cp": 8249,
@@ -229,8 +261,16 @@
         "last_cp": 8364
       },
       {
-        "first_cp": 8372,
-        "last_cp": 8372
+        "first_cp": 8451,
+        "last_cp": 8451
+      },
+      {
+        "first_cp": 8457,
+        "last_cp": 8457
+      },
+      {
+        "first_cp": 8467,
+        "last_cp": 8467
       },
       {
         "first_cp": 8470,
@@ -241,42 +281,138 @@
         "last_cp": 8482
       },
       {
-        "first_cp": 8722,
+        "first_cp": 8486,
+        "last_cp": 8486
+      },
+      {
+        "first_cp": 8490,
+        "last_cp": 8490
+      },
+      {
+        "first_cp": 8494,
+        "last_cp": 8494
+      },
+      {
+        "first_cp": 8531,
+        "last_cp": 8532
+      },
+      {
+        "first_cp": 8539,
+        "last_cp": 8542
+      },
+      {
+        "first_cp": 8544,
+        "last_cp": 8575
+      },
+      {
+        "first_cp": 8706,
+        "last_cp": 8706
+      },
+      {
+        "first_cp": 8710,
+        "last_cp": 8710
+      },
+      {
+        "first_cp": 8719,
+        "last_cp": 8719
+      },
+      {
+        "first_cp": 8721,
         "last_cp": 8722
+      },
+      {
+        "first_cp": 8725,
+        "last_cp": 8725
+      },
+      {
+        "first_cp": 8730,
+        "last_cp": 8730
+      },
+      {
+        "first_cp": 8734,
+        "last_cp": 8734
+      },
+      {
+        "first_cp": 8747,
+        "last_cp": 8747
+      },
+      {
+        "first_cp": 8776,
+        "last_cp": 8776
+      },
+      {
+        "first_cp": 8800,
+        "last_cp": 8800
+      },
+      {
+        "first_cp": 8804,
+        "last_cp": 8805
+      },
+      {
+        "first_cp": 8901,
+        "last_cp": 8901
+      },
+      {
+        "first_cp": 9674,
+        "last_cp": 9674
+      },
+      {
+        "first_cp": 63171,
+        "last_cp": 63171
       },
       {
         "first_cp": 63743,
         "last_cp": 63743
       },
       {
-        "first_cp": 64257,
-        "last_cp": 64258
+        "first_cp": 64256,
+        "last_cp": 64260
+      },
+      {
+        "first_cp": 65040,
+        "last_cp": 65040
+      },
+      {
+        "first_cp": 65043,
+        "last_cp": 65046
+      },
+      {
+        "first_cp": 65049,
+        "last_cp": 65049
+      },
+      {
+        "first_cp": 65073,
+        "last_cp": 65080
+      },
+      {
+        "first_cp": 65095,
+        "last_cp": 65096
       }
     ]
   },
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:40:46Z"
+    "generated_at": "2026-12-01T08:28:34Z"
   },
   "totals": {
-    "assigned_codepoints_total": 7979,
-    "covered_codepoints_total": 397,
-    "blocks_touched": 13,
+    "assigned_codepoints_total": 8664,
+    "covered_codepoints_total": 1216,
+    "blocks_touched": 20,
     "blocks_complete": 0,
-    "blocks_partial": 13,
-    "scripts_touched": 4
+    "blocks_partial": 20,
+    "scripts_touched": 6
   },
   "discrepancies": [],
   "plane_summaries": [
     {
       "plane": 0,
-      "blocks_total": 13,
-      "assigned_total": 7979,
-      "covered_total": 397,
-      "coverage_percent": 4.98
+      "blocks_total": 20,
+      "assigned_total": 8664,
+      "covered_total": 1216,
+      "coverage_percent": 14.04
     }
   ],
   "block_summaries": [
@@ -287,11 +423,12 @@
       "range": "U+0000–U+007F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 101,
-      "missing_count": 27,
-      "coverage_percent": 78.91,
+      "covered_count": 95,
+      "missing_count": 33,
+      "coverage_percent": 74.22,
       "status": "PARTIAL",
       "missing_codepoints": [
+        0,
         1,
         2,
         3,
@@ -299,8 +436,12 @@
         5,
         6,
         7,
+        8,
+        9,
+        10,
         11,
         12,
+        13,
         14,
         15,
         16,
@@ -316,6 +457,7 @@
         26,
         27,
         28,
+        29,
         30,
         31,
         127
@@ -374,114 +516,11 @@
       "range": "U+0100–U+017F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 24,
-      "missing_count": 104,
-      "coverage_percent": 18.75,
+      "covered_count": 127,
+      "missing_count": 1,
+      "coverage_percent": 99.22,
       "status": "PARTIAL",
       "missing_codepoints": [
-        256,
-        257,
-        258,
-        259,
-        264,
-        265,
-        266,
-        267,
-        268,
-        269,
-        270,
-        271,
-        272,
-        273,
-        274,
-        275,
-        276,
-        277,
-        278,
-        279,
-        282,
-        283,
-        284,
-        285,
-        286,
-        287,
-        288,
-        289,
-        290,
-        291,
-        292,
-        293,
-        294,
-        295,
-        296,
-        297,
-        298,
-        299,
-        300,
-        301,
-        302,
-        303,
-        304,
-        306,
-        307,
-        308,
-        309,
-        310,
-        311,
-        312,
-        313,
-        314,
-        315,
-        316,
-        317,
-        318,
-        319,
-        320,
-        325,
-        326,
-        327,
-        328,
-        329,
-        330,
-        331,
-        332,
-        333,
-        334,
-        335,
-        336,
-        337,
-        340,
-        341,
-        342,
-        343,
-        344,
-        345,
-        348,
-        349,
-        350,
-        351,
-        354,
-        355,
-        356,
-        357,
-        358,
-        359,
-        360,
-        361,
-        362,
-        363,
-        364,
-        365,
-        366,
-        367,
-        368,
-        369,
-        370,
-        371,
-        372,
-        373,
-        374,
-        375,
         383
       ]
     },
@@ -492,9 +531,9 @@
       "range": "U+0180–U+024F",
       "plane": 0,
       "total_assigned": 208,
-      "covered_count": 1,
-      "missing_count": 207,
-      "coverage_percent": 0.48,
+      "covered_count": 104,
+      "missing_count": 104,
+      "coverage_percent": 50.0,
       "status": "PARTIAL",
       "missing_codepoints": [
         384,
@@ -528,8 +567,6 @@
         413,
         414,
         415,
-        416,
-        417,
         418,
         419,
         420,
@@ -543,8 +580,6 @@
         428,
         429,
         430,
-        431,
-        432,
         433,
         434,
         435,
@@ -560,122 +595,23 @@
         445,
         446,
         447,
-        448,
-        449,
         450,
-        451,
-        452,
-        453,
-        454,
-        455,
-        456,
-        457,
-        458,
-        459,
-        460,
-        461,
-        462,
-        463,
-        464,
-        465,
-        466,
-        467,
-        468,
-        469,
-        470,
-        471,
-        472,
-        473,
-        474,
-        475,
-        476,
-        477,
-        478,
-        479,
-        480,
-        481,
-        482,
-        483,
         484,
         485,
-        486,
-        487,
-        488,
-        489,
-        490,
-        491,
-        492,
-        493,
         494,
         495,
-        496,
-        497,
-        498,
-        499,
-        500,
-        501,
         502,
         503,
-        504,
-        505,
-        506,
-        507,
-        508,
-        509,
-        510,
-        511,
-        512,
-        513,
-        514,
-        515,
-        516,
-        517,
-        518,
-        519,
-        520,
-        521,
-        522,
-        523,
-        524,
-        525,
-        526,
-        527,
-        528,
-        529,
-        530,
-        531,
-        532,
-        533,
-        534,
-        535,
-        536,
-        537,
         538,
         539,
         540,
         541,
-        542,
-        543,
         544,
         545,
         546,
         547,
         548,
         549,
-        550,
-        551,
-        552,
-        553,
-        554,
-        555,
-        556,
-        557,
-        558,
-        559,
-        560,
-        561,
-        562,
-        563,
         564,
         565,
         566,
@@ -707,15 +643,48 @@
       ]
     },
     {
+      "name": "IPA_Extensions",
+      "first_cp": 592,
+      "last_cp": 687,
+      "range": "U+0250–U+02AF",
+      "plane": 0,
+      "total_assigned": 96,
+      "covered_count": 77,
+      "missing_count": 19,
+      "coverage_percent": 80.21,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        597,
+        610,
+        611,
+        612,
+        620,
+        622,
+        631,
+        642,
+        646,
+        656,
+        657,
+        659,
+        665,
+        667,
+        669,
+        677,
+        680,
+        686,
+        687
+      ]
+    },
+    {
       "name": "Spacing_Modifier_Letters",
       "first_cp": 688,
       "last_cp": 767,
       "range": "U+02B0–U+02FF",
       "plane": 0,
       "total_assigned": 80,
-      "covered_count": 9,
-      "missing_count": 71,
-      "coverage_percent": 11.25,
+      "covered_count": 12,
+      "missing_count": 68,
+      "coverage_percent": 15.0,
       "status": "PARTIAL",
       "missing_codepoints": [
         688,
@@ -729,8 +698,6 @@
         696,
         697,
         698,
-        699,
-        700,
         701,
         702,
         703,
@@ -771,7 +738,6 @@
         747,
         748,
         749,
-        750,
         751,
         752,
         753,
@@ -798,18 +764,15 @@
       "range": "U+0300–U+036F",
       "plane": 0,
       "total_assigned": 112,
-      "covered_count": 14,
-      "missing_count": 98,
-      "coverage_percent": 12.5,
+      "covered_count": 28,
+      "missing_count": 84,
+      "coverage_percent": 25.0,
       "status": "PARTIAL",
       "missing_codepoints": [
         773,
-        777,
         781,
         782,
-        783,
         784,
-        785,
         786,
         787,
         788,
@@ -819,7 +782,6 @@
         792,
         793,
         794,
-        795,
         796,
         797,
         798,
@@ -827,25 +789,18 @@
         800,
         801,
         802,
-        803,
-        804,
-        805,
-        806,
         809,
         810,
         811,
         812,
-        813,
-        814,
         815,
-        816,
-        817,
         818,
         819,
         820,
         821,
         822,
         823,
+        824,
         825,
         826,
         827,
@@ -853,11 +808,8 @@
         829,
         830,
         831,
-        832,
-        833,
         834,
         835,
-        836,
         837,
         838,
         839,
@@ -904,23 +856,49 @@
       ]
     },
     {
+      "name": "Greek_and_Coptic",
+      "first_cp": 880,
+      "last_cp": 1023,
+      "range": "U+0370–U+03FF",
+      "plane": 0,
+      "total_assigned": 135,
+      "covered_count": 121,
+      "missing_count": 14,
+      "coverage_percent": 89.63,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        890,
+        891,
+        892,
+        893,
+        895,
+        900
+      ]
+    },
+    {
       "name": "Cyrillic",
       "first_cp": 1024,
       "last_cp": 1279,
       "range": "U+0400–U+04FF",
       "plane": 0,
       "total_assigned": 256,
-      "covered_count": 128,
-      "missing_count": 128,
-      "coverage_percent": 50.0,
+      "covered_count": 208,
+      "missing_count": 48,
+      "coverage_percent": 81.25,
       "status": "PARTIAL",
       "missing_codepoints": [
-        1024,
-        1037,
-        1104,
-        1117,
         1120,
         1121,
+        1122,
+        1123,
         1124,
         1125,
         1126,
@@ -935,6 +913,10 @@
         1135,
         1136,
         1137,
+        1138,
+        1139,
+        1140,
+        1141,
         1142,
         1143,
         1144,
@@ -955,88 +937,6 @@
         1159,
         1160,
         1161,
-        1162,
-        1163,
-        1164,
-        1165,
-        1166,
-        1167,
-        1172,
-        1173,
-        1176,
-        1177,
-        1180,
-        1181,
-        1182,
-        1183,
-        1184,
-        1185,
-        1188,
-        1189,
-        1190,
-        1191,
-        1192,
-        1193,
-        1194,
-        1195,
-        1196,
-        1197,
-        1204,
-        1205,
-        1208,
-        1209,
-        1212,
-        1213,
-        1214,
-        1215,
-        1217,
-        1218,
-        1219,
-        1220,
-        1221,
-        1222,
-        1223,
-        1224,
-        1225,
-        1226,
-        1227,
-        1228,
-        1229,
-        1230,
-        1232,
-        1233,
-        1234,
-        1235,
-        1236,
-        1237,
-        1238,
-        1239,
-        1242,
-        1243,
-        1244,
-        1245,
-        1246,
-        1247,
-        1248,
-        1249,
-        1252,
-        1253,
-        1254,
-        1255,
-        1258,
-        1259,
-        1260,
-        1261,
-        1264,
-        1265,
-        1266,
-        1267,
-        1268,
-        1269,
-        1270,
-        1271,
-        1272,
-        1273,
         1274,
         1275,
         1276,
@@ -1046,15 +946,41 @@
       ]
     },
     {
+      "name": "Latin_Extended_Additional",
+      "first_cp": 7680,
+      "last_cp": 7935,
+      "range": "U+1E00–U+1EFF",
+      "plane": 0,
+      "total_assigned": 256,
+      "covered_count": 244,
+      "missing_count": 12,
+      "coverage_percent": 95.31,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        7834,
+        7835,
+        7836,
+        7837,
+        7838,
+        7839,
+        7930,
+        7931,
+        7932,
+        7933,
+        7934,
+        7935
+      ]
+    },
+    {
       "name": "General_Punctuation",
       "first_cp": 8192,
       "last_cp": 8303,
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 16,
-      "missing_count": 95,
-      "coverage_percent": 14.41,
+      "covered_count": 19,
+      "missing_count": 92,
+      "coverage_percent": 17.12,
       "status": "PARTIAL",
       "missing_codepoints": [
         8192,
@@ -1082,8 +1008,6 @@
         8219,
         8223,
         8227,
-        8228,
-        8229,
         8231,
         8232,
         8233,
@@ -1093,7 +1017,6 @@
         8237,
         8238,
         8239,
-        8241,
         8242,
         8243,
         8244,
@@ -1161,9 +1084,9 @@
       "range": "U+20A0–U+20C1",
       "plane": 0,
       "total_assigned": 34,
-      "covered_count": 2,
-      "missing_count": 32,
-      "coverage_percent": 5.88,
+      "covered_count": 1,
+      "missing_count": 33,
+      "coverage_percent": 2.94,
       "status": "PARTIAL",
       "missing_codepoints": [
         8352,
@@ -1185,6 +1108,7 @@
         8369,
         8370,
         8371,
+        8372,
         8373,
         8374,
         8375,
@@ -1207,21 +1131,19 @@
       "range": "U+2100–U+214F",
       "plane": 0,
       "total_assigned": 80,
-      "covered_count": 2,
-      "missing_count": 78,
-      "coverage_percent": 2.5,
+      "covered_count": 8,
+      "missing_count": 72,
+      "coverage_percent": 10.0,
       "status": "PARTIAL",
       "missing_codepoints": [
         8448,
         8449,
         8450,
-        8451,
         8452,
         8453,
         8454,
         8455,
         8456,
-        8457,
         8458,
         8459,
         8460,
@@ -1231,7 +1153,6 @@
         8464,
         8465,
         8466,
-        8467,
         8468,
         8469,
         8471,
@@ -1248,15 +1169,12 @@
         8483,
         8484,
         8485,
-        8486,
         8487,
         8488,
         8489,
-        8490,
         8491,
         8492,
         8493,
-        8494,
         8495,
         8496,
         8497,
@@ -1293,24 +1211,58 @@
       ]
     },
     {
+      "name": "Number_Forms",
+      "first_cp": 8528,
+      "last_cp": 8587,
+      "range": "U+2150–U+218B",
+      "plane": 0,
+      "total_assigned": 60,
+      "covered_count": 38,
+      "missing_count": 22,
+      "coverage_percent": 63.33,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        8528,
+        8529,
+        8530,
+        8533,
+        8534,
+        8535,
+        8536,
+        8537,
+        8538,
+        8543,
+        8576,
+        8577,
+        8578,
+        8579,
+        8580,
+        8581,
+        8582,
+        8583,
+        8584,
+        8585,
+        8586,
+        8587
+      ]
+    },
+    {
       "name": "Mathematical_Operators",
       "first_cp": 8704,
       "last_cp": 8959,
       "range": "U+2200–U+22FF",
       "plane": 0,
       "total_assigned": 256,
-      "covered_count": 1,
-      "missing_count": 255,
-      "coverage_percent": 0.39,
+      "covered_count": 14,
+      "missing_count": 242,
+      "coverage_percent": 5.47,
       "status": "PARTIAL",
       "missing_codepoints": [
         8704,
         8705,
-        8706,
         8707,
         8708,
         8709,
-        8710,
         8711,
         8712,
         8713,
@@ -1319,21 +1271,16 @@
         8716,
         8717,
         8718,
-        8719,
         8720,
-        8721,
         8723,
         8724,
-        8725,
         8726,
         8727,
         8728,
         8729,
-        8730,
         8731,
         8732,
         8733,
-        8734,
         8735,
         8736,
         8737,
@@ -1346,7 +1293,6 @@
         8744,
         8745,
         8746,
-        8747,
         8748,
         8749,
         8750,
@@ -1375,7 +1321,6 @@
         8773,
         8774,
         8775,
-        8776,
         8777,
         8778,
         8779,
@@ -1399,12 +1344,9 @@
         8797,
         8798,
         8799,
-        8800,
         8801,
         8802,
         8803,
-        8804,
-        8805,
         8806,
         8807,
         8808,
@@ -1500,7 +1442,6 @@
         8898,
         8899,
         8900,
-        8901,
         8902,
         8903,
         8904,
@@ -1562,15 +1503,124 @@
       ]
     },
     {
+      "name": "Geometric_Shapes",
+      "first_cp": 9632,
+      "last_cp": 9727,
+      "range": "U+25A0–U+25FF",
+      "plane": 0,
+      "total_assigned": 96,
+      "covered_count": 1,
+      "missing_count": 95,
+      "coverage_percent": 1.04,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        9632,
+        9633,
+        9634,
+        9635,
+        9636,
+        9637,
+        9638,
+        9639,
+        9640,
+        9641,
+        9642,
+        9643,
+        9644,
+        9645,
+        9646,
+        9647,
+        9648,
+        9649,
+        9650,
+        9651,
+        9652,
+        9653,
+        9654,
+        9655,
+        9656,
+        9657,
+        9658,
+        9659,
+        9660,
+        9661,
+        9662,
+        9663,
+        9664,
+        9665,
+        9666,
+        9667,
+        9668,
+        9669,
+        9670,
+        9671,
+        9672,
+        9673,
+        9675,
+        9676,
+        9677,
+        9678,
+        9679,
+        9680,
+        9681,
+        9682,
+        9683,
+        9684,
+        9685,
+        9686,
+        9687,
+        9688,
+        9689,
+        9690,
+        9691,
+        9692,
+        9693,
+        9694,
+        9695,
+        9696,
+        9697,
+        9698,
+        9699,
+        9700,
+        9701,
+        9702,
+        9703,
+        9704,
+        9705,
+        9706,
+        9707,
+        9708,
+        9709,
+        9710,
+        9711,
+        9712,
+        9713,
+        9714,
+        9715,
+        9716,
+        9717,
+        9718,
+        9719,
+        9720,
+        9721,
+        9722,
+        9723,
+        9724,
+        9725,
+        9726,
+        9727
+      ]
+    },
+    {
       "name": "Private_Use_Area",
       "first_cp": 57344,
       "last_cp": 63743,
       "range": "U+E000–U+F8FF",
       "plane": 0,
       "total_assigned": 6400,
-      "covered_count": 1,
-      "missing_count": 6399,
-      "coverage_percent": 0.02,
+      "covered_count": 2,
+      "missing_count": 6398,
+      "coverage_percent": 0.03,
       "status": "PARTIAL",
       "missing_codepoints": [
         57344,
@@ -7400,7 +7450,6 @@
         63168,
         63169,
         63170,
-        63171,
         63172,
         63173,
         63174,
@@ -7981,14 +8030,11 @@
       "range": "U+FB00–U+FB4F",
       "plane": 0,
       "total_assigned": 58,
-      "covered_count": 2,
-      "missing_count": 56,
-      "coverage_percent": 3.45,
+      "covered_count": 5,
+      "missing_count": 53,
+      "coverage_percent": 8.62,
       "status": "PARTIAL",
       "missing_codepoints": [
-        64256,
-        64259,
-        64260,
         64261,
         64262,
         64275,
@@ -8043,16 +8089,88 @@
         64334,
         64335
       ]
+    },
+    {
+      "name": "Vertical_Forms",
+      "first_cp": 65040,
+      "last_cp": 65049,
+      "range": "U+FE10–U+FE19",
+      "plane": 0,
+      "total_assigned": 10,
+      "covered_count": 6,
+      "missing_count": 4,
+      "coverage_percent": 60.0,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        65041,
+        65042,
+        65047,
+        65048
+      ]
+    },
+    {
+      "name": "CJK_Compatibility_Forms",
+      "first_cp": 65072,
+      "last_cp": 65103,
+      "range": "U+FE30–U+FE4F",
+      "plane": 0,
+      "total_assigned": 32,
+      "covered_count": 10,
+      "missing_count": 22,
+      "coverage_percent": 31.25,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        65072,
+        65081,
+        65082,
+        65083,
+        65084,
+        65085,
+        65086,
+        65087,
+        65088,
+        65089,
+        65090,
+        65091,
+        65092,
+        65093,
+        65094,
+        65097,
+        65098,
+        65099,
+        65100,
+        65101,
+        65102,
+        65103
+      ]
     }
   ],
   "script_summaries": [
+    {
+      "script_code": "Copt",
+      "script_name": "Copt",
+      "blocks_total": 2,
+      "assigned_total": 137,
+      "covered_total": 14,
+      "coverage_percent": 10.22,
+      "status": "PARTIAL"
+    },
     {
       "script_code": "Cyrl",
       "script_name": "Cyrl",
       "blocks_total": 8,
       "assigned_total": 508,
-      "covered_total": 128,
-      "coverage_percent": 25.2,
+      "covered_total": 208,
+      "coverage_percent": 40.94,
+      "status": "PARTIAL"
+    },
+    {
+      "script_code": "Grek",
+      "script_name": "Grek",
+      "blocks_total": 9,
+      "assigned_total": 518,
+      "covered_total": 105,
+      "coverage_percent": 20.27,
       "status": "PARTIAL"
     },
     {
@@ -8060,8 +8178,8 @@
       "script_name": "Latn",
       "blocks_total": 19,
       "assigned_total": 1492,
-      "covered_total": 143,
-      "coverage_percent": 9.58,
+      "covered_total": 706,
+      "coverage_percent": 47.32,
       "status": "PARTIAL"
     },
     {
@@ -8069,8 +8187,8 @@
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 14,
-      "coverage_percent": 2.05,
+      "covered_total": 28,
+      "coverage_percent": 4.09,
       "status": "PARTIAL"
     },
     {
@@ -8078,8 +8196,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 111,
-      "coverage_percent": 1.22,
+      "covered_total": 153,
+      "coverage_percent": 1.68,
       "status": "PARTIAL"
     }
   ]

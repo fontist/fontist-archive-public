@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/988d97c87efe350cfa398b9ae4e822431f92d59b.zip"
       ],
       "sha256": "74947c108d6de300bbbbf9a7d1dd7a0ac6f2e3bd5b781f333eaf852515fedc58",
-      "file_size": 99213
+      "file_size": 99213,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -32,7 +33,10 @@
               "post_script_name": "Srisakdi-Bold",
               "version": "1.000",
               "copyright": "Copyright 2018 The Srisakdi Project Authors (https://github.com/cadsondemak/Srisakdi)",
-              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Srisakdi",
@@ -41,7 +45,10 @@
               "post_script_name": "Srisakdi-Regular",
               "version": "1.000",
               "copyright": "Copyright 2018 The Srisakdi Project Authors (https://github.com/cadsondemak/Srisakdi)",
-              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

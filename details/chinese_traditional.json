@@ -16,7 +16,8 @@
         "https://web.archive.org/web/20200629065158/http://download.microsoft.com/download/C/9/8/C98C5D23-F85D-4BC7-8EB6-00A223BF3003/OfficeLangPack2013_ChnTrad_x86.exe"
       ],
       "sha256": "c29984353e2bcd2596d4cd9f2cdc357276a3a2d412826b4677c8c9a17e412a8b",
-      "file_size": 247843736
+      "file_size": 247843736,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "post_script_name": "MT-Extra",
           "version": "3.01",
           "copyright": "Copyright 1990-92 by Design Science, Inc. (310) 433-0685; part of MathType mathematical equation editor",
-          "font": "MTEXTRA.ttf"
+          "font": "MTEXTRA.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -44,7 +48,10 @@
           "post_script_name": "MicrosoftJhengHeiRegular",
           "version": "6.02",
           "copyright": "© 2009 Microsoft Corporation. All rights reserved.",
-          "font": "MSJH.ttf"
+          "font": "MSJH.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Microsoft JhengHei",
@@ -53,7 +60,10 @@
           "post_script_name": "MicrosoftJhengHeiBold",
           "version": "6.00",
           "copyright": "© 2008 Microsoft Corporation. All rights reserved.",
-          "font": "MSJHBD.ttf"
+          "font": "MSJHBD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

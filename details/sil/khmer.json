@@ -14,7 +14,8 @@
         "https://web.archive.org/web/20260505155635/https://software.sil.org/downloads/r/mondulkiri/Mondulkiri-7.100.zip"
       ],
       "sha256": "c2e5dc08f4835be9a0da5cf9dcf92105aff973e47fc31e075e8bc44bec632c85",
-      "file_size": 4347137
+      "file_size": 4347137,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "7.100; 2014",
           "copyright": "Copyright (c) 2003-2014. SIL International. All rights reserved. Font version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Busra-B.ttf"
+          "font": "Busra-B.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Busra",
@@ -39,7 +43,10 @@
           "version": "7.100; 2014",
           "copyright": "Copyright (c) 2003-2014. SIL International. All rights reserved. Font version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Busra-BI.ttf"
+          "font": "Busra-BI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Busra",
@@ -49,7 +56,10 @@
           "version": "7.100; 2014",
           "copyright": "Copyright (c) 2003-2014. SIL International. All rights reserved. Font version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Busra-I.ttf"
+          "font": "Busra-I.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Busra",
@@ -59,7 +69,10 @@
           "version": "7.100; 2014",
           "copyright": "Copyright (c) 2003-2014. SIL International. All rights reserved. Font version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Busra-R.ttf"
+          "font": "Busra-R.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -74,7 +87,10 @@
           "version": "7.100; 2013",
           "copyright": "Copyright (c) 2003-2013 SIL International. All rights reserved. Glyph version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Mondulkiri-B.ttf"
+          "font": "Mondulkiri-B.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Mondulkiri",
@@ -84,7 +100,10 @@
           "version": "7.100; 2013",
           "copyright": "Copyright (c) 2003-2013 SIL International. All rights reserved. Glyph version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Mondulkiri-BI.ttf"
+          "font": "Mondulkiri-BI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Mondulkiri",
@@ -94,7 +113,10 @@
           "version": "7.100; 2013",
           "copyright": "Copyright (c) 2003-2013 SIL International. All rights reserved. Glyph version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Mondulkiri-I.ttf"
+          "font": "Mondulkiri-I.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Khmer Mondulkiri",
@@ -104,7 +126,10 @@
           "version": "7.100; 2013",
           "copyright": "Copyright (c) 2003-2013 SIL International. All rights reserved. Glyph version 7.",
           "description": "Glyph version 7.1, Opentype version 7.1. AAT version 1.1.",
-          "font": "Mondulkiri-R.ttf"
+          "font": "Mondulkiri-R.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

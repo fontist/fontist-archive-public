@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/noto_serif_display.yml",
+  "faces": [
+    {
+      "ps_name": "NotoSerifDisplay-Regular",
+      "family_name": "Noto Serif Display",
+      "type": "Regular",
+      "font_file": "NotoSerifDisplay[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSerifDisplay-Italic",
+      "family_name": "Noto Serif Display",
+      "type": "Italic",
+      "font_file": "NotoSerifDisplay-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

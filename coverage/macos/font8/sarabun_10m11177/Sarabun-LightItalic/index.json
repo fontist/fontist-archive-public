@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:24:25Z",
+  "generated_at": "2026-12-01T10:05:52Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-hmypzv/extracted/archive/AssetData/Sarabun.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-ba57yz/extracted/archive/AssetData/Sarabun.ttc",
     "source_sha256": "8f3781d9a099bc46b637c1ac27bdfc2695529af6e22ea8302525880488cdba38",
     "source_format": "ttc",
-    "font_index": 8,
+    "font_index": 11,
     "num_fonts_in_source": 16,
-    "family_name": "Sarabun ExtraBold",
-    "subfamily_name": "Regular",
-    "full_name": "Sarabun ExtraBold",
-    "postscript_name": "Sarabun-ExtraBold",
+    "family_name": "Sarabun Light",
+    "subfamily_name": "Italic",
+    "full_name": "Sarabun Light Italic",
+    "postscript_name": "Sarabun-LightItalic",
     "version": "Version 1.000",
     "font_revision": 1.0,
-    "weight_class": 800,
+    "weight_class": 300,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 9 0 0 0 0 0 0 0",
+    "panose": "0 0 4 0 0 0 0 0 0 0",
     "total_codepoints": 725,
     "total_glyphs": 777,
     "cmap_subtables": [
@@ -421,9 +421,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:24:25Z"
+    "generated_at": "2026-12-01T10:05:52Z"
   },
   "totals": {
     "assigned_codepoints_total": 8607,

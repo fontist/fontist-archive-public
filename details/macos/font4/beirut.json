@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/1b9e08531b567dc3a2e6ae9b973b755be3086a35.zip"
       ],
       "sha256": "5bb64e48883b38242dec166dd64188b0a25f187416a4eb10bfa9313ad9a4d45f",
-      "file_size": 36933
+      "file_size": 36933,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Beirut PUA",
               "post_script_name": ".BeirutPUA",
               "version": "13.0d1e6",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Beirut Regular",
               "post_script_name": "Beirut",
               "version": "13.0d1e6",
-              "copyright": "� 2001 Diwan Software Ltd."
+              "copyright": "� 2001 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

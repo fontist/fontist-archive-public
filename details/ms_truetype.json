@@ -13,7 +13,8 @@
         "https://gitlab.com/fontmirror/archive/-/raw/master/EUupdate.EXE"
       ],
       "sha256": "464dd2cd5f09f489f9ac86ea7790b7b8548fc4e46d9f889b68d2cdce47e09ea8",
-      "file_size": 1675184
+      "file_size": 1675184,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "ArialMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "Arial.ttf"
+          "font": "Arial.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -36,7 +40,10 @@
           "post_script_name": "Arial-BoldMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "ArialBd.ttf"
+          "font": "ArialBd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -45,7 +52,10 @@
           "post_script_name": "Arial-BoldItalicMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "ArialBI.ttf"
+          "font": "ArialBI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -54,7 +64,10 @@
           "post_script_name": "Arial-ItalicMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "ArialI.ttf"
+          "font": "ArialI.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -69,7 +82,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucit.ttf"
+          "font": "trebucit.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -79,7 +95,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebuc.ttf"
+          "font": "trebuc.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -89,7 +108,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucbd.ttf"
+          "font": "trebucbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Trebuchet MS",
@@ -99,7 +121,10 @@
           "version": "5.00",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
           "description": "Trebuchet, designed by Vincent Connare in 1996, is a humanist sans serif designed for easy screen readability. Trebuchet takes its inspiration from the sans serifs of the 1930s which had large x heights and round features intended to promote readability on signs. The typeface name is credited to a puzzle heard at Microsoft, where the question was asked, \"could you build a Trebuchet (a form of medieval catapult) to launch a person from the main campus to the consumer campus, and how?\" The Trebuchet fonts are intended to be the vehicle that fires your messages across the Internet. \"Launch your message with a Trebuchet page\".",
-          "font": "trebucbi.ttf"
+          "font": "trebucbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -113,7 +138,10 @@
           "post_script_name": "Verdana",
           "version": "5.01",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-          "font": "Verdana.ttf"
+          "font": "Verdana.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -122,7 +150,10 @@
           "post_script_name": "Verdana-Bold",
           "version": "5.01",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-          "font": "Verdanab.ttf"
+          "font": "Verdanab.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -131,7 +162,10 @@
           "post_script_name": "Verdana-Italic",
           "version": "5.01",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-          "font": "Verdanai.ttf"
+          "font": "Verdanai.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Verdana",
@@ -140,7 +174,10 @@
           "post_script_name": "Verdana-BoldItalic",
           "version": "5.01",
           "copyright": "© 2006 Microsoft Corporation. All Rights Reserved.",
-          "font": "Verdanaz.ttf"
+          "font": "Verdanaz.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -154,7 +191,10 @@
           "post_script_name": "TimesNewRomanPSMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "Times.ttf"
+          "font": "Times.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -163,7 +203,10 @@
           "post_script_name": "TimesNewRomanPS-BoldMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "TimesBd.ttf"
+          "font": "TimesBd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -172,7 +215,10 @@
           "post_script_name": "TimesNewRomanPS-BoldItalicMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "TimesBI.ttf"
+          "font": "TimesBI.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -181,7 +227,10 @@
           "post_script_name": "TimesNewRomanPS-ItalicMT",
           "version": "3.06",
           "copyright": "© 2006 The Monotype Corporation. All Rights Reserved.",
-          "font": "TimesI.ttf"
+          "font": "TimesI.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

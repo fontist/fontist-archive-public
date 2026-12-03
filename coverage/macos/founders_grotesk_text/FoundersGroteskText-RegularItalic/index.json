@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:31:20Z",
+  "generated_at": "2026-12-01T10:12:54Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-vp64g/extracted/archive/AssetData/FoundersGroteskText.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-pc1ko6/extracted/archive/AssetData/FoundersGroteskText.ttc",
     "source_sha256": "701775af6303929f4e8bfa64b903448246c33bf639bdd8c69687960ba729058a",
     "source_format": "otc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 4,
-    "family_name": "Founders Grotesk Text Bold",
-    "subfamily_name": "Regular",
-    "full_name": "Founders Grotesk Text Bold",
-    "postscript_name": "FoundersGroteskText-Bold",
+    "family_name": "Founders Grotesk Text Regular",
+    "subfamily_name": "Italic",
+    "full_name": "Founders Grotesk Text Regular Italic",
+    "postscript_name": "FoundersGroteskText-RegularItalic",
     "version": "15.0d1e2",
     "font_revision": 1.0999908447265625,
-    "weight_class": 700,
+    "weight_class": 400,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "2 11 8 3 3 2 2 6 2 4",
+    "panose": "2 11 5 3 3 2 2 13 2 4",
     "total_codepoints": 393,
-    "total_glyphs": 502,
+    "total_glyphs": 500,
     "cmap_subtables": [
       0,
       4
@@ -178,9 +178,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:31:20Z"
+    "generated_at": "2026-12-01T10:12:54Z"
   },
   "totals": {
     "assigned_codepoints_total": 1569,

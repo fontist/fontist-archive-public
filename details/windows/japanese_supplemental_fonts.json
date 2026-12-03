@@ -1,0 +1,316 @@
+{
+  "slug": "windows/japanese_supplemental_fonts",
+  "name": "Japanese Supplemental Fonts",
+  "description": "Japanese Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "japanese_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Jpan~~~und-JPAN~0.0.1.0"
+    }
+  },
+  "fonts": [
+    {
+      "name": "BIZ UDGothic",
+      "styles": [
+        {
+          "family_name": "BIZ UDGothic",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "BIZ-UDGothicR.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "BIZ UDGothic",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "BIZ-UDGothicB.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BIZ UDPGothic",
+      "styles": [
+        {
+          "family_name": "BIZ UDPGothic",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "BIZ-UDGothicR.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "BIZ UDPGothic",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "BIZ-UDGothicB.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BIZ UDMincho Medium",
+      "styles": [
+        {
+          "family_name": "BIZ UDMincho Medium",
+          "type": "Medium",
+          "variable_font": false,
+          "font": "BIZ-UDMinchoM.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BIZ UDPMincho Medium",
+      "styles": [
+        {
+          "family_name": "BIZ UDPMincho Medium",
+          "type": "Medium",
+          "variable_font": false,
+          "font": "BIZ-UDMinchoM.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meiryo",
+      "styles": [
+        {
+          "family_name": "Meiryo",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Meiryo.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Meiryo.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Meiryob.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Meiryob.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meiryo UI",
+      "styles": [
+        {
+          "family_name": "Meiryo UI",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Meiryo.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo UI",
+          "type": "Italic",
+          "variable_font": false,
+          "font": "Meiryo.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo UI",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Meiryob.ttc",
+          "formats": [
+            "ttc"
+          ]
+        },
+        {
+          "family_name": "Meiryo UI",
+          "type": "Bold Italic",
+          "variable_font": false,
+          "font": "Meiryob.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MS Mincho",
+      "styles": [
+        {
+          "family_name": "MS Mincho",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Msmincho.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MS PMincho",
+      "styles": [
+        {
+          "family_name": "MS PMincho",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Msmincho.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho N-B",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho N-B",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-B.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho NK-B",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho NK-B",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-B.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho NK-R",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho NK-R",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-R.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho NP-B",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho NP-B",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-B.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho NP-R",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho NP-R",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-R.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UD Digi Kyokasho N-R",
+      "styles": [
+        {
+          "family_name": "UD Digi Kyokasho N-R",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "UDDigiKyokashoN-R.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yu Mincho",
+      "styles": [
+        {
+          "family_name": "Yu Mincho",
+          "type": "Light",
+          "variable_font": false,
+          "font": "Yuminl.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Yu Mincho",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Yumin.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Yu Mincho",
+          "type": "Demibold",
+          "variable_font": false,
+          "font": "Yumindb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}
