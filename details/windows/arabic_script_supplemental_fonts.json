@@ -1,0 +1,188 @@
+{
+  "slug": "windows/arabic_script_supplemental_fonts",
+  "name": "Arabic Script Supplemental Fonts",
+  "description": "Arabic Script Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "arabic_script_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Arab~~~und-ARAB~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Aldhabi",
+      "styles": [
+        {
+          "family_name": "Aldhabi",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Aldhabi.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Andalus",
+      "styles": [
+        {
+          "family_name": "Andalus",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Andlso.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Arabic Typesetting",
+      "styles": [
+        {
+          "family_name": "Arabic Typesetting",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Arabtype.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Uighur",
+      "styles": [
+        {
+          "family_name": "Microsoft Uighur",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Msuighur.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Microsoft Uighur",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "MSUighub.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sakkal Majalla",
+      "styles": [
+        {
+          "family_name": "Sakkal Majalla",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Majalla.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Sakkal Majalla",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Majallab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simplified Arabic",
+      "styles": [
+        {
+          "family_name": "Simplified Arabic",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Simpo.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Simplified Arabic",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Simpbdo.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simplified Arabic Fixed",
+      "styles": [
+        {
+          "family_name": "Simplified Arabic Fixed",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Simpfxo.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Traditional Arabic",
+      "styles": [
+        {
+          "family_name": "Traditional Arabic",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Trado.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Traditional Arabic",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Tradbdo.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Urdu Typesetting",
+      "styles": [
+        {
+          "family_name": "Urdu Typesetting",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "UrdType.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Urdu Typesetting",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "UrdTypeb.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

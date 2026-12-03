@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T09:33:39Z",
+  "generated_at": "2026-12-01T09:17:48Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-85266-9vuoym/extracted/archive/AssetData/DomaineDisplay.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-81729-ks76a/extracted/archive/AssetData/DomaineDisplay.ttc",
     "source_sha256": "0e9b3b9542f0a60857deac282dfabf260e131b9398edb7b17ee087ece6de808e",
     "source_format": "otc",
-    "font_index": 4,
+    "font_index": 5,
     "num_fonts_in_source": 6,
     "family_name": "Domaine Display Medium",
-    "subfamily_name": "Regular",
-    "full_name": "Domaine Display Medium",
-    "postscript_name": "DomaineDisplay-Medium",
+    "subfamily_name": "Italic",
+    "full_name": "Domaine Display Medium Italic",
+    "postscript_name": "DomaineDisplay-MediumItalic",
     "version": "14.0d1e3",
     "font_revision": 1.0019989013671875,
     "weight_class": 500,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "2 10 6 3 8 5 5 6 2 3",
+    "panose": "2 10 6 3 8 5 5 13 2 3",
     "total_codepoints": 373,
-    "total_glyphs": 425,
+    "total_glyphs": 436,
     "cmap_subtables": [
       0,
       4
@@ -174,9 +174,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:33:39Z"
+    "generated_at": "2026-12-01T09:17:48Z"
   },
   "totals": {
     "assigned_codepoints_total": 1527,

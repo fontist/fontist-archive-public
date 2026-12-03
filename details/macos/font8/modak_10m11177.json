@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/5569c4f8d15f1e513f647ec012da60c476632156.zip"
       ],
       "sha256": "205480d93a6b445f6f1fbff123d0f772e5e2012d82c68f1edc9409eea4c33f07",
-      "file_size": 197414
+      "file_size": 197414,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "20.0d1e2 (1.155)",
           "copyright": "Copyright (c) 2014, Ek Type. All rights reserved.",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
-          "font": "Modak-Devanagari.ttf"
+          "font": "Modak-Devanagari.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

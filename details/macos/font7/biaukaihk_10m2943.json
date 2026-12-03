@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2023/mobileassets/032-21215/9127525C-1C10-45E5-906F-14ADB59E1ED2/com_apple_MobileAsset_Font7/584ea2a48d14147049c2f9eaee147fe5a1f279ac.zip"
       ],
       "sha256": "3c6184bc8c9c3a7784b4fb7f3f601341a6f6a38aa7be025af5d57a1e18a3bcd8",
-      "file_size": 17760827
+      "file_size": 17760827,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -31,7 +32,10 @@
               "post_script_name": "BiauKaiHK-Regular",
               "version": "14.0d1",
               "copyright": "Copyright © 2022 DynaComware. All rights reserved.",
-              "description": "This font may be installed on one machine only, you can not sell or give these fonts to anyone else."
+              "description": "This font may be installed on one machine only, you can not sell or give these fonts to anyone else.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -45,7 +49,10 @@
               "post_script_name": "BiauKaiTC-Regular",
               "version": "14.0d1",
               "copyright": "Copyright © 2022 DynaComware Taiwan Inc. All rights reserved.",
-              "description": "This font may be installed on one machine only, you can not sell or give these fonts to anyone else."
+              "description": "This font may be installed on one machine only, you can not sell or give these fonts to anyone else.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

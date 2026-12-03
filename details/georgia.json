@@ -10,11 +10,12 @@
     "georgi32.exe": {
       "urls": [
         "https://gitlab.com/fontmirror/archive/-/raw/master/georgi32.exe",
-        "https://nchc.dl.sourceforge.net/project/corefonts/the%20fonts/final/georgi32.exe",
+        "https://downloads.sourceforge.net/project/corefonts/the%20fonts/final/georgi32.exe",
         "http://sft.if.usp.br/msttcorefonts/georgi32.exe"
       ],
       "sha256": "2c2c7dcda6606ea5cf08918fb7cd3f3359e9e84338dc690013f20cd42e930301",
-      "file_size": 392440
+      "file_size": 392440,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "Georgia",
           "version": "2.05",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "Georgia.TTF"
+          "font": "Georgia.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -37,7 +41,10 @@
           "post_script_name": "Georgia-Italic",
           "version": "2.05",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "Georgiai.TTF"
+          "font": "Georgiai.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -46,7 +53,10 @@
           "post_script_name": "Georgia-Bold",
           "version": "2.05",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "Georgiab.TTF"
+          "font": "Georgiab.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Georgia",
@@ -55,7 +65,10 @@
           "post_script_name": "Georgia-BoldItalic",
           "version": "2.05",
           "copyright": "Typeface and data copyright 1996 Microsoft Corporation. All Rights Reserved.",
-          "font": "Georgiaz.TTF"
+          "font": "Georgiaz.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

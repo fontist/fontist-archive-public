@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:01:34Z",
+  "generated_at": "2026-12-01T09:45:09Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-29351-p5jk8h/extracted/archive/AssetData/AdelleSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-25305-irc68z/extracted/archive/AssetData/AdelleSans.ttc",
     "source_sha256": "72ab5ff350d99df298fe1b21b93327bc9684cae71050ed7c2d3511edca63292f",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 7,
     "family_name": "Adelle Sans Devanagari",
-    "subfamily_name": "Regular",
-    "full_name": "Adelle Sans Devanagari Regular",
-    "postscript_name": "AdelleSansDevanagari-Regular",
+    "subfamily_name": "Bold",
+    "full_name": "Adelle Sans Devanagari Bold",
+    "postscript_name": "AdelleSansDevanagari-Bold",
     "version": "20.0d1e3",
     "font_revision": 2.0999908447265625,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "2 0 5 3 0 0 0 2 0 4",
-    "total_codepoints": 1018,
-    "total_glyphs": 2150,
+    "total_codepoints": 1017,
+    "total_glyphs": 2152,
     "cmap_subtables": [
       4
     ],
@@ -493,10 +493,6 @@
         "last_cp": 11019
       },
       {
-        "first_cp": 63171,
-        "last_cp": 63171
-      },
-      {
         "first_cp": 63201,
         "last_cp": 63202
       },
@@ -713,13 +709,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:01:34Z"
+    "generated_at": "2026-12-01T09:45:09Z"
   },
   "totals": {
     "assigned_codepoints_total": 10221,
-    "covered_codepoints_total": 1018,
+    "covered_codepoints_total": 1017,
     "blocks_touched": 26,
     "blocks_complete": 3,
     "blocks_partial": 23,
@@ -731,8 +727,8 @@
       "plane": 0,
       "blocks_total": 26,
       "assigned_total": 10221,
-      "covered_total": 1018,
-      "coverage_percent": 9.96
+      "covered_total": 1017,
+      "coverage_percent": 9.95
     }
   ],
   "block_summaries": [
@@ -3128,9 +3124,9 @@
       "range": "U+E000–U+F8FF",
       "plane": 0,
       "total_assigned": 6400,
-      "covered_count": 7,
-      "missing_count": 6393,
-      "coverage_percent": 0.11,
+      "covered_count": 6,
+      "missing_count": 6394,
+      "coverage_percent": 0.09,
       "status": "PARTIAL",
       "missing_codepoints": [
         57344,
@@ -8960,6 +8956,7 @@
         63168,
         63169,
         63170,
+        63171,
         63172,
         63173,
         63174,

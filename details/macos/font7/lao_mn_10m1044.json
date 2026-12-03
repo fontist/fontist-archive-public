@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/f3b3c6e796b0661dd738885fe23ab40f82bf858c.zip"
       ],
       "sha256": "d937da2c47b5a4879c98d4c692c9cf55f3b2a9d14cd94fa64127af1d8e52fd6d",
-      "file_size": 49134
+      "file_size": 49134,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Lao MN Bold",
               "post_script_name": "LaoMN-Bold",
               "version": "14.0d1e9",
-              "copyright": "Copyright (c) 2003 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2003 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Lao MN",
@@ -38,7 +42,10 @@
               "full_name": "Lao MN",
               "post_script_name": "LaoMN",
               "version": "14.0d1e9",
-              "copyright": "Copyright (c) 2003 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2003 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

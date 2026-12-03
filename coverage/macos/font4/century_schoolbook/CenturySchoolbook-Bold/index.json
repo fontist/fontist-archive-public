@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T08:55:28Z",
+  "generated_at": "2026-12-01T08:42:04Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-ec2z81/extracted/archive/AssetData/CenturySchoolbook.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-42170-ig0qhb/extracted/archive/AssetData/CenturySchoolbook.ttc",
     "source_sha256": "0889d7526e1bae494c95503df2c7a3944c7b7dcfb5c42711632899bba85d2182",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 4,
     "family_name": "Century Schoolbook",
-    "subfamily_name": "Regular",
-    "full_name": "Century Schoolbook",
-    "postscript_name": "CenturySchoolbook",
+    "subfamily_name": "Bold",
+    "full_name": "Century Schoolbook Bold",
+    "postscript_name": "CenturySchoolbook-Bold",
     "version": "13.0d1e2",
     "font_revision": 2.001007080078125,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 4 6 4 5 5 5 2 3 4",
+    "bold": true,
+    "panose": "2 4 8 4 6 5 5 2 3 4",
     "total_codepoints": 248,
     "total_glyphs": 248,
     "cmap_subtables": [
@@ -170,8 +170,8 @@
         "last_cp": 61442
       },
       {
-        "first_cp": 61456,
-        "last_cp": 61456
+        "first_cp": 61446,
+        "last_cp": 61446
       },
       {
         "first_cp": 64257,
@@ -182,9 +182,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:55:28Z"
+    "generated_at": "2026-12-01T08:42:04Z"
   },
   "totals": {
     "assigned_codepoints_total": 7842,
@@ -5612,7 +5612,6 @@
         61443,
         61444,
         61445,
-        61446,
         61447,
         61448,
         61449,
@@ -5622,6 +5621,7 @@
         61453,
         61454,
         61455,
+        61456,
         61457,
         61458,
         61459,

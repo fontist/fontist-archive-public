@@ -14,7 +14,8 @@
         "https://moji.or.jp/wp-content/ipafont/IPAfont/IPAfont00303.zip"
       ],
       "sha256": "f755ed79a4b8e715bed2f05a189172138aedf93db0f465b4e20c344a02766fe5",
-      "file_size": 20088137
+      "file_size": 20088137,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "003.03",
           "copyright": "Copyright(c) Information-technology Promotion Agency, Japan (IPA), 2003-2011. You must accept \"http://ipafont.ipa.go.jp/ipa_font_license_v1.html\" to use this product.",
           "description": "ゴシック体",
-          "font": "ipag.ttf"
+          "font": "ipag.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -44,7 +48,10 @@
           "version": "003.03",
           "copyright": "Copyright(c) Information-technology Promotion Agency, Japan (IPA), 2003-2011. You must accept \"http://ipafont.ipa.go.jp/ipa_font_license_v1.html\" to use this product.",
           "description": "明朝体",
-          "font": "ipam.ttf"
+          "font": "ipam.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -59,7 +66,10 @@
           "version": "003.03",
           "copyright": "Copyright(c) Information-technology Promotion Agency, Japan (IPA), 2003-2011. You must accept \"http://ipafont.ipa.go.jp/ipa_font_license_v1.html\" to use this product.",
           "description": "ゴシック体",
-          "font": "ipagp.ttf"
+          "font": "ipagp.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -74,7 +84,10 @@
           "version": "003.03",
           "copyright": "Copyright(c) Information-technology Promotion Agency, Japan (IPA), 2003-2011. You must accept \"http://ipafont.ipa.go.jp/ipa_font_license_v1.html\" to use this product.",
           "description": "明朝体",
-          "font": "ipamp.ttf"
+          "font": "ipamp.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

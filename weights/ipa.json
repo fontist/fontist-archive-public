@@ -1,0 +1,37 @@
+{
+  "formula_path": "ipa.yml",
+  "faces": [
+    {
+      "ps_name": "IPAGothic",
+      "family_name": "IPAGothic",
+      "type": "Regular",
+      "font_file": "ipag.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "IPAMincho",
+      "family_name": "IPAMincho",
+      "type": "Regular",
+      "font_file": "ipam.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "IPAPGothic",
+      "family_name": "IPAPGothic",
+      "type": "Regular",
+      "font_file": "ipagp.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "IPAPMincho",
+      "family_name": "IPAPMincho",
+      "type": "Regular",
+      "font_file": "ipamp.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

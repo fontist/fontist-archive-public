@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260504064606/https://fontopo.com/fontdata/solid.zip"
       ],
       "sha256": "4920c5b5e945dc298b30474135d0e734e23c49f333ad630d2c40d3b0c9bb3693",
-      "file_size": 6923
+      "file_size": 6923,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "version": "1.00 2012",
           "copyright": "Copyright (c) 2012 by fontopo. All rights reserved.",
           "description": "fontopoSOLID Regular is a font by fontopo, designed by fontopo in 2012.",
-          "font": "fontopoSOLID-Regular.otf"
+          "font": "fontopoSOLID-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

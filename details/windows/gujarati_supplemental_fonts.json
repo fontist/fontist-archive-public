@@ -1,0 +1,40 @@
+{
+  "slug": "windows/gujarati_supplemental_fonts",
+  "name": "Gujarati Supplemental Fonts",
+  "description": "Gujarati Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "gujarati_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Gujr~~~und-GUJR~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Shruti",
+      "styles": [
+        {
+          "family_name": "Shruti",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Shruti.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Shruti",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Shrutib.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:41:01Z",
+  "generated_at": "2026-12-01T10:22:01Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-vg966c/extracted/archive/AssetData/Kefa.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-w2t0eb/extracted/archive/AssetData/Kefa.ttc",
     "source_sha256": "2ba0e2a0999d81add1633696ee3332258f89cf8edd1702b9fd8aa1ea251c2730",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
     "family_name": "Kefa",
-    "subfamily_name": "Bold",
-    "full_name": "Kefa Bold",
-    "postscript_name": "Kefa-Bold",
+    "subfamily_name": "Regular",
+    "full_name": "Kefa Regular",
+    "postscript_name": "Kefa-Regular",
     "version": "21.0d1e2",
     "font_revision": 1.0,
-    "weight_class": 700,
+    "weight_class": 400,
     "width_class": 5,
     "italic": null,
-    "bold": true,
-    "panose": "2 0 8 6 0 0 0 2 0 4",
+    "bold": null,
+    "panose": "2 0 5 6 0 0 0 2 0 4",
     "total_codepoints": 743,
     "total_glyphs": 749,
     "cmap_subtables": [
@@ -325,9 +325,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:41:01Z"
+    "generated_at": "2026-12-01T10:22:01Z"
   },
   "totals": {
     "assigned_codepoints_total": 1979,

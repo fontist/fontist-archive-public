@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/8b17e370266f9d81d6851ff6847350a417162ab6.zip"
       ],
       "sha256": "60267cb61a1ae38033bb4f0ea2bf335dd7cc36ed0eab3881162523623d24e71c",
-      "file_size": 68993
+      "file_size": 68993,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "MonaLisaSolidITCTT",
           "version": "13.0d3e2",
           "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
-          "font": "MonaLisaSolidITCTT.ttf"
+          "font": "MonaLisaSolidITCTT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

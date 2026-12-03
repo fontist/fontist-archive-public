@@ -1,0 +1,885 @@
+{
+  "formula_path": "inter.yml",
+  "faces": [
+    {
+      "ps_name": "Inter-Bold",
+      "family_name": "Inter",
+      "type": "Bold",
+      "font_file": "Inter-Bold.otf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-Bold",
+      "family_name": "Inter",
+      "type": "Bold",
+      "font_file": "Inter-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-BoldItalic",
+      "family_name": "Inter",
+      "type": "Bold Italic",
+      "font_file": "Inter-BoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-BoldItalic",
+      "family_name": "Inter",
+      "type": "Bold Italic",
+      "font_file": "Inter-BoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-Italic",
+      "family_name": "Inter",
+      "type": "Italic",
+      "font_file": "Inter-Italic.otf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-Italic",
+      "family_name": "Inter",
+      "type": "Italic",
+      "font_file": "Inter-Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-Regular",
+      "family_name": "Inter",
+      "type": "Regular",
+      "font_file": "Inter-Regular.otf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-Regular",
+      "family_name": "Inter",
+      "type": "Regular",
+      "font_file": "Inter-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-BlackItalic",
+      "family_name": "Inter Black",
+      "type": "Italic",
+      "font_file": "Inter-BlackItalic.otf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "Inter-BlackItalic",
+      "family_name": "Inter Black",
+      "type": "Italic",
+      "font_file": "Inter-BlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "Inter-Black",
+      "family_name": "Inter Black",
+      "type": "Regular",
+      "font_file": "Inter-Black.otf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "Inter-Black",
+      "family_name": "Inter Black",
+      "type": "Regular",
+      "font_file": "Inter-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-Bold",
+      "family_name": "Inter Display",
+      "type": "Bold",
+      "font_file": "InterDisplay-Bold.otf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-Bold",
+      "family_name": "Inter Display",
+      "type": "Bold",
+      "font_file": "InterDisplay-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-BoldItalic",
+      "family_name": "Inter Display",
+      "type": "Bold Italic",
+      "font_file": "InterDisplay-BoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-BoldItalic",
+      "family_name": "Inter Display",
+      "type": "Bold Italic",
+      "font_file": "InterDisplay-BoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-Italic",
+      "family_name": "Inter Display",
+      "type": "Italic",
+      "font_file": "InterDisplay-Italic.otf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-Italic",
+      "family_name": "Inter Display",
+      "type": "Italic",
+      "font_file": "InterDisplay-Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-Regular",
+      "family_name": "Inter Display",
+      "type": "Regular",
+      "font_file": "InterDisplay-Regular.otf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-Regular",
+      "family_name": "Inter Display",
+      "type": "Regular",
+      "font_file": "InterDisplay-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-BlackItalic",
+      "family_name": "Inter Display Black",
+      "type": "Italic",
+      "font_file": "InterDisplay-BlackItalic.otf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-BlackItalic",
+      "family_name": "Inter Display Black",
+      "type": "Italic",
+      "font_file": "InterDisplay-BlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-Black",
+      "family_name": "Inter Display Black",
+      "type": "Regular",
+      "font_file": "InterDisplay-Black.otf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-Black",
+      "family_name": "Inter Display Black",
+      "type": "Regular",
+      "font_file": "InterDisplay-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBoldItalic",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Italic",
+      "font_file": "InterDisplay-ExtraBoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBoldItalic",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Italic",
+      "font_file": "InterDisplay-ExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBold",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Regular",
+      "font_file": "InterDisplay-ExtraBold.otf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBold",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Regular",
+      "font_file": "InterDisplay-ExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLightItalic",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Italic",
+      "font_file": "InterDisplay-ExtraLightItalic.otf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLightItalic",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Italic",
+      "font_file": "InterDisplay-ExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLight",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Regular",
+      "font_file": "InterDisplay-ExtraLight.otf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLight",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Regular",
+      "font_file": "InterDisplay-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-LightItalic",
+      "family_name": "Inter Display Light",
+      "type": "Italic",
+      "font_file": "InterDisplay-LightItalic.otf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-LightItalic",
+      "family_name": "Inter Display Light",
+      "type": "Italic",
+      "font_file": "InterDisplay-LightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-Light",
+      "family_name": "Inter Display Light",
+      "type": "Regular",
+      "font_file": "InterDisplay-Light.otf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-Light",
+      "family_name": "Inter Display Light",
+      "type": "Regular",
+      "font_file": "InterDisplay-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-MediumItalic",
+      "family_name": "Inter Display Medium",
+      "type": "Italic",
+      "font_file": "InterDisplay-MediumItalic.otf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-MediumItalic",
+      "family_name": "Inter Display Medium",
+      "type": "Italic",
+      "font_file": "InterDisplay-MediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-Medium",
+      "family_name": "Inter Display Medium",
+      "type": "Regular",
+      "font_file": "InterDisplay-Medium.otf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-Medium",
+      "family_name": "Inter Display Medium",
+      "type": "Regular",
+      "font_file": "InterDisplay-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-SemiBoldItalic",
+      "family_name": "Inter Display SemiBold",
+      "type": "Italic",
+      "font_file": "InterDisplay-SemiBoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-SemiBoldItalic",
+      "family_name": "Inter Display SemiBold",
+      "type": "Italic",
+      "font_file": "InterDisplay-SemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-SemiBold",
+      "family_name": "Inter Display SemiBold",
+      "type": "Regular",
+      "font_file": "InterDisplay-SemiBold.otf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-SemiBold",
+      "family_name": "Inter Display SemiBold",
+      "type": "Regular",
+      "font_file": "InterDisplay-SemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-ThinItalic",
+      "family_name": "Inter Display Thin",
+      "type": "Italic",
+      "font_file": "InterDisplay-ThinItalic.otf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "InterDisplay-ThinItalic",
+      "family_name": "Inter Display Thin",
+      "type": "Italic",
+      "font_file": "InterDisplay-ThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "InterDisplay-Thin",
+      "family_name": "Inter Display Thin",
+      "type": "Regular",
+      "font_file": "InterDisplay-Thin.otf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "InterDisplay-Thin",
+      "family_name": "Inter Display Thin",
+      "type": "Regular",
+      "font_file": "InterDisplay-Thin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-ExtraBoldItalic",
+      "family_name": "Inter ExtraBold",
+      "type": "Italic",
+      "font_file": "Inter-ExtraBoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraBoldItalic",
+      "family_name": "Inter ExtraBold",
+      "type": "Italic",
+      "font_file": "Inter-ExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraBold",
+      "family_name": "Inter ExtraBold",
+      "type": "Regular",
+      "font_file": "Inter-ExtraBold.otf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraBold",
+      "family_name": "Inter ExtraBold",
+      "type": "Regular",
+      "font_file": "Inter-ExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraLightItalic",
+      "family_name": "Inter ExtraLight",
+      "type": "Italic",
+      "font_file": "Inter-ExtraLightItalic.otf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-ExtraLightItalic",
+      "family_name": "Inter ExtraLight",
+      "type": "Italic",
+      "font_file": "Inter-ExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-ExtraLight",
+      "family_name": "Inter ExtraLight",
+      "type": "Regular",
+      "font_file": "Inter-ExtraLight.otf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-ExtraLight",
+      "family_name": "Inter ExtraLight",
+      "type": "Regular",
+      "font_file": "Inter-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-LightItalic",
+      "family_name": "Inter Light",
+      "type": "Italic",
+      "font_file": "Inter-LightItalic.otf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-LightItalic",
+      "family_name": "Inter Light",
+      "type": "Italic",
+      "font_file": "Inter-LightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-Light",
+      "family_name": "Inter Light",
+      "type": "Regular",
+      "font_file": "Inter-Light.otf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-Light",
+      "family_name": "Inter Light",
+      "type": "Regular",
+      "font_file": "Inter-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-MediumItalic",
+      "family_name": "Inter Medium",
+      "type": "Italic",
+      "font_file": "Inter-MediumItalic.otf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-MediumItalic",
+      "family_name": "Inter Medium",
+      "type": "Italic",
+      "font_file": "Inter-MediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-Medium",
+      "family_name": "Inter Medium",
+      "type": "Regular",
+      "font_file": "Inter-Medium.otf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-Medium",
+      "family_name": "Inter Medium",
+      "type": "Regular",
+      "font_file": "Inter-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-SemiBoldItalic",
+      "family_name": "Inter SemiBold",
+      "type": "Italic",
+      "font_file": "Inter-SemiBoldItalic.otf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-SemiBoldItalic",
+      "family_name": "Inter SemiBold",
+      "type": "Italic",
+      "font_file": "Inter-SemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-SemiBold",
+      "family_name": "Inter SemiBold",
+      "type": "Regular",
+      "font_file": "Inter-SemiBold.otf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-SemiBold",
+      "family_name": "Inter SemiBold",
+      "type": "Regular",
+      "font_file": "Inter-SemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-ThinItalic",
+      "family_name": "Inter Thin",
+      "type": "Italic",
+      "font_file": "Inter-ThinItalic.otf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-ThinItalic",
+      "family_name": "Inter Thin",
+      "type": "Italic",
+      "font_file": "Inter-ThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-Thin",
+      "family_name": "Inter Thin",
+      "type": "Regular",
+      "font_file": "Inter-Thin.otf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-Thin",
+      "family_name": "Inter Thin",
+      "type": "Regular",
+      "font_file": "Inter-Thin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "InterVariableItalic",
+      "family_name": "Inter Variable",
+      "type": "Italic",
+      "font_file": "InterVariable-Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterVariable",
+      "family_name": "Inter Variable",
+      "type": "Regular",
+      "font_file": "InterVariable.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-Bold",
+      "family_name": "Inter",
+      "type": "Bold",
+      "font_file": "Inter.ttc",
+      "font_index": 14,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-BoldItalic",
+      "family_name": "Inter",
+      "type": "Bold Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 15,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Inter-Italic",
+      "family_name": "Inter",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 3,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-Regular",
+      "family_name": "Inter",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Inter-BlackItalic",
+      "family_name": "Inter Black",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 2,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "Inter-Black",
+      "family_name": "Inter Black",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 1,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-Bold",
+      "family_name": "Inter Display",
+      "type": "Bold",
+      "font_file": "Inter.ttc",
+      "font_index": 32,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-BoldItalic",
+      "family_name": "Inter Display",
+      "type": "Bold Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 33,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "InterDisplay-Italic",
+      "family_name": "Inter Display",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 21,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-Regular",
+      "family_name": "Inter Display",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 20,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "InterDisplay-BlackItalic",
+      "family_name": "Inter Display Black",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 19,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-Black",
+      "family_name": "Inter Display Black",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 18,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBoldItalic",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 35,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraBold",
+      "family_name": "Inter Display ExtraBold",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 34,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLightItalic",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 27,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-ExtraLight",
+      "family_name": "Inter Display ExtraLight",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 26,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "InterDisplay-LightItalic",
+      "family_name": "Inter Display Light",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 25,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-Light",
+      "family_name": "Inter Display Light",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 24,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "InterDisplay-MediumItalic",
+      "family_name": "Inter Display Medium",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 29,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-Medium",
+      "family_name": "Inter Display Medium",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 28,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "InterDisplay-SemiBoldItalic",
+      "family_name": "Inter Display SemiBold",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 31,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-SemiBold",
+      "family_name": "Inter Display SemiBold",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 30,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "InterDisplay-ThinItalic",
+      "family_name": "Inter Display Thin",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 23,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "InterDisplay-Thin",
+      "family_name": "Inter Display Thin",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 22,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-ExtraBoldItalic",
+      "family_name": "Inter ExtraBold",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 17,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraBold",
+      "family_name": "Inter ExtraBold",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 16,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "Inter-ExtraLightItalic",
+      "family_name": "Inter ExtraLight",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 9,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-ExtraLight",
+      "family_name": "Inter ExtraLight",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 8,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "Inter-LightItalic",
+      "family_name": "Inter Light",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 7,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-Light",
+      "family_name": "Inter Light",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 6,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Inter-MediumItalic",
+      "family_name": "Inter Medium",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 11,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-Medium",
+      "family_name": "Inter Medium",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 10,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Inter-SemiBoldItalic",
+      "family_name": "Inter SemiBold",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 13,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-SemiBold",
+      "family_name": "Inter SemiBold",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 12,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "Inter-ThinItalic",
+      "family_name": "Inter Thin",
+      "type": "Italic",
+      "font_file": "Inter.ttc",
+      "font_index": 5,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "Inter-Thin",
+      "family_name": "Inter Thin",
+      "type": "Regular",
+      "font_file": "Inter.ttc",
+      "font_index": 4,
+      "weight_class": 100
+    }
+  ]
+}

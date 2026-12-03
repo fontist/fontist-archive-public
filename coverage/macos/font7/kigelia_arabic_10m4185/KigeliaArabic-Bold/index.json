@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:41:07Z",
+  "generated_at": "2026-12-01T09:24:56Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-2242-v5bqtr/extracted/archive/AssetData/KigeliaArabic.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-97832-hp3261/extracted/archive/AssetData/KigeliaArabic.ttc",
     "source_sha256": "43c19db72c1d7f07266854139fd6e906e3e6e99293847c7ea130359125c08df6",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 5,
     "family_name": "Kigelia Arabic",
-    "subfamily_name": "Regular",
-    "full_name": "Kigelia Arabic Regular",
-    "postscript_name": "KigeliaArabic-Regular",
+    "subfamily_name": "Bold",
+    "full_name": "Kigelia Arabic Bold",
+    "postscript_name": "KigeliaArabic-Bold",
     "version": "18.0d1e3",
     "font_revision": 1.0019989013671875,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 11 5 3 4 5 2 2 2 3",
+    "bold": true,
+    "panose": "2 11 8 3 7 7 2 2 2 3",
     "total_codepoints": 1193,
     "total_glyphs": 1793,
     "cmap_subtables": [
@@ -1165,9 +1165,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:41:07Z"
+    "generated_at": "2026-12-01T09:24:56Z"
   },
   "totals": {
     "assigned_codepoints_total": 4229,

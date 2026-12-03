@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T08:47:34Z",
+  "generated_at": "2026-12-01T08:35:24Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-q6zh2q/extracted/archive/AssetData/SnellRoundhand.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-fuvb05/extracted/archive/AssetData/SnellRoundhand.ttc",
     "source_sha256": "26ac1b2427d61fb2a3efd13dddf7d71351209fff491c043106c96ed8e26d2882",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 3,
     "family_name": "Snell Roundhand",
-    "subfamily_name": "Regular",
-    "full_name": "Snell Roundhand",
-    "postscript_name": "SnellRoundhand",
+    "subfamily_name": "Black",
+    "full_name": "Snell Roundhand Black",
+    "postscript_name": "SnellRoundhand-Black",
     "version": "10.0d5e5",
     "font_revision": 1.0,
-    "weight_class": 500,
+    "weight_class": 900,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 0 6 3 8 0 0 9 0 4",
-    "total_codepoints": 1988,
-    "total_glyphs": 2254,
+    "panose": "2 0 10 4 9 0 0 9 0 4",
+    "total_codepoints": 1974,
+    "total_glyphs": 2240,
     "cmap_subtables": [
       4,
       6,
@@ -104,6 +104,30 @@
       },
       {
         "first_cp": 504,
+        "last_cp": 511
+      },
+      {
+        "first_cp": 514,
+        "last_cp": 515
+      },
+      {
+        "first_cp": 518,
+        "last_cp": 519
+      },
+      {
+        "first_cp": 522,
+        "last_cp": 523
+      },
+      {
+        "first_cp": 526,
+        "last_cp": 527
+      },
+      {
+        "first_cp": 530,
+        "last_cp": 531
+      },
+      {
+        "first_cp": 534,
         "last_cp": 539
       },
       {
@@ -151,10 +175,6 @@
         "last_cp": 780
       },
       {
-        "first_cp": 783,
-        "last_cp": 783
-      },
-      {
         "first_cp": 785,
         "last_cp": 787
       },
@@ -168,6 +188,10 @@
       },
       {
         "first_cp": 803,
+        "last_cp": 805
+      },
+      {
+        "first_cp": 807,
         "last_cp": 808
       },
       {
@@ -451,13 +475,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:47:34Z"
+    "generated_at": "2026-12-01T08:35:24Z"
   },
   "totals": {
     "assigned_codepoints_total": 75322,
-    "covered_codepoints_total": 1988,
+    "covered_codepoints_total": 1974,
     "blocks_touched": 30,
     "blocks_complete": 6,
     "blocks_partial": 24,
@@ -469,8 +493,8 @@
       "plane": 0,
       "blocks_total": 29,
       "assigned_total": 9788,
-      "covered_total": 1870,
-      "coverage_percent": 19.11
+      "covered_total": 1856,
+      "coverage_percent": 18.96
     },
     {
       "plane": 15,
@@ -603,9 +627,9 @@
       "range": "U+0180–U+024F",
       "plane": 0,
       "total_assigned": 208,
-      "covered_count": 105,
-      "missing_count": 103,
-      "coverage_percent": 50.48,
+      "covered_count": 93,
+      "missing_count": 115,
+      "coverage_percent": 44.71,
       "status": "PARTIAL",
       "missing_codepoints": [
         384,
@@ -675,6 +699,18 @@
         496,
         502,
         503,
+        512,
+        513,
+        516,
+        517,
+        520,
+        521,
+        524,
+        525,
+        528,
+        529,
+        532,
+        533,
         540,
         541,
         544,
@@ -810,14 +846,15 @@
       "range": "U+0300–U+036F",
       "plane": 0,
       "total_assigned": 112,
-      "covered_count": 37,
-      "missing_count": 75,
-      "coverage_percent": 33.04,
+      "covered_count": 35,
+      "missing_count": 77,
+      "coverage_percent": 31.25,
       "status": "PARTIAL",
       "missing_codepoints": [
         773,
         781,
         782,
+        783,
         784,
         788,
         789,
@@ -831,6 +868,7 @@
         800,
         801,
         802,
+        806,
         809,
         810,
         811,
@@ -74272,8 +74310,8 @@
       "script_name": "Latn",
       "blocks_total": 19,
       "assigned_total": 1492,
-      "covered_total": 891,
-      "coverage_percent": 59.72,
+      "covered_total": 879,
+      "coverage_percent": 58.91,
       "status": "PARTIAL"
     },
     {
@@ -74281,8 +74319,8 @@
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 41,
-      "coverage_percent": 5.99,
+      "covered_total": 39,
+      "coverage_percent": 5.7,
       "status": "PARTIAL"
     },
     {

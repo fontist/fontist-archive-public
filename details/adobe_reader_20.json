@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20200816153003if_/http://ardownload.adobe.com/pub/adobe/reader/win/AcrobatDC/2001220041/AcroRdrDC2001220041_en_US.exe"
       ],
       "sha256": "9dd98fe4d1abd7574ca99fa697983a1865bf1f343172e228c2bfbf638c2ddf73",
-      "file_size": 177434160
+      "file_size": 177434160,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "post_script_name": "AdobePiStd",
           "version": "1.059;PS 1.010;hotconv 1.0.67;makeotf.lib2.5.33168",
           "copyright": "© 2002 Adobe Systems Incorporated. All rights reserved.",
-          "font": "AdobePiStd.otf"
+          "font": "AdobePiStd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -43,7 +47,10 @@
           "post_script_name": "CourierStd-Bold",
           "version": "2.067;PS 2.000;hotconv 1.0.67;makeotf.lib2.5.33168",
           "copyright": "© 1989, 1990, 1991, 1992, 1993, 1996, 1997, 1998, 2001 Adobe Systems Incorporated. All rights reserved.",
-          "font": "CourierStd_Bold.otf"
+          "font": "CourierStd_Bold.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Courier Std",
@@ -52,7 +59,10 @@
           "post_script_name": "CourierStd-BoldOblique",
           "version": "2.067;PS 2.000;hotconv 1.0.67;makeotf.lib2.5.33168",
           "copyright": "© 1989, 1990, 1991, 1992, 1993, 1996, 1997, 1998, 2001 Adobe Systems Incorporated. All rights reserved.",
-          "font": "CourierStd_BoldOblique.otf"
+          "font": "CourierStd_BoldOblique.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Courier Std",
@@ -61,7 +71,10 @@
           "post_script_name": "CourierStd-Oblique",
           "version": "2.067;PS 2.000;hotconv 1.0.67;makeotf.lib2.5.33168",
           "copyright": "© 1989, 1990, 1991, 1992, 1993, 1996, 1997, 1998, 2001 Adobe Systems Incorporated. All rights reserved.",
-          "font": "CourierStd_Oblique.otf"
+          "font": "CourierStd_Oblique.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Courier Std",
@@ -70,7 +83,10 @@
           "post_script_name": "CourierStd",
           "version": "2.067;PS 2.000;hotconv 1.0.67;makeotf.lib2.5.33168",
           "copyright": "© 1989, 1990, 1991, 1992, 1993, 1996, 1997, 1998, 2001 Adobe Systems Incorporated. All rights reserved.",
-          "font": "CourierStd.otf"
+          "font": "CourierStd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -84,7 +100,10 @@
           "post_script_name": "MinionPro-Bold",
           "version": "2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900",
           "copyright": "© 1990, 1991, 1992, 1994, 1997, 1998, 2000, 2002, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MinionPro_Bold.otf"
+          "font": "MinionPro_Bold.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Minion Pro",
@@ -93,7 +112,10 @@
           "post_script_name": "MinionPro-BoldIt",
           "version": "2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900",
           "copyright": "© 1990, 1991, 1992, 1994, 1997, 1998, 2000, 2002, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MinionPro_BoldIt.otf"
+          "font": "MinionPro_BoldIt.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Minion Pro",
@@ -102,7 +124,10 @@
           "post_script_name": "MinionPro-It",
           "version": "2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900",
           "copyright": "© 1990, 1991, 1992, 1994, 1997, 1998, 2000, 2002, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MinionPro_It.otf"
+          "font": "MinionPro_It.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Minion Pro",
@@ -111,7 +136,10 @@
           "post_script_name": "MinionPro-Regular",
           "version": "2.112;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.5900",
           "copyright": "© 1990, 1991, 1992, 1994, 1997, 1998, 2000, 2002, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MinionPro_Regular.otf"
+          "font": "MinionPro_Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -125,7 +153,10 @@
           "post_script_name": "MyriadCAD",
           "version": "1.023;PS 1.000;hotconv 1.0.57;makeotf.lib2.0.21895",
           "copyright": "© 2000, 2004, 2006 Adobe Systems Incorporated. All Rights Reserved.",
-          "font": "MyriadCAD.otf"
+          "font": "MyriadCAD.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -139,7 +170,10 @@
           "post_script_name": "MyriadPro-Bold",
           "version": "2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329",
           "copyright": "© 1992, 1994, 1997, 2000, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MyriadPro_Bold.otf"
+          "font": "MyriadPro_Bold.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Myriad Pro",
@@ -148,7 +182,10 @@
           "post_script_name": "MyriadPro-BoldIt",
           "version": "2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329",
           "copyright": "© 1992, 1994, 1997, 2000, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MyriadPro_BoldIt.otf"
+          "font": "MyriadPro_BoldIt.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Myriad Pro",
@@ -157,7 +194,10 @@
           "post_script_name": "MyriadPro-It",
           "version": "2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329",
           "copyright": "© 1992, 1994, 1997, 2000, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MyriadPro_It.otf"
+          "font": "MyriadPro_It.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Myriad Pro",
@@ -166,7 +206,10 @@
           "post_script_name": "MyriadPro-Regular",
           "version": "2.106;PS 2.000;hotconv 1.0.70;makeotf.lib2.5.58329",
           "copyright": "© 1992, 1994, 1997, 2000, 2004 Adobe Systems Incorporated. All rights reserved.",
-          "font": "MyriadPro_Regular.otf"
+          "font": "MyriadPro_Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

@@ -1,0 +1,37 @@
+{
+  "formula_path": "au_passata_oblique.yml",
+  "faces": [
+    {
+      "ps_name": "AUPassata-BoldOblique",
+      "family_name": "AU Passata",
+      "type": "Bold Italic",
+      "font_file": "AUPass_BoldOblique.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "AUPassata-Oblique",
+      "family_name": "AU Passata",
+      "type": "Italic",
+      "font_file": "AUPass_RgOblique.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "AUPassataLight-BoldOblique",
+      "family_name": "AU Passata Light",
+      "type": "Bold Italic",
+      "font_file": "AUPassLight_BoldOblique.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "AUPassataLight-Oblique",
+      "family_name": "AU Passata Light",
+      "type": "Italic",
+      "font_file": "AUPassLight_Oblique.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

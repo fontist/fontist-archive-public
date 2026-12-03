@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/a13c01e0a47ce0c5a75062f4d3b12891877dbb85.zip"
       ],
       "sha256": "b5ea0ccfbacd9db1da52877d9f9ef231e15125e9d076f8f2f6fb1ca6abc39707",
-      "file_size": 58066
+      "file_size": 58066,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Al-Khalil PUA Bold",
               "post_script_name": ".Al-KhalilPUABold",
               "version": "13.0d2e3",
-              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd."
+              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": ".AlKhalil PUA",
@@ -38,7 +42,10 @@
               "full_name": ".Al-Khalil PUA",
               "post_script_name": ".Al-KhalilPUA",
               "version": "13.0d2e3",
-              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd."
+              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -51,7 +58,10 @@
               "full_name": "Al Khalil Bold",
               "post_script_name": "Al-KhalilBold",
               "version": "13.0d2e3",
-              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd."
+              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Al Khalil",
@@ -59,7 +69,10 @@
               "full_name": "Al Khalil Regular",
               "post_script_name": "Al-Khalil",
               "version": "13.0d2e3",
-              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd."
+              "copyright": "Al-Khalil (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

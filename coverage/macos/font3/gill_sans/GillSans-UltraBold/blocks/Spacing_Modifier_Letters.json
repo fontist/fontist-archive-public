@@ -5,9 +5,9 @@
   "range": "U+02B0–U+02FF",
   "plane": 0,
   "total_assigned": 80,
-  "covered_count": 9,
-  "missing_count": 71,
-  "coverage_percent": 11.25,
+  "covered_count": 12,
+  "missing_count": 68,
+  "coverage_percent": 15.0,
   "status": "PARTIAL",
   "missing_codepoints": [
     688,
@@ -21,8 +21,6 @@
     696,
     697,
     698,
-    699,
-    700,
     701,
     702,
     703,
@@ -63,7 +61,6 @@
     747,
     748,
     749,
-    750,
     751,
     752,
     753,
@@ -83,6 +80,8 @@
     767
   ],
   "covered_codepoints": [
+    699,
+    700,
     710,
     711,
     713,
@@ -91,6 +90,7 @@
     730,
     731,
     732,
-    733
+    733,
+    750
   ]
 }

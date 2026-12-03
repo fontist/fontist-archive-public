@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/merriweather.yml",
+  "faces": [
+    {
+      "ps_name": "Merriweather-Light",
+      "family_name": "Merriweather",
+      "type": "Regular",
+      "font_file": "Merriweather[opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "Merriweather-LightItalic",
+      "family_name": "Merriweather",
+      "type": "Italic",
+      "font_file": "Merriweather-Italic[opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

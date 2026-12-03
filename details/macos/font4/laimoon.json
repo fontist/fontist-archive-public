@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/d4eeb3be3f017c4bb4b40d3189c6c6abe91a9adc.zip"
       ],
       "sha256": "1c996f09c9594d29a269959cd40e556ca6b7dea06b2a3208c1ceea91b83d3f04",
-      "file_size": 30236
+      "file_size": 30236,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": ".Laimoon PUA",
               "post_script_name": ".LaimoonPUA",
               "version": "13.0d1e5",
-              "copyright": ".Laimoon PUA (c) 2013 Diwan Software Ltd."
+              "copyright": ".Laimoon PUA (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Laimoon Regular",
               "post_script_name": "Laimoon",
               "version": "13.0d1e5",
-              "copyright": "Laimoon (c) 2013 Diwan Software Ltd."
+              "copyright": "Laimoon (c) 2013 Diwan Software Ltd.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

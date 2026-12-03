@@ -14,7 +14,8 @@
         "https://github.com/microsoft/Selawik/releases/download/1.01/Selawik_Release.zip"
       ],
       "sha256": "3f62c51e05e3b5a1e6241cf92a371f0be2ea1183aa87b30718bbd40832a8d423",
-      "file_size": 530652
+      "file_size": 530652,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "Selawik-Bold",
           "version": "1.01",
           "copyright": "© 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.",
-          "font": "selawkb.ttf"
+          "font": "selawkb.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Selawik",
@@ -37,7 +41,10 @@
           "post_script_name": "Selawik-Regular",
           "version": "1.01",
           "copyright": "© 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.",
-          "font": "selawk.ttf"
+          "font": "selawk.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -51,7 +58,10 @@
           "post_script_name": "Selawik-Light",
           "version": "1.01",
           "copyright": "© 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.",
-          "font": "selawkl.ttf"
+          "font": "selawkl.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -65,7 +75,10 @@
           "post_script_name": "Selawik-Semibold",
           "version": "1.01",
           "copyright": "© 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.",
-          "font": "selawksb.ttf"
+          "font": "selawksb.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -79,7 +92,10 @@
           "post_script_name": "Selawik-Semilight",
           "version": "1.01",
           "copyright": "© 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.",
-          "font": "selawksl.ttf"
+          "font": "selawksl.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -14,7 +14,8 @@
         "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSans-v2.013/NotoSans-v2.013.zip"
       ],
       "sha256": "9fd595dd701d7ea103a9ba8a9cfdcf0c35c5574ef754fecabe718eadad8bccde",
-      "file_size": 124008613
+      "file_size": 124008613,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-BlackItalic.ttf"
+          "font": "NotoSans-BlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Black",
@@ -39,7 +43,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-Black.ttf"
+          "font": "NotoSans-Black.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -54,7 +61,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedBold.ttf"
+          "font": "NotoSans-CondensedBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed",
@@ -64,7 +74,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedBoldItalic.ttf"
+          "font": "NotoSans-CondensedBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed",
@@ -74,7 +87,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedItalic.ttf"
+          "font": "NotoSans-CondensedItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed",
@@ -84,7 +100,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-Condensed.ttf"
+          "font": "NotoSans-Condensed.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -99,7 +118,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedBlackItalic.ttf"
+          "font": "NotoSans-CondensedBlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed Black",
@@ -109,7 +131,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedBlack.ttf"
+          "font": "NotoSans-CondensedBlack.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -124,7 +149,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedExtraBoldItalic.ttf"
+          "font": "NotoSans-CondensedExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed ExtraBold",
@@ -134,7 +162,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedExtraBold.ttf"
+          "font": "NotoSans-CondensedExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -149,7 +180,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedExtraLightItalic.ttf"
+          "font": "NotoSans-CondensedExtraLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed ExtraLight",
@@ -159,7 +193,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedExtraLight.ttf"
+          "font": "NotoSans-CondensedExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -174,7 +211,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedLightItalic.ttf"
+          "font": "NotoSans-CondensedLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed Light",
@@ -184,7 +224,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedLight.ttf"
+          "font": "NotoSans-CondensedLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -199,7 +242,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedMediumItalic.ttf"
+          "font": "NotoSans-CondensedMediumItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed Medium",
@@ -209,7 +255,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedMedium.ttf"
+          "font": "NotoSans-CondensedMedium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -224,7 +273,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedSemiBoldItalic.ttf"
+          "font": "NotoSans-CondensedSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed SemiBold",
@@ -234,7 +286,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedSemiBold.ttf"
+          "font": "NotoSans-CondensedSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -249,7 +304,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-CondensedThinItalic.ttf"
+          "font": "NotoSans-CondensedThinItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Condensed Thin",
@@ -259,7 +317,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-CondensedThin.ttf"
+          "font": "NotoSans-CondensedThin.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -274,7 +335,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraBoldItalic.ttf"
+          "font": "NotoSans-ExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraBold",
@@ -284,7 +348,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraBold.ttf"
+          "font": "NotoSans-ExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -299,7 +366,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedBold.ttf"
+          "font": "NotoSans-ExtraCondensedBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed",
@@ -309,7 +379,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedBoldItalic.ttf"
+          "font": "NotoSans-ExtraCondensedBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed",
@@ -319,7 +392,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedItalic.ttf"
+          "font": "NotoSans-ExtraCondensedItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed",
@@ -329,7 +405,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensed.ttf"
+          "font": "NotoSans-ExtraCondensed.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -344,7 +423,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedBlackItalic.ttf"
+          "font": "NotoSans-ExtraCondensedBlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed Black",
@@ -354,7 +436,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedBlack.ttf"
+          "font": "NotoSans-ExtraCondensedBlack.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -369,7 +454,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedExtraBoldItalic.ttf"
+          "font": "NotoSans-ExtraCondensedExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed ExtraBold",
@@ -379,7 +467,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedExtraBold.ttf"
+          "font": "NotoSans-ExtraCondensedExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -394,7 +485,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedExtraLightItalic.ttf"
+          "font": "NotoSans-ExtraCondensedExtraLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed ExtraLight",
@@ -404,7 +498,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedExtraLight.ttf"
+          "font": "NotoSans-ExtraCondensedExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -419,7 +516,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedLightItalic.ttf"
+          "font": "NotoSans-ExtraCondensedLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed Light",
@@ -429,7 +529,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedLight.ttf"
+          "font": "NotoSans-ExtraCondensedLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -444,7 +547,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedMediumItalic.ttf"
+          "font": "NotoSans-ExtraCondensedMediumItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed Medium",
@@ -454,7 +560,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedMedium.ttf"
+          "font": "NotoSans-ExtraCondensedMedium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -469,7 +578,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedSemiBoldItalic.ttf"
+          "font": "NotoSans-ExtraCondensedSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed SemiBold",
@@ -479,7 +591,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedSemiBold.ttf"
+          "font": "NotoSans-ExtraCondensedSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -494,7 +609,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraCondensedThinItalic.ttf"
+          "font": "NotoSans-ExtraCondensedThinItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraCondensed Thin",
@@ -504,7 +622,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraCondensedThin.ttf"
+          "font": "NotoSans-ExtraCondensedThin.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -519,7 +640,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ExtraLightItalic.ttf"
+          "font": "NotoSans-ExtraLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans ExtraLight",
@@ -529,7 +653,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-ExtraLight.ttf"
+          "font": "NotoSans-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -544,7 +671,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-LightItalic.ttf"
+          "font": "NotoSans-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Light",
@@ -554,7 +684,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-Light.ttf"
+          "font": "NotoSans-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -569,7 +702,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-MediumItalic.ttf"
+          "font": "NotoSans-MediumItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Medium",
@@ -579,7 +715,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-Medium.ttf"
+          "font": "NotoSans-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -594,7 +733,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiBoldItalic.ttf"
+          "font": "NotoSans-SemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiBold",
@@ -604,7 +746,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiBold.ttf"
+          "font": "NotoSans-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -619,7 +764,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedBold.ttf"
+          "font": "NotoSans-SemiCondensedBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed",
@@ -629,7 +777,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedBoldItalic.ttf"
+          "font": "NotoSans-SemiCondensedBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed",
@@ -639,7 +790,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedItalic.ttf"
+          "font": "NotoSans-SemiCondensedItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed",
@@ -649,7 +803,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensed.ttf"
+          "font": "NotoSans-SemiCondensed.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -664,7 +821,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedBlackItalic.ttf"
+          "font": "NotoSans-SemiCondensedBlackItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed Black",
@@ -674,7 +834,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedBlack.ttf"
+          "font": "NotoSans-SemiCondensedBlack.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -689,7 +852,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedExtraBoldItalic.ttf"
+          "font": "NotoSans-SemiCondensedExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed ExtraBold",
@@ -699,7 +865,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedExtraBold.ttf"
+          "font": "NotoSans-SemiCondensedExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -714,7 +883,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedExtraLightItalic.ttf"
+          "font": "NotoSans-SemiCondensedExtraLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed ExtraLight",
@@ -724,7 +896,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedExtraLight.ttf"
+          "font": "NotoSans-SemiCondensedExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -739,7 +914,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedLightItalic.ttf"
+          "font": "NotoSans-SemiCondensedLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed Light",
@@ -749,7 +927,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedLight.ttf"
+          "font": "NotoSans-SemiCondensedLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -764,7 +945,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedMediumItalic.ttf"
+          "font": "NotoSans-SemiCondensedMediumItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed Medium",
@@ -774,7 +958,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedMedium.ttf"
+          "font": "NotoSans-SemiCondensedMedium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -789,7 +976,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedSemiBoldItalic.ttf"
+          "font": "NotoSans-SemiCondensedSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed SemiBold",
@@ -799,7 +989,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedSemiBold.ttf"
+          "font": "NotoSans-SemiCondensedSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -814,7 +1007,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-SemiCondensedThinItalic.ttf"
+          "font": "NotoSans-SemiCondensedThinItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans SemiCondensed Thin",
@@ -824,7 +1020,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-SemiCondensedThin.ttf"
+          "font": "NotoSans-SemiCondensedThin.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -839,7 +1038,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team.",
-          "font": "NotoSans-ThinItalic.ttf"
+          "font": "NotoSans-ThinItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Noto Sans Thin",
@@ -849,7 +1051,10 @@
           "version": "2.013; ttfautohint (v1.8.4.7-5d5b)",
           "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)",
           "description": "Designed by Monotype design team, Irene Vlachou.",
-          "font": "NotoSans-Thin.ttf"
+          "font": "NotoSans-Thin.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

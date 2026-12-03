@@ -1,0 +1,21 @@
+{
+  "formula_path": "malgun_gothic.yml",
+  "faces": [
+    {
+      "ps_name": "MalgunGothicRegular",
+      "family_name": "Malgun Gothic",
+      "type": "Regular",
+      "font_file": "malgun.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "MalgunGothicBold",
+      "family_name": "Malgun Gothic",
+      "type": "Bold",
+      "font_file": "malgunbd.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    }
+  ]
+}

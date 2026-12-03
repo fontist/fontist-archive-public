@@ -14,7 +14,8 @@
         "https://web.archive.org/web/20220916205242/http://flop.sakura.ne.jp/font/fontdata/Genkai-Mincho-font.zip"
       ],
       "sha256": "2608f5fac4b8d1908413efb4130839d873525e666687279b1c0a2cd7affee90b",
-      "file_size": 13584125
+      "file_size": 13584125,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "1.00",
           "copyright": "Adobe Systems Incorporated",
           "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)",
-          "font": "genkai-mincho.ttf"
+          "font": "genkai-mincho.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

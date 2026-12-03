@@ -1,0 +1,37 @@
+{
+  "formula_path": "sil/sophia_nubian.yml",
+  "faces": [
+    {
+      "ps_name": "SophiaNubian-Bold",
+      "family_name": "Sophia Nubian",
+      "type": "Bold",
+      "font_file": "SNB.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SophiaNubian-BoldItalic",
+      "family_name": "Sophia Nubian",
+      "type": "Bold Italic",
+      "font_file": "SNBI.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SophiaNubian-Italic",
+      "family_name": "Sophia Nubian",
+      "type": "Italic",
+      "font_file": "SNI.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SophiaNubian",
+      "family_name": "Sophia Nubian",
+      "type": "Regular",
+      "font_file": "SNR.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

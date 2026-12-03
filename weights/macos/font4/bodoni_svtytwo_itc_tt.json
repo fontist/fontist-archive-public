@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font4/bodoni_svtytwo_itc_tt.yml",
+  "faces": [
+    {
+      "ps_name": "BodoniSvtyTwoITCTT-Bold",
+      "family_name": "Bodoni SvtyTwo ITC TT",
+      "type": "Bold",
+      "font_file": "BodoniSvtyTwoITCTT.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "BodoniSvtyTwoITCTT-Book",
+      "family_name": "Bodoni SvtyTwo ITC TT",
+      "type": "Book",
+      "font_file": "BodoniSvtyTwoITCTT.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "BodoniSvtyTwoITCTT-BookIta",
+      "family_name": "Bodoni SvtyTwo ITC TT",
+      "type": "BookIta",
+      "font_file": "BodoniSvtyTwoITCTT.ttc",
+      "font_index": 1,
+      "weight_class": 400
+    }
+  ]
+}

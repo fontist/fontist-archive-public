@@ -13,7 +13,8 @@
         "http://www.masuseki.com/works/mitimasu.zip"
       ],
       "sha256": "27ed584743cc8418335aa4272b41b468645436e0f9c212677dbca9f44d4a2fa7",
-      "file_size": 3367690
+      "file_size": 3367690,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "Mitimasu",
           "version": "2.00",
           "copyright": "MASUDA mitiya",
-          "font": "mitimasu.ttf"
+          "font": "mitimasu.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

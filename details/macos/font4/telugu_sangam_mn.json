@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/091-22087-20170808-7F6B7966-77BB-11E7-947A-C0EC484DD6D5/com_apple_MobileAsset_Font4/889beab059a41428e240a4c67787072cb1312f5f.zip"
       ],
       "sha256": "92068314e0d3bdafdf75b1479f8270edd9c1f9d2ac8ce56c14b381085c428949",
-      "file_size": 118752
+      "file_size": 118752,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Telugu Sangam MN Bold",
               "post_script_name": "TeluguSangamMN-Bold",
               "version": "13.0d1e5",
-              "copyright": "Copyright (c) 2004 by Muthu Nedumaran. All rights reserved."
+              "copyright": "Copyright (c) 2004 by Muthu Nedumaran. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Telugu Sangam MN",
@@ -38,7 +42,10 @@
               "full_name": "Telugu Sangam MN",
               "post_script_name": "TeluguSangamMN",
               "version": "13.0d1e5",
-              "copyright": "Copyright (c) 2004 by Muthu Nedumaran. All rights reserved."
+              "copyright": "Copyright (c) 2004 by Muthu Nedumaran. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

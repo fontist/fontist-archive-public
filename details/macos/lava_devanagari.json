@@ -14,7 +14,8 @@
         "http://updates-http.cdn-apple.com/2020/mobileassets/001-26051/B1CF7C35-D704-4F2D-82D1-DCE47CD14C5C/com_apple_MobileAsset_Font6/85c18fe7b9fecfebc20fe795d7fbfba9247c1476.zip"
       ],
       "sha256": "6fb5661eb21598c807eedc5da30d6c575ae4e0f3c3eb370a862c8d87e38e4fb7",
-      "file_size": 457243
+      "file_size": 457243,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -31,7 +32,10 @@
               "full_name": "Lava Devanagari Bold",
               "post_script_name": "LavaDevanagari-Bold",
               "version": "15.0d1e4",
-              "copyright": "Copyright 2019 Typotheque. All rights reserved."
+              "copyright": "Copyright 2019 Typotheque. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Lava Devanagari",
@@ -39,7 +43,10 @@
               "full_name": "Lava Devanagari Regular",
               "post_script_name": "LavaDevanagari-Regular",
               "version": "15.0d1e4",
-              "copyright": "Copyright 2019 Typotheque. All rights reserved."
+              "copyright": "Copyright 2019 Typotheque. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -52,7 +59,10 @@
               "full_name": "Lava Devanagari Heavy",
               "post_script_name": "LavaDevanagari-Heavy",
               "version": "15.0d1e4",
-              "copyright": "Copyright 2019 Typotheque. All rights reserved."
+              "copyright": "Copyright 2019 Typotheque. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -65,7 +75,10 @@
               "full_name": "Lava Devanagari Medium",
               "post_script_name": "LavaDevanagari-Medium",
               "version": "15.0d1e4",
-              "copyright": "Copyright 2019 Typotheque. All rights reserved."
+              "copyright": "Copyright 2019 Typotheque. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

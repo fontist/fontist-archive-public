@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/db5157fa1f0e8646c2fbab7843aa946b64e39a93.zip"
       ],
       "sha256": "6c82567863937f38141a7ec5612495001ef8f8d841a2bf29e18b9be21057bc75",
-      "file_size": 7090886
+      "file_size": 7090886,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "LiSongPro",
           "version": "17.0d1e2",
           "copyright": "(c) Copyright DynaComware Corp. 2003",
-          "font": "LiSongPro.ttf"
+          "font": "LiSongPro.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

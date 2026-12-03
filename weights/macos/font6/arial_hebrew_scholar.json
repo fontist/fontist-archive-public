@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font6/arial_hebrew_scholar.yml",
+  "faces": [
+    {
+      "ps_name": "ArialHebrewScholar-Bold",
+      "family_name": "Arial Hebrew Scholar",
+      "type": "Bold",
+      "font_file": "ArialHBScholar.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "ArialHebrewScholar-Light",
+      "family_name": "Arial Hebrew Scholar",
+      "type": "Light",
+      "font_file": "ArialHBScholar.ttc",
+      "font_index": 2,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "ArialHebrewScholar",
+      "family_name": "Arial Hebrew Scholar",
+      "type": "Regular",
+      "font_file": "ArialHBScholar.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

@@ -14,7 +14,8 @@
         "https://dotcolon.net/files/fonts/medio_0200.zip"
       ],
       "sha256": "1597610c7fa4f16d9863ed88c0607c665c11273079c9d28b9c898f619fbff094",
-      "file_size": 11115
+      "file_size": 11115,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "0.200",
           "copyright": "No Rights Reserved.",
           "description": "No Rights Reserved.",
-          "font": "medio.otf"
+          "font": "medio.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

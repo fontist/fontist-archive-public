@@ -14,7 +14,8 @@
         "https://dotcolon.net/files/fonts/ferrum_0200.zip"
       ],
       "sha256": "46dcc2093ba057e1198b8b4b87d708a98752f2b732e63a86155b40bfe775c06c",
-      "file_size": 11380
+      "file_size": 11380,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "0.200",
           "copyright": "No Rights Reserved.",
           "description": "No Rights Reserved.",
-          "font": "ferrum.otf"
+          "font": "ferrum.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

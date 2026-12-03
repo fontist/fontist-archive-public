@@ -14,7 +14,8 @@
         "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.zip"
       ],
       "sha256": "7576310b219e04159d35ff61dd4a4ec4cdba4f35c00e002a136f00e96a908b0a",
-      "file_size": 5522795
+      "file_size": 5522795,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "DejaVuMathTeXGyre-Regular",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. DejaVu changes are in public domain, math extensions are in public domain.",
-          "font": "DejaVuMathTeXGyre.ttf"
+          "font": "DejaVuMathTeXGyre.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "DejaVuSans-Bold",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSans-Bold.ttf"
+          "font": "DejaVuSans-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans",
@@ -51,7 +58,10 @@
           "post_script_name": "DejaVuSans-BoldOblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSans-BoldOblique.ttf"
+          "font": "DejaVuSans-BoldOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans",
@@ -60,7 +70,10 @@
           "post_script_name": "DejaVuSans",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSans.ttf"
+          "font": "DejaVuSans.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans",
@@ -69,7 +82,10 @@
           "post_script_name": "DejaVuSans-Oblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSans-Oblique.ttf"
+          "font": "DejaVuSans-Oblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -83,7 +99,10 @@
           "post_script_name": "DejaVuSansCondensed-Bold",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansCondensed-Bold.ttf"
+          "font": "DejaVuSansCondensed-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Condensed",
@@ -92,7 +111,10 @@
           "post_script_name": "DejaVuSansCondensed-BoldOblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansCondensed-BoldOblique.ttf"
+          "font": "DejaVuSansCondensed-BoldOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Condensed",
@@ -101,7 +123,10 @@
           "post_script_name": "DejaVuSansCondensed",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansCondensed.ttf"
+          "font": "DejaVuSansCondensed.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Condensed",
@@ -110,7 +135,10 @@
           "post_script_name": "DejaVuSansCondensed-Oblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansCondensed-Oblique.ttf"
+          "font": "DejaVuSansCondensed-Oblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -124,7 +152,10 @@
           "post_script_name": "DejaVuSans-ExtraLight",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSans-ExtraLight.ttf"
+          "font": "DejaVuSans-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -138,7 +169,10 @@
           "post_script_name": "DejaVuSansMono-Bold",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansMono-Bold.ttf"
+          "font": "DejaVuSansMono-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Mono",
@@ -147,7 +181,10 @@
           "post_script_name": "DejaVuSansMono-BoldOblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansMono-BoldOblique.ttf"
+          "font": "DejaVuSansMono-BoldOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Mono",
@@ -156,7 +193,10 @@
           "post_script_name": "DejaVuSansMono",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansMono.ttf"
+          "font": "DejaVuSansMono.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Sans Mono",
@@ -165,7 +205,10 @@
           "post_script_name": "DejaVuSansMono-Oblique",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSansMono-Oblique.ttf"
+          "font": "DejaVuSansMono-Oblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -179,7 +222,10 @@
           "post_script_name": "DejaVuSerif-Bold",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerif-Bold.ttf"
+          "font": "DejaVuSerif-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif",
@@ -188,7 +234,10 @@
           "post_script_name": "DejaVuSerif-BoldItalic",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerif-BoldItalic.ttf"
+          "font": "DejaVuSerif-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif",
@@ -197,7 +246,10 @@
           "post_script_name": "DejaVuSerif",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerif.ttf"
+          "font": "DejaVuSerif.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif",
@@ -206,7 +258,10 @@
           "post_script_name": "DejaVuSerif-Italic",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerif-Italic.ttf"
+          "font": "DejaVuSerif-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -220,7 +275,10 @@
           "post_script_name": "DejaVuSerifCondensed-Bold",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerifCondensed-Bold.ttf"
+          "font": "DejaVuSerifCondensed-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif Condensed",
@@ -229,7 +287,10 @@
           "post_script_name": "DejaVuSerifCondensed-BoldItalic",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerifCondensed-BoldItalic.ttf"
+          "font": "DejaVuSerifCondensed-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif Condensed",
@@ -238,7 +299,10 @@
           "post_script_name": "DejaVuSerifCondensed",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerifCondensed.ttf"
+          "font": "DejaVuSerifCondensed.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "DejaVu Serif Condensed",
@@ -247,7 +311,10 @@
           "post_script_name": "DejaVuSerifCondensed-Italic",
           "version": "2.37",
           "copyright": "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.",
-          "font": "DejaVuSerifCondensed-Italic.ttf"
+          "font": "DejaVuSerifCondensed-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-22T12:04:27Z",
+  "generated_at": "2026-12-01T08:23:38Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260722-3149-o9ttgz/extracted/archive/AssetData/Druk.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-5059-ttni1m/extracted/archive/AssetData/Druk.ttc",
     "source_sha256": "90868c7933eef6873a121480a55737c9aa808ba4bf5cb0cfce4a713726c2950e",
     "source_format": "otc",
-    "font_index": 5,
+    "font_index": 6,
     "num_fonts_in_source": 10,
     "family_name": "Druk Super",
-    "subfamily_name": "Regular",
-    "full_name": "Druk Super Regular",
-    "postscript_name": "Druk-Super",
+    "subfamily_name": "Italic",
+    "full_name": "Druk Super Italic",
+    "postscript_name": "Druk-SuperItalic",
     "version": "15.0d4e1",
     "font_revision": 1.0009918212890625,
     "weight_class": 1000,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 941,
@@ -378,9 +378,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:04:27Z"
+    "generated_at": "2026-12-01T08:23:38Z"
   },
   "totals": {
     "assigned_codepoints_total": 8760,

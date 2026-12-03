@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-07-24T09:06:50Z",
+  "generated_at": "2026-12-01T08:51:27Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-amfbi9/extracted/archive/AssetData/Xingkai.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-42170-k17tqy/extracted/archive/AssetData/Xingkai.ttc",
     "source_sha256": "ae5b4f5ed6f9d1d39a123f3913432b3db88ee783f05bd961914fd3593211dbd1",
     "source_format": "ttc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 4,
-    "family_name": "Xingkai SC",
-    "subfamily_name": "Light",
-    "full_name": "Xingkai SC Light",
-    "postscript_name": "STXingkaiSC-Light",
+    "family_name": "Xingkai TC",
+    "subfamily_name": "Bold",
+    "full_name": "Xingkai TC Bold",
+    "postscript_name": "STXingkaiTC-Bold",
     "version": "13.0d3e3",
     "font_revision": 1.0,
-    "weight_class": 300,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 1 6 0 4 1 1 1 1 1",
-    "total_codepoints": 29237,
+    "panose": "2 1 8 0 4 1 1 1 1 1",
+    "total_codepoints": 29295,
     "total_glyphs": 46546,
     "cmap_subtables": [
       4,
@@ -247,7 +247,7 @@
       },
       {
         "first_cp": 8229,
-        "last_cp": 8230
+        "last_cp": 8231
       },
       {
         "first_cp": 8240,
@@ -594,7 +594,7 @@
         "last_cp": 10745
       },
       {
-        "first_cp": 11905,
+        "first_cp": 11904,
         "last_cp": 11905
       },
       {
@@ -602,20 +602,28 @@
         "last_cp": 11908
       },
       {
-        "first_cp": 11912,
+        "first_cp": 11910,
         "last_cp": 11912
       },
       {
-        "first_cp": 11915,
-        "last_cp": 11916
+        "first_cp": 11914,
+        "last_cp": 11918
       },
       {
-        "first_cp": 11918,
-        "last_cp": 11918
+        "first_cp": 11925,
+        "last_cp": 11925
       },
       {
         "first_cp": 11927,
         "last_cp": 11927
+      },
+      {
+        "first_cp": 11932,
+        "last_cp": 11933
+      },
+      {
+        "first_cp": 11941,
+        "last_cp": 11941
       },
       {
         "first_cp": 11943,
@@ -624,6 +632,10 @@
       {
         "first_cp": 11946,
         "last_cp": 11946
+      },
+      {
+        "first_cp": 11948,
+        "last_cp": 11948
       },
       {
         "first_cp": 11950,
@@ -639,11 +651,39 @@
       },
       {
         "first_cp": 11963,
-        "last_cp": 11963
+        "last_cp": 11964
+      },
+      {
+        "first_cp": 11966,
+        "last_cp": 11966
+      },
+      {
+        "first_cp": 11974,
+        "last_cp": 11974
       },
       {
         "first_cp": 11978,
         "last_cp": 11978
+      },
+      {
+        "first_cp": 11980,
+        "last_cp": 11981
+      },
+      {
+        "first_cp": 11983,
+        "last_cp": 11983
+      },
+      {
+        "first_cp": 11990,
+        "last_cp": 11991
+      },
+      {
+        "first_cp": 11998,
+        "last_cp": 11998
+      },
+      {
+        "first_cp": 12003,
+        "last_cp": 12003
       },
       {
         "first_cp": 12019,
@@ -674,10 +714,6 @@
         "last_cp": 12329
       },
       {
-        "first_cp": 12344,
-        "last_cp": 12346
-      },
-      {
         "first_cp": 12350,
         "last_cp": 12350
       },
@@ -700,6 +736,10 @@
       {
         "first_cp": 12549,
         "last_cp": 12585
+      },
+      {
+        "first_cp": 12736,
+        "last_cp": 12751
       },
       {
         "first_cp": 12832,
@@ -747,7 +787,11 @@
       },
       {
         "first_cp": 19968,
-        "last_cp": 40869
+        "last_cp": 40883
+      },
+      {
+        "first_cp": 40903,
+        "last_cp": 40907
       },
       {
         "first_cp": 59335,
@@ -760,6 +804,10 @@
       {
         "first_cp": 63743,
         "last_cp": 63743
+      },
+      {
+        "first_cp": 63751,
+        "last_cp": 63751
       },
       {
         "first_cp": 63788,
@@ -818,6 +866,10 @@
         "last_cp": 65049
       },
       {
+        "first_cp": 65056,
+        "last_cp": 65059
+      },
+      {
         "first_cp": 65072,
         "last_cp": 65092
       },
@@ -846,26 +898,26 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:06:51Z"
+    "generated_at": "2026-12-01T08:51:27Z"
   },
   "totals": {
-    "assigned_codepoints_total": 39470,
-    "covered_codepoints_total": 29237,
-    "blocks_touched": 43,
+    "assigned_codepoints_total": 39525,
+    "covered_codepoints_total": 29295,
+    "blocks_touched": 45,
     "blocks_complete": 4,
-    "blocks_partial": 39,
+    "blocks_partial": 41,
     "scripts_touched": 9
   },
   "discrepancies": [],
   "plane_summaries": [
     {
       "plane": 0,
-      "blocks_total": 43,
-      "assigned_total": 39470,
-      "covered_total": 29237,
-      "coverage_percent": 74.07
+      "blocks_total": 45,
+      "assigned_total": 39525,
+      "covered_total": 29295,
+      "coverage_percent": 74.12
     }
   ],
   "block_summaries": [
@@ -2218,9 +2270,9 @@
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 28,
-      "missing_count": 83,
-      "coverage_percent": 25.23,
+      "covered_count": 29,
+      "missing_count": 82,
+      "coverage_percent": 26.13,
       "status": "PARTIAL",
       "missing_codepoints": [
         8192,
@@ -2244,7 +2296,6 @@
         8223,
         8227,
         8228,
-        8231,
         8232,
         8233,
         8234,
@@ -3773,33 +3824,25 @@
       "range": "U+2E80–U+2EF3",
       "plane": 0,
       "total_assigned": 115,
-      "covered_count": 16,
-      "missing_count": 99,
-      "coverage_percent": 13.91,
+      "covered_count": 36,
+      "missing_count": 79,
+      "coverage_percent": 31.3,
       "status": "PARTIAL",
       "missing_codepoints": [
-        11904,
         11906,
         11907,
         11909,
-        11910,
-        11911,
         11913,
-        11914,
-        11917,
         11919,
         11920,
         11921,
         11922,
         11923,
         11924,
-        11925,
         11926,
         11928,
         11929,
         11931,
-        11932,
-        11933,
         11934,
         11935,
         11936,
@@ -3807,12 +3850,10 @@
         11938,
         11939,
         11940,
-        11941,
         11942,
         11944,
         11945,
         11947,
-        11948,
         11949,
         11951,
         11952,
@@ -3823,9 +3864,7 @@
         11960,
         11961,
         11962,
-        11964,
         11965,
-        11966,
         11967,
         11968,
         11969,
@@ -3833,35 +3872,27 @@
         11971,
         11972,
         11973,
-        11974,
         11975,
         11976,
         11977,
         11979,
-        11980,
-        11981,
         11982,
-        11983,
         11984,
         11985,
         11986,
         11987,
         11988,
         11989,
-        11990,
-        11991,
         11992,
         11993,
         11994,
         11995,
         11996,
         11997,
-        11998,
         11999,
         12000,
         12001,
         12002,
-        12003,
         12004,
         12005,
         12006,
@@ -3917,9 +3948,9 @@
       "range": "U+3000–U+303F",
       "plane": 0,
       "total_assigned": 64,
-      "covered_count": 38,
-      "missing_count": 26,
-      "coverage_percent": 59.38,
+      "covered_count": 35,
+      "missing_count": 29,
+      "coverage_percent": 54.69,
       "status": "PARTIAL",
       "missing_codepoints": [
         12292,
@@ -3944,6 +3975,9 @@
         12341,
         12342,
         12343,
+        12344,
+        12345,
+        12346,
         12347,
         12348,
         12349,
@@ -4009,6 +4043,43 @@
         12589,
         12590,
         12591
+      ]
+    },
+    {
+      "name": "CJK_Strokes",
+      "first_cp": 12736,
+      "last_cp": 12783,
+      "range": "U+31C0–U+31EF",
+      "plane": 0,
+      "total_assigned": 39,
+      "covered_count": 16,
+      "missing_count": 23,
+      "coverage_percent": 41.03,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        12752,
+        12753,
+        12754,
+        12755,
+        12756,
+        12757,
+        12758,
+        12759,
+        12760,
+        12761,
+        12762,
+        12763,
+        12764,
+        12765,
+        12766,
+        12767,
+        12768,
+        12769,
+        12770,
+        12771,
+        12772,
+        12773,
+        12783
       ]
     },
     {
@@ -4480,25 +4551,11 @@
       "range": "U+4E00–U+9FFF",
       "plane": 0,
       "total_assigned": 20992,
-      "covered_count": 20902,
-      "missing_count": 90,
-      "coverage_percent": 99.57,
+      "covered_count": 20921,
+      "missing_count": 71,
+      "coverage_percent": 99.66,
       "status": "PARTIAL",
       "missing_codepoints": [
-        40870,
-        40871,
-        40872,
-        40873,
-        40874,
-        40875,
-        40876,
-        40877,
-        40878,
-        40879,
-        40880,
-        40881,
-        40882,
-        40883,
         40884,
         40885,
         40886,
@@ -4518,11 +4575,6 @@
         40900,
         40901,
         40902,
-        40903,
-        40904,
-        40905,
-        40906,
-        40907,
         40908,
         40909,
         40910,
@@ -10994,9 +11046,9 @@
       "range": "U+F900–U+FAD9",
       "plane": 0,
       "total_assigned": 472,
-      "covered_count": 21,
-      "missing_count": 451,
-      "coverage_percent": 4.45,
+      "covered_count": 22,
+      "missing_count": 450,
+      "coverage_percent": 4.66,
       "status": "PARTIAL",
       "missing_codepoints": [
         63744,
@@ -11006,7 +11058,6 @@
         63748,
         63749,
         63750,
-        63751,
         63752,
         63753,
         63754,
@@ -11533,6 +11584,32 @@
       "missing_codepoints": []
     },
     {
+      "name": "Combining_Half_Marks",
+      "first_cp": 65056,
+      "last_cp": 65071,
+      "range": "U+FE20–U+FE2F",
+      "plane": 0,
+      "total_assigned": 16,
+      "covered_count": 4,
+      "missing_count": 12,
+      "coverage_percent": 25.0,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        65060,
+        65061,
+        65062,
+        65063,
+        65064,
+        65065,
+        65066,
+        65067,
+        65068,
+        65069,
+        65070,
+        65071
+      ]
+    },
+    {
       "name": "CJK_Compatibility_Forms",
       "first_cp": 65072,
       "last_cp": 65103,
@@ -11734,8 +11811,8 @@
       "script_name": "Hani",
       "blocks_total": 17,
       "assigned_total": 103351,
-      "covered_total": 27749,
-      "coverage_percent": 26.85,
+      "covered_total": 27786,
+      "coverage_percent": 26.89,
       "status": "PARTIAL"
     },
     {
@@ -11770,8 +11847,8 @@
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 30,
-      "coverage_percent": 4.39,
+      "covered_total": 34,
+      "coverage_percent": 4.97,
       "status": "PARTIAL"
     },
     {
@@ -11779,8 +11856,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 714,
-      "coverage_percent": 7.83,
+      "covered_total": 731,
+      "coverage_percent": 8.01,
       "status": "PARTIAL"
     }
   ]

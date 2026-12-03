@@ -13,7 +13,8 @@
         "http://updates-http.cdn-apple.com/2020/mobileassets/001-26051/B1CF7C35-D704-4F2D-82D1-DCE47CD14C5C/com_apple_MobileAsset_Font6/51749116a5263f96fff925a4e65984a624d81efe.zip"
       ],
       "sha256": "9af82966e359a2381edadb7780c4aa41019d803a541eeb88145d68e0ff7092cf",
-      "file_size": 191195
+      "file_size": 191195,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Tiro Tamil Italic",
               "post_script_name": "TiroTamil-Italic",
               "version": "15.0d6e1",
-              "copyright": "Copyright (c) 2014, 2020 by Tiro Typeworks Ltd. All rights reserved."
+              "copyright": "Copyright (c) 2014, 2020 by Tiro Typeworks Ltd. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Tiro Tamil",
@@ -38,7 +42,10 @@
               "full_name": "Tiro Tamil",
               "post_script_name": "TiroTamil",
               "version": "15.0d6e1",
-              "copyright": "Copyright (c) 2014, 2020 by Tiro Typeworks Ltd. All rights reserved."
+              "copyright": "Copyright (c) 2014, 2020 by Tiro Typeworks Ltd. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

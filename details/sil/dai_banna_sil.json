@@ -15,7 +15,8 @@
         "http://web.archive.org/web/20250824034947/https://software.sil.org/downloads/r/daibanna/DaiBanna-2.200.zip"
       ],
       "sha256": "bab67e560484ee9bc041d1e95ae2e36a08ceb9cde6800ef032381fae0700f691",
-      "file_size": 606774
+      "file_size": 606774,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILBB.ttf"
+          "font": "DBSILBB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Book",
@@ -40,7 +44,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILBC.ttf"
+          "font": "DBSILBC.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Book",
@@ -50,7 +57,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILBO.ttf"
+          "font": "DBSILBO.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Book",
@@ -60,7 +70,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILBR.ttf"
+          "font": "DBSILBR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -75,7 +88,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILLB.ttf"
+          "font": "DBSILLB.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Light",
@@ -85,7 +101,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILLC.ttf"
+          "font": "DBSILLC.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Light",
@@ -95,7 +114,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILLO.ttf"
+          "font": "DBSILLO.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Dai Banna SIL Light",
@@ -105,7 +127,10 @@
           "version": "2.200",
           "copyright": "Copyright (c) 1998-2011 SIL International",
           "description": "Copyright (c) 1998-2011 SIL International",
-          "font": "DBSILLR.ttf"
+          "font": "DBSILLR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,0 +1,37 @@
+{
+  "formula_path": "meiryo.yml",
+  "faces": [
+    {
+      "ps_name": "Meiryo",
+      "family_name": "Meiryo",
+      "type": "Regular",
+      "font_file": "meiryo.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Meiryo-Italic",
+      "family_name": "Meiryo",
+      "type": "Italic",
+      "font_file": "meiryo.ttc",
+      "font_index": 1,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Meiryo-Bold",
+      "family_name": "Meiryo",
+      "type": "Bold",
+      "font_file": "meiryob.ttc",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Meiryo-BoldItalic",
+      "family_name": "Meiryo",
+      "type": "Bold Italic",
+      "font_file": "meiryob.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    }
+  ]
+}

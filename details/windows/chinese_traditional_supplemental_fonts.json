@@ -1,0 +1,72 @@
+{
+  "slug": "windows/chinese_traditional_supplemental_fonts",
+  "name": "Chinese Traditional Supplemental Fonts",
+  "description": "Chinese (Traditional) Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "chinese_traditional_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Hant~~~und-HANT~0.0.1.0"
+    }
+  },
+  "fonts": [
+    {
+      "name": "DFKai-SB",
+      "styles": [
+        {
+          "family_name": "DFKai-SB",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Kaiu.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MingLiU",
+      "styles": [
+        {
+          "family_name": "MingLiU",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mingliu.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MingLiU_HKSCS",
+      "styles": [
+        {
+          "family_name": "MingLiU_HKSCS",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mingliu.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PMingLiU",
+      "styles": [
+        {
+          "family_name": "PMingLiU",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Mingliu.ttc",
+          "formats": [
+            "ttc"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

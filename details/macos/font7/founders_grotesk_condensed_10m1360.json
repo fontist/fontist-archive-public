@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/012-38072/C729B731-C859-46EA-855B-69F685A1339D/com_apple_MobileAsset_Font7/c26ab94b39476e88b6394d26def0f8322fb57376.zip"
       ],
       "sha256": "39a35138dd7403c5eec4d7dc1d55ad00cd76556daff20a8a6a83c3e2152536ef",
-      "file_size": 94115
+      "file_size": 94115,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -31,7 +32,10 @@
               "full_name": "FoundersGroteskCond-Bold",
               "post_script_name": "FoundersGroteskCond-Bold",
               "version": "15.0d1e3",
-              "copyright": "© 2010 Klim Type Foundry. All rights reserved."
+              "copyright": "© 2010 Klim Type Foundry. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -44,7 +48,10 @@
               "full_name": "FoundersGroteskCond-Reg",
               "post_script_name": "FoundersGroteskCond-Reg",
               "version": "15.0d1e3",
-              "copyright": "© 2010 Klim Type Foundry. All rights reserved."
+              "copyright": "© 2010 Klim Type Foundry. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -57,7 +64,10 @@
               "full_name": "FoundersGroteskCond-SmBd",
               "post_script_name": "FoundersGroteskCond-SmBd",
               "version": "15.0d1e3",
-              "copyright": "© 2010 Klim Type Foundry. All rights reserved."
+              "copyright": "© 2010 Klim Type Foundry. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

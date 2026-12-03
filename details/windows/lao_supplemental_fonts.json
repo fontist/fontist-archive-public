@@ -1,0 +1,54 @@
+{
+  "slug": "windows/lao_supplemental_fonts",
+  "name": "Lao Supplemental Fonts",
+  "description": "Lao Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "lao_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Laoo~~~und-LAOO~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "DokChampa",
+      "styles": [
+        {
+          "family_name": "DokChampa",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Dokchamp.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lao UI",
+      "styles": [
+        {
+          "family_name": "Lao UI",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Laoui.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Lao UI",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Laouib.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

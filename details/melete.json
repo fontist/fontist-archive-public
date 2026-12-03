@@ -14,7 +14,8 @@
         "https://dotcolon.net/files/fonts/melete_0200.zip"
       ],
       "sha256": "fb4346e9eb31a318c25ef6af6be8b6953a302648f9d2c86a110f22337db16363",
-      "file_size": 26436
+      "file_size": 26436,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "Melete-Regular",
           "version": "0.200;FEAKit 1.0",
           "copyright": "©2022 DOT COLON.",
-          "font": "Melete-Regular.otf"
+          "font": "Melete-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "Melete-Bold",
           "version": "0.200;FEAKit 1.0",
           "copyright": "©2022 DOT COLON.",
-          "font": "Melete-Bold.otf"
+          "font": "Melete-Bold.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -56,7 +63,10 @@
           "post_script_name": "Melete-Light",
           "version": "0.200;FEAKit 1.0",
           "copyright": "©2022 DOT COLON.",
-          "font": "Melete-Light.otf"
+          "font": "Melete-Light.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -70,7 +80,10 @@
           "post_script_name": "Melete-Medium",
           "version": "0.200;FEAKit 1.0",
           "copyright": "©2022 DOT COLON.",
-          "font": "Melete-Medium.otf"
+          "font": "Melete-Medium.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -84,7 +97,10 @@
           "post_script_name": "Melete-UltraLight",
           "version": "0.200;FEAKit 1.0",
           "copyright": "©2022 DOT COLON.",
-          "font": "Melete-UltraLight.otf"
+          "font": "Melete-UltraLight.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

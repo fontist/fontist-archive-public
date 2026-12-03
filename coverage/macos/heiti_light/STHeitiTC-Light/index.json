@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-07-24T10:36:36Z",
+  "generated_at": "2026-12-01T10:18:02Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-7oh1f9/extracted/archive/AssetData/STHeiti-Light.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-h9sxj4/extracted/archive/AssetData/STHeiti-Light.ttc",
     "source_sha256": "c461af560050cca291b74e5427ac575facb7c698108d99b54376440b93e16c2e",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
-    "family_name": "Heiti SC",
+    "family_name": "Heiti TC",
     "subfamily_name": "Light",
-    "full_name": "Heiti SC Light",
-    "postscript_name": "STHeitiSC-Light",
+    "full_name": "Heiti TC Light",
+    "postscript_name": "STHeitiTC-Light",
     "version": "13.0d1e1",
     "font_revision": 1.0,
     "weight_class": 300,
@@ -18,7 +18,7 @@
     "italic": null,
     "bold": null,
     "panose": "2 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 37708,
+    "total_codepoints": 37707,
     "total_glyphs": 52268,
     "cmap_subtables": [
       2,
@@ -655,7 +655,7 @@
         "last_cp": 12311
       },
       {
-        "first_cp": 12316,
+        "first_cp": 12317,
         "last_cp": 12318
       },
       {
@@ -13711,13 +13711,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:36:36Z"
+    "generated_at": "2026-12-01T10:18:02Z"
   },
   "totals": {
     "assigned_codepoints_total": 83804,
-    "covered_codepoints_total": 37708,
+    "covered_codepoints_total": 37707,
     "blocks_touched": 48,
     "blocks_complete": 5,
     "blocks_partial": 43,
@@ -13729,7 +13729,7 @@
       "plane": 0,
       "blocks_total": 46,
       "assigned_total": 40542,
-      "covered_total": 31387,
+      "covered_total": 31386,
       "coverage_percent": 77.42
     },
     {
@@ -15949,9 +15949,9 @@
       "range": "U+3000–U+303F",
       "plane": 0,
       "total_assigned": 64,
-      "covered_count": 36,
-      "missing_count": 28,
-      "coverage_percent": 56.25,
+      "covered_count": 35,
+      "missing_count": 29,
+      "coverage_percent": 54.69,
       "status": "PARTIAL",
       "missing_codepoints": [
         12292,
@@ -15959,6 +15959,7 @@
         12313,
         12314,
         12315,
+        12316,
         12319,
         12320,
         12330,
@@ -60601,8 +60602,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 630,
-      "coverage_percent": 6.91,
+      "covered_total": 629,
+      "coverage_percent": 6.89,
       "status": "PARTIAL"
     }
   ]

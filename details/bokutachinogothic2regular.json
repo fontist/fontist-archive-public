@@ -14,7 +14,8 @@
         "https://web.archive.org/web/20260504064954/https://fontopo.com/fontdata/boku2r.zip"
       ],
       "sha256": "7fc7d4e63c5d22c820123fcc38ceecaf93414c8f58c4b49fa3800dc63eb8b6ca",
-      "file_size": 1443732
+      "file_size": 1443732,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "BokutachinoGothic2Regular",
           "version": "1.01",
           "copyright": "fontopo",
-          "font": "Boku2-Regular.otf"
+          "font": "Boku2-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

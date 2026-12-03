@@ -4,50 +4,44 @@
   "description": "Edu QLD Hand font family",
   "homepage": "https://fonts.google.com/specimen/Edu+QLD+Hand",
   "copyright": "Copyright 2023 The QLD School Hand Australia Project Authors (https://github.com/SorkinType/QLDSchoolHandAustralia)",
-  "spdx_license": "OFL-1.1-no-RFN",
+  "spdx_license": "SIL Open Font License v1.1",
   "license_url": "https://scripts.sil.org/OFL",
-  "redistributable": true,
-  "source_format": "woff2",
+  "redistributable": false,
+  "source_format": "ttf",
   "resources": {
-    "woff2_variable": {
+    "ttf_static": {
       "source": "google",
       "family": "Edu QLD Hand",
       "files": [
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeR55gGCzkrs.woff2"
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeRt5gGCzkrs.ttf"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeR55gGCzkrs.woff2",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeR55gGCzkrs.woff2"
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeRt5gGCzkrs.ttf",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeRt5gGCzkrs.ttf"
       ],
-      "format": "woff2",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "ttf"
     },
-    "ttf_variable": {
+    "woff2_static": {
       "source": "google",
       "family": "Edu QLD Hand",
       "files": [
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeRt5gGCzkrs.ttf"
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeR55gGCzkrs.woff2"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeRt5gGCzkrs.ttf",
-        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeRt5gGCzkrs.ttf"
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeR55gGCzkrs.woff2",
+        "https://fonts.gstatic.com/s/eduqldhand/v3/d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeR55gGCzkrs.woff2"
       ],
-      "format": "ttf",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "woff2"
     }
   },
   "fonts": [
@@ -62,8 +56,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The QLD School Hand Australia Project Authors (https://github.com/SorkinType/QLDSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjngAUeRt5gGCzkrs.ttf",
+          "variable_font": false,
+          "font": "EduQLDHand-Regular.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -77,8 +71,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The QLD School Hand Australia Project Authors (https://github.com/SorkinType/QLDSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnucTeRt5gGCzkrs.ttf",
+          "variable_font": false,
+          "font": "EduQLDHand-Bold.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -97,8 +91,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The QLD School Hand Australia Project Authors (https://github.com/SorkinType/QLDSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnjIUeRt5gGCzkrs.ttf",
+          "variable_font": false,
+          "font": "EduQLDHand-Medium.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -117,8 +111,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The QLD School Hand Australia Project Authors (https://github.com/SorkinType/QLDSchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "d6lakaOkTtjy2QhuzWtup1rW3NCQVvjKPjPjnt4TeRt5gGCzkrs.ttf",
+          "variable_font": false,
+          "font": "EduQLDHand-SemiBold.ttf",
           "formats": [
             "ttf",
             "woff2"

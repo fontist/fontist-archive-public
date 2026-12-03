@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:28:25Z",
+  "generated_at": "2026-12-02T11:38:18Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/tmp/fa-20260724-5637-qpz04i/extracted/archive/NotoSerifCJK.ttc",
+    "source_file": "/tmp/fa-20261202-8126-ldytzk/extracted/archive/NotoSerifCJK.ttc",
     "source_sha256": "0d7d997478be692fd0a25d17c6ac09ebf5ded90127f1d7dc28f6e6595e19683c",
     "source_format": "otc",
-    "font_index": 9,
+    "font_index": 30,
     "num_fonts_in_source": 35,
-    "family_name": "Noto Serif CJK HK Light",
+    "family_name": "Noto Serif CJK JP Black",
     "subfamily_name": "Regular",
-    "full_name": "Noto Serif CJK HK Light",
-    "postscript_name": "NotoSerifCJKhk-Light",
+    "full_name": "Noto Serif CJK JP Black",
+    "postscript_name": "NotoSerifCJKjp-Black",
     "version": "Version 2.001;hotconv 1.1.0;makeotfexe 2.6.0",
     "font_revision": 2.0009918212890625,
-    "weight_class": 300,
+    "weight_class": 900,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 2 3 0 0 0 0 0 0 0",
+    "panose": "2 2 9 0 0 0 0 0 0 0",
     "total_codepoints": 44746,
     "total_glyphs": 65535,
     "cmap_subtables": [
@@ -7944,9 +7944,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:28:31Z"
+    "generated_at": "2026-12-02T11:38:23Z"
   },
   "totals": {
     "assigned_codepoints_total": 111400,

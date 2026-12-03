@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260505155422/https://software.sil.org/downloads/r/harmattan/Harmattan-2.000.zip"
       ],
       "sha256": "0b2e1fad07b6101bfb140801a71bc53956105376fd8ac261dd76eab178280a5c",
-      "file_size": 2477910
+      "file_size": 2477910,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -30,7 +31,10 @@
           "version": "2.000",
           "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team;",
           "description": "Arabic script font designed for use by languages in West Africa",
-          "font": "Harmattan-Bold.ttf"
+          "font": "Harmattan-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Harmattan",
@@ -40,7 +44,10 @@
           "version": "2.000",
           "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team;",
           "description": "Arabic script font designed for use by languages in West Africa",
-          "font": "Harmattan-Regular.ttf"
+          "font": "Harmattan-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/shantell_sans.yml",
+  "faces": [
+    {
+      "ps_name": "ShantellSans-Light",
+      "family_name": "Shantell Sans",
+      "type": "Regular",
+      "font_file": "ShantellSans[BNCE,INFM,SPAC,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "ShantellSans-LightItalic",
+      "family_name": "Shantell Sans",
+      "type": "Italic",
+      "font_file": "ShantellSans-Italic[BNCE,INFM,SPAC,wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

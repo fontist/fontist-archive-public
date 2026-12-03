@@ -5,19 +5,17 @@
   "range": "U+20A0–U+20C1",
   "plane": 0,
   "total_assigned": 34,
-  "covered_count": 1,
-  "missing_count": 33,
-  "coverage_percent": 2.94,
+  "covered_count": 3,
+  "missing_count": 31,
+  "coverage_percent": 8.82,
   "status": "PARTIAL",
   "missing_codepoints": [
     8352,
     8353,
     8354,
-    8355,
     8356,
     8357,
     8358,
-    8359,
     8360,
     8361,
     8362,
@@ -45,6 +43,8 @@
     8385
   ],
   "covered_codepoints": [
+    8355,
+    8359,
     8364
   ]
 }

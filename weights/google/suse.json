@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/suse.yml",
+  "faces": [
+    {
+      "ps_name": "SUSE-Thin",
+      "family_name": "SUSE",
+      "type": "Regular",
+      "font_file": "SUSE[wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "SUSE-ThinItalic",
+      "family_name": "SUSE",
+      "type": "Italic",
+      "font_file": "SUSE-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font8/founders_grotesk_condensed_10m11177.yml",
+  "faces": [
+    {
+      "ps_name": "FoundersGroteskCond-Bold",
+      "family_name": "Founders Grotesk Cond Bold",
+      "type": "Regular",
+      "font_file": "FoundersGroteskCondensed.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "FoundersGroteskCond-Reg",
+      "family_name": "Founders Grotesk Cond Reg",
+      "type": "Regular",
+      "font_file": "FoundersGroteskCondensed.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "FoundersGroteskCond-SmBd",
+      "family_name": "Founders Grotesk Cond SmBd",
+      "type": "Regular",
+      "font_file": "FoundersGroteskCondensed.ttc",
+      "font_index": 2,
+      "weight_class": 600
+    }
+  ]
+}

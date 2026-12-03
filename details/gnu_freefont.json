@@ -13,7 +13,8 @@
         "https://ftp.gnu.org/gnu/freefont/freefont-ttf-20120503.zip"
       ],
       "sha256": "7c85baf1bf82a1a1845d1322112bc6ca982221b484e3b3925022e25b5cae89af",
-      "file_size": 6076197
+      "file_size": 6076197,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "FreeMono",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeMono.ttf"
+          "font": "FreeMono.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeMono",
@@ -36,7 +40,10 @@
           "post_script_name": "FreeMonoBold",
           "version": "0412.2261",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeMonoBold.ttf"
+          "font": "FreeMonoBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeMono",
@@ -45,7 +52,10 @@
           "post_script_name": "FreeMonoBoldOblique",
           "version": "0412.2261",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeMonoBoldOblique.ttf"
+          "font": "FreeMonoBoldOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeMono",
@@ -54,7 +64,10 @@
           "post_script_name": "FreeMonoOblique",
           "version": "0412.2264",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeMonoOblique.ttf"
+          "font": "FreeMonoOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -68,7 +81,10 @@
           "post_script_name": "FreeSans",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSans.ttf"
+          "font": "FreeSans.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSans",
@@ -77,7 +93,10 @@
           "post_script_name": "FreeSansBold",
           "version": "0412.2261",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSansBold.ttf"
+          "font": "FreeSansBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSans",
@@ -86,7 +105,10 @@
           "post_script_name": "FreeSansBoldOblique",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSansBoldOblique.ttf"
+          "font": "FreeSansBoldOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSans",
@@ -95,7 +117,10 @@
           "post_script_name": "FreeSansOblique",
           "version": "0412.2261",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSansOblique.ttf"
+          "font": "FreeSansOblique.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -109,7 +134,10 @@
           "post_script_name": "FreeSerif",
           "version": "0412.2263",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSerif.ttf"
+          "font": "FreeSerif.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSerif",
@@ -118,7 +146,10 @@
           "post_script_name": "FreeSerifBold",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSerifBold.ttf"
+          "font": "FreeSerifBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSerif",
@@ -127,7 +158,10 @@
           "post_script_name": "FreeSerifBoldItalic",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSerifBoldItalic.ttf"
+          "font": "FreeSerifBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "FreeSerif",
@@ -136,7 +170,10 @@
           "post_script_name": "FreeSerifItalic",
           "version": "0412.2268",
           "copyright": "Copyright 2002, 2003, 2005, 2008, 2009, 2010, 2012 GNU Freefont contributors.",
-          "font": "FreeSerifItalic.ttf"
+          "font": "FreeSerifItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

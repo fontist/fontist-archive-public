@@ -14,7 +14,8 @@
         "https://github.com/googlefonts/opensans/archive/refs/heads/main.zip"
       ],
       "sha256": "b4ac2e7b46290e3105629cf784729a787d0df76ba0f4419bcfc62e20d03a4cbd",
-      "file_size": 66398118
+      "file_size": 66398118,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-Bold.ttf"
+          "font": "OpenSans-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -39,7 +43,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-BoldItalic.ttf"
+          "font": "OpenSans-BoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -49,7 +56,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-Italic.ttf"
+          "font": "OpenSans-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -59,7 +69,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg300wd75.ttf"
+          "font": "OpenSans-Roman-wg300wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -69,7 +82,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg400wd100.ttf"
+          "font": "OpenSans-Roman-wg400wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -79,7 +95,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg400wd75.ttf"
+          "font": "OpenSans-Roman-wg400wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -89,7 +108,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg600wd100.ttf"
+          "font": "OpenSans-Roman-wg600wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -99,7 +121,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg600wd75.ttf"
+          "font": "OpenSans-Roman-wg600wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -109,7 +134,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg700wd100.ttf"
+          "font": "OpenSans-Roman-wg700wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -119,7 +147,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg700wd75.ttf"
+          "font": "OpenSans-Roman-wg700wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -129,7 +160,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg800wd100.ttf"
+          "font": "OpenSans-Roman-wg800wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -139,7 +173,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg800wd75.ttf"
+          "font": "OpenSans-Roman-wg800wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -148,7 +185,10 @@
           "post_script_name": "OpenSans-Regular",
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
-          "font": "OpenSans-Roman.ttf"
+          "font": "OpenSans-Roman.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -158,7 +198,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-Regular.ttf"
+          "font": "OpenSans-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans",
@@ -168,7 +211,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Roman-wg300wd100.ttf"
+          "font": "OpenSans-Roman-wg300wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -183,7 +229,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedBold.ttf"
+          "font": "OpenSans-CondensedBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed",
@@ -193,7 +242,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedBoldItalic.ttf"
+          "font": "OpenSans-CondensedBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed",
@@ -203,7 +255,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedItalic.ttf"
+          "font": "OpenSans-CondensedItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed",
@@ -213,7 +268,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedRegular.ttf"
+          "font": "OpenSans-CondensedRegular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -228,7 +286,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedExtraBoldItalic.ttf"
+          "font": "OpenSans-CondensedExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed ExtraBold",
@@ -238,7 +299,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedExtraBold.ttf"
+          "font": "OpenSans-CondensedExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -253,7 +317,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedLightItalic.ttf"
+          "font": "OpenSans-CondensedLightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed Light",
@@ -263,7 +330,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedLight.ttf"
+          "font": "OpenSans-CondensedLight.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -278,7 +348,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedSemiBoldItalic.ttf"
+          "font": "OpenSans-CondensedSemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Condensed SemiBold",
@@ -288,7 +361,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-CondensedSemiBold.ttf"
+          "font": "OpenSans-CondensedSemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -303,7 +379,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-ExtraBoldItalic.ttf"
+          "font": "OpenSans-ExtraBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans ExtraBold",
@@ -313,7 +392,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-ExtraBold.ttf"
+          "font": "OpenSans-ExtraBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -328,7 +410,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic.ttf"
+          "font": "OpenSans-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -338,7 +423,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-LightItalic.ttf"
+          "font": "OpenSans-LightItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -348,7 +436,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg300wd100.ttf"
+          "font": "OpenSans-Italic-wg300wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -358,7 +449,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg300wd75.ttf"
+          "font": "OpenSans-Italic-wg300wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -368,7 +462,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg400wd100.ttf"
+          "font": "OpenSans-Italic-wg400wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -378,7 +475,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg400wd75.ttf"
+          "font": "OpenSans-Italic-wg400wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -388,7 +488,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg600wd100.ttf"
+          "font": "OpenSans-Italic-wg600wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -398,7 +501,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg600wd75.ttf"
+          "font": "OpenSans-Italic-wg600wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -408,7 +514,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg700wd100.ttf"
+          "font": "OpenSans-Italic-wg700wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -418,7 +527,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg700wd75.ttf"
+          "font": "OpenSans-Italic-wg700wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -428,7 +540,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg800wd100.ttf"
+          "font": "OpenSans-Italic-wg800wd100.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -438,7 +553,10 @@
           "version": "1.000",
           "copyright": "Digitized data copyright (C) 2010-2018, Google Corporation.",
           "description": "Licensed under the Apache License, Version 2.0",
-          "font": "OpenSans-Italic-wg800wd75.ttf"
+          "font": "OpenSans-Italic-wg800wd75.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans Light",
@@ -448,7 +566,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-Light.ttf"
+          "font": "OpenSans-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -463,7 +584,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-SemiBoldItalic.ttf"
+          "font": "OpenSans-SemiBoldItalic.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Open Sans SemiBold",
@@ -473,7 +597,10 @@
           "version": "3.003; ttfautohint (v1.8.4)",
           "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
-          "font": "OpenSans-SemiBold.ttf"
+          "font": "OpenSans-SemiBold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

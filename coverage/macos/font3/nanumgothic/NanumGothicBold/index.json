@@ -1,27 +1,26 @@
 {
-  "generated_at": "2026-07-24T08:46:37Z",
+  "generated_at": "2026-12-01T08:34:31Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-gjgwf8/extracted/archive/AssetData/NanumGothic.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-eow2i6/extracted/archive/AssetData/NanumGothic.ttc",
     "source_sha256": "2e899b2d325e943a3d4354f4a0382d67f47a71a4221ddb687553af58b607535b",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 3,
     "family_name": "NanumGothic",
-    "subfamily_name": "Regular",
-    "full_name": "NanumGothic",
-    "postscript_name": "NanumGothic",
+    "subfamily_name": "Bold",
+    "full_name": "NanumGothic Bold",
+    "postscript_name": "NanumGothicBold",
     "version": "10.0d1e1",
     "font_revision": 4.0,
-    "weight_class": 400,
+    "weight_class": 600,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 13 6 4 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "2 13 8 4 0 0 0 0 0 0",
     "total_codepoints": 17654,
-    "total_glyphs": 20123,
+    "total_glyphs": 20437,
     "cmap_subtables": [
-      0,
       4
     ],
     "codepoint_ranges": [
@@ -13930,9 +13929,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:46:37Z"
+    "generated_at": "2026-12-01T08:34:31Z"
   },
   "totals": {
     "assigned_codepoints_total": 37243,

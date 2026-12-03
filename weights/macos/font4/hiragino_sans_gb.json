@@ -1,0 +1,37 @@
+{
+  "formula_path": "macos/font4/hiragino_sans_gb.yml",
+  "faces": [
+    {
+      "ps_name": ".HiraginoSansGBInterface-W3",
+      "family_name": ".Hiragino Sans GB Interface",
+      "type": "W3",
+      "font_file": "Hiragino_Sans_GB.ttc",
+      "font_index": 1,
+      "weight_class": 300
+    },
+    {
+      "ps_name": ".HiraginoSansGBInterface-W6",
+      "family_name": ".Hiragino Sans GB Interface",
+      "type": "W6",
+      "font_file": "Hiragino_Sans_GB.ttc",
+      "font_index": 3,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "HiraginoSansGB-W3",
+      "family_name": "Hiragino Sans GB W3",
+      "type": "Regular",
+      "font_file": "Hiragino_Sans_GB.ttc",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "HiraginoSansGB-W6",
+      "family_name": "Hiragino Sans GB W6",
+      "type": "Bold",
+      "font_file": "Hiragino_Sans_GB.ttc",
+      "font_index": 2,
+      "weight_class": 600
+    }
+  ]
+}

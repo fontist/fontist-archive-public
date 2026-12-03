@@ -1,30 +1,45 @@
 {
-  "generated_at": "2026-07-24T08:40:44Z",
+  "generated_at": "2026-12-01T08:28:31Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-tcio1/extracted/archive/AssetData/GillSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-e8rwx0/extracted/archive/AssetData/GillSans.ttc",
     "source_sha256": "37d6fabe1a85ccbb3426b7fd0b36066ccc18ff4bbfe55867b8957a21a84dbc98",
     "source_format": "ttc",
-    "font_index": 4,
+    "font_index": 8,
     "num_fonts_in_source": 9,
     "family_name": "Gill Sans",
-    "subfamily_name": "SemiBold",
-    "full_name": "Gill Sans SemiBold",
-    "postscript_name": "GillSans-SemiBold",
+    "subfamily_name": "Light Italic",
+    "full_name": "Gill Sans Light Italic",
+    "postscript_name": "GillSans-LightItalic",
     "version": "9.0d7e8",
     "font_revision": 1.0,
-    "weight_class": 600,
+    "weight_class": 300,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "2 11 7 2 2 1 4 2 2 3",
-    "total_codepoints": 391,
-    "total_glyphs": 413,
+    "panose": "2 11 3 2 2 1 4 9 2 3",
+    "total_codepoints": 397,
+    "total_glyphs": 423,
     "cmap_subtables": [
-      0,
       4
     ],
     "codepoint_ranges": [
+      {
+        "first_cp": 0,
+        "last_cp": 0
+      },
+      {
+        "first_cp": 8,
+        "last_cp": 10
+      },
+      {
+        "first_cp": 13,
+        "last_cp": 13
+      },
+      {
+        "first_cp": 29,
+        "last_cp": 29
+      },
       {
         "first_cp": 32,
         "last_cp": 126
@@ -242,13 +257,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:40:44Z"
+    "generated_at": "2026-12-01T08:28:31Z"
   },
   "totals": {
     "assigned_codepoints_total": 7979,
-    "covered_codepoints_total": 391,
+    "covered_codepoints_total": 397,
     "blocks_touched": 13,
     "blocks_complete": 0,
     "blocks_partial": 13,
@@ -260,8 +275,8 @@
       "plane": 0,
       "blocks_total": 13,
       "assigned_total": 7979,
-      "covered_total": 391,
-      "coverage_percent": 4.9
+      "covered_total": 397,
+      "coverage_percent": 4.98
     }
   ],
   "block_summaries": [
@@ -272,12 +287,11 @@
       "range": "U+0000–U+007F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 95,
-      "missing_count": 33,
-      "coverage_percent": 74.22,
+      "covered_count": 101,
+      "missing_count": 27,
+      "coverage_percent": 78.91,
       "status": "PARTIAL",
       "missing_codepoints": [
-        0,
         1,
         2,
         3,
@@ -285,12 +299,8 @@
         5,
         6,
         7,
-        8,
-        9,
-        10,
         11,
         12,
-        13,
         14,
         15,
         16,
@@ -306,7 +316,6 @@
         26,
         27,
         28,
-        29,
         30,
         31,
         127
@@ -8069,8 +8078,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 105,
-      "coverage_percent": 1.15,
+      "covered_total": 111,
+      "coverage_percent": 1.22,
       "status": "PARTIAL"
     }
   ]

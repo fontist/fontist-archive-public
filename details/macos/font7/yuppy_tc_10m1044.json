@@ -14,7 +14,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/e28431125242b9a298de3296370abdab4a7e8666.zip"
       ],
       "sha256": "105967e51f5e256164c81688a415c816204acf9e575b03523e004eaf7e6aa304",
-      "file_size": 12938926
+      "file_size": 12938926,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "YuppyTC-Regular",
           "version": "13.0d1e1",
           "copyright": "© 1991-2008 China Type Design Ltd. Monotype Imaging Inc. All rights reserved.",
-          "font": "YuppyTC-Regular.otf"
+          "font": "YuppyTC-Regular.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

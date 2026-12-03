@@ -1,0 +1,37 @@
+{
+  "formula_path": "macos/font7/brill_10m4185.yml",
+  "faces": [
+    {
+      "ps_name": "Brill-Bold",
+      "family_name": "Brill",
+      "type": "Bold",
+      "font_file": "Brill.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Brill-BoldItalic",
+      "family_name": "Brill",
+      "type": "Bold Italic",
+      "font_file": "Brill.ttc",
+      "font_index": 3,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Brill-Italic",
+      "family_name": "Brill",
+      "type": "Italic",
+      "font_file": "Brill.ttc",
+      "font_index": 1,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "Brill-Roman",
+      "family_name": "Brill",
+      "type": "Regular",
+      "font_file": "Brill.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

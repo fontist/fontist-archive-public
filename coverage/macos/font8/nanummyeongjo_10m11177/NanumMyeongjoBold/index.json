@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-07-24T10:15:56Z",
+  "generated_at": "2026-12-01T09:57:52Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-48097-1b2bia/extracted/archive/AssetData/NanumMyeongjo.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-41887-kbndua/extracted/archive/AssetData/NanumMyeongjo.ttc",
     "source_sha256": "423cf9c2237b4903845f92882682e2213a3a925f806b71663f409714cccd460e",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 3,
     "family_name": "NanumMyeongjo",
-    "subfamily_name": "Regular",
-    "full_name": "NanumMyeongjo",
-    "postscript_name": "NanumMyeongjo",
+    "subfamily_name": "Bold",
+    "full_name": "NanumMyeongjoBold",
+    "postscript_name": "NanumMyeongjoBold",
     "version": "13.0d1e3",
-    "font_revision": 2.029998779296875,
-    "weight_class": 400,
+    "font_revision": 1.0,
+    "weight_class": 600,
     "width_class": 5,
     "italic": null,
-    "bold": null,
+    "bold": true,
     "panose": "2 2 6 3 2 1 1 2 1 1",
     "total_codepoints": 12452,
-    "total_glyphs": 20250,
+    "total_glyphs": 20249,
     "cmap_subtables": [
       0,
       2,
@@ -707,9 +707,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:15:56Z"
+    "generated_at": "2026-12-01T09:57:52Z"
   },
   "totals": {
     "assigned_codepoints_total": 14925,

@@ -1,0 +1,63 @@
+{
+  "slug": "windows/tamil_supplemental_fonts",
+  "name": "Tamil Supplemental Fonts",
+  "description": "Tamil Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "tamil_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Taml~~~und-TAML~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Latha",
+      "styles": [
+        {
+          "family_name": "Latha",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Latha.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Latha",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Lathab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vijaya",
+      "styles": [
+        {
+          "family_name": "Vijaya",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Vijaya.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Vijaya",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Vijayab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/78b2e3b96f0dc311acc5ca94999dac2c0217e85e.zip"
       ],
       "sha256": "a45386791c34b50aa32fdac251cc41610cbeb446025f12169a6f00b4cd6880e6",
-      "file_size": 7101010
+      "file_size": 7101010,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -27,7 +28,10 @@
           "post_script_name": "AppleMyungjo",
           "version": "13.0d1e6",
           "copyright": "Copyright (c) 1994-2007 Apple, Inc. All rights reserved.",
-          "font": "AppleMyungjo.ttf"
+          "font": "AppleMyungjo.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

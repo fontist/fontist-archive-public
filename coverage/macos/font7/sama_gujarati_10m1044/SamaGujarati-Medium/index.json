@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:54:32Z",
+  "generated_at": "2026-12-01T09:38:19Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-29351-9yvwft/extracted/archive/AssetData/SamaGujarati.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-25305-qoghxy/extracted/archive/AssetData/SamaGujarati.ttc",
     "source_sha256": "219cdd47b6f2e87992637cf2b9e5b2f37be3f2b61e0b0e7e0ac216949b7b6d2b",
     "source_format": "ttc",
-    "font_index": 4,
+    "font_index": 2,
     "num_fonts_in_source": 6,
-    "family_name": "Sama Gujarati",
-    "subfamily_name": "Bold",
-    "full_name": "Sama Gujarati Bold",
-    "postscript_name": "SamaGujarati-Bold",
+    "family_name": "Sama Gujarati Medium",
+    "subfamily_name": "Regular",
+    "full_name": "Sama Gujarati Medium",
+    "postscript_name": "SamaGujarati-Medium",
     "version": "15.0d1e5",
     "font_revision": 1.404998779296875,
-    "weight_class": 700,
+    "weight_class": 500,
     "width_class": 5,
     "italic": null,
-    "bold": true,
-    "panose": "2 15 9 3 4 5 7 6 3 3",
+    "bold": null,
+    "panose": "2 15 7 3 4 5 7 6 3 3",
     "total_codepoints": 147,
     "total_glyphs": 847,
     "cmap_subtables": [
@@ -182,9 +182,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:54:32Z"
+    "generated_at": "2026-12-01T09:38:19Z"
   },
   "totals": {
     "assigned_codepoints_total": 924,

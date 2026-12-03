@@ -1,0 +1,37 @@
+{
+  "formula_path": "courier.yml",
+  "faces": [
+    {
+      "ps_name": "CourierNewPSMT",
+      "family_name": "Courier New",
+      "type": "Regular",
+      "font_file": "cour.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CourierNewPS-BoldMT",
+      "family_name": "Courier New",
+      "type": "Bold",
+      "font_file": "courbd.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CourierNewPS-BoldItalicMT",
+      "family_name": "Courier New",
+      "type": "Bold Italic",
+      "font_file": "courbi.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CourierNewPS-ItalicMT",
+      "family_name": "Courier New",
+      "type": "Italic",
+      "font_file": "couri.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

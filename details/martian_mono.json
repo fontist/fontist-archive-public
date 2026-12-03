@@ -14,7 +14,8 @@
         "https://github.com/evilmartians/mono/releases/download/v1.0.0/martian-mono-1.0.0-otf.zip"
       ],
       "sha256": "82683f519651fb05e29d47d075f10e8db40ff5328a50e641e5c30f5fa94297b6",
-      "file_size": 892960
+      "file_size": 892960,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "MartianMono-CnLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnLt.otf"
+          "font": "MartianMono-CnLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "MartianMono-CnMd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnMd.otf"
+          "font": "MartianMono-CnMd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -56,7 +63,10 @@
           "post_script_name": "MartianMono-CnBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnBd.otf"
+          "font": "MartianMono-CnBd.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Martian Mono Cn Rg",
@@ -65,7 +75,10 @@
           "post_script_name": "MartianMono-CnRg",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnRg.otf"
+          "font": "MartianMono-CnRg.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -79,7 +92,10 @@
           "post_script_name": "MartianMono-CnTh",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnTh.otf"
+          "font": "MartianMono-CnTh.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -93,7 +109,10 @@
           "post_script_name": "MartianMono-CnxBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnxBd.otf"
+          "font": "MartianMono-CnxBd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -107,7 +126,10 @@
           "post_script_name": "MartianMono-CnxLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-CnxLt.otf"
+          "font": "MartianMono-CnxLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -121,7 +143,10 @@
           "post_script_name": "MartianMono-NrLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrLt.otf"
+          "font": "MartianMono-NrLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -135,7 +160,10 @@
           "post_script_name": "MartianMono-NrMd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrMd.otf"
+          "font": "MartianMono-NrMd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -149,7 +177,10 @@
           "post_script_name": "MartianMono-NrBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrBd.otf"
+          "font": "MartianMono-NrBd.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Martian Mono Nr Rg",
@@ -158,7 +189,10 @@
           "post_script_name": "MartianMono-NrRg",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrRg.otf"
+          "font": "MartianMono-NrRg.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -172,7 +206,10 @@
           "post_script_name": "MartianMono-NrTh",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrTh.otf"
+          "font": "MartianMono-NrTh.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -186,7 +223,10 @@
           "post_script_name": "MartianMono-NrxBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrxBd.otf"
+          "font": "MartianMono-NrxBd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -200,7 +240,10 @@
           "post_script_name": "MartianMono-NrxLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-NrxLt.otf"
+          "font": "MartianMono-NrxLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -214,7 +257,10 @@
           "post_script_name": "MartianMono-StdLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdLt.otf"
+          "font": "MartianMono-StdLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -228,7 +274,10 @@
           "post_script_name": "MartianMono-StdMd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdMd.otf"
+          "font": "MartianMono-StdMd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -242,7 +291,10 @@
           "post_script_name": "MartianMono-StdBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdBd.otf"
+          "font": "MartianMono-StdBd.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Martian Mono Std Rg",
@@ -251,7 +303,10 @@
           "post_script_name": "MartianMono-StdRg",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdRg.otf"
+          "font": "MartianMono-StdRg.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -265,7 +320,10 @@
           "post_script_name": "MartianMono-StdTh",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdTh.otf"
+          "font": "MartianMono-StdTh.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -279,7 +337,10 @@
           "post_script_name": "MartianMono-StdxBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdxBd.otf"
+          "font": "MartianMono-StdxBd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -293,7 +354,10 @@
           "post_script_name": "MartianMono-StdxLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-StdxLt.otf"
+          "font": "MartianMono-StdxLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -307,7 +371,10 @@
           "post_script_name": "MartianMono-sWdLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdLt.otf"
+          "font": "MartianMono-sWdLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -321,7 +388,10 @@
           "post_script_name": "MartianMono-sWdMd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdMd.otf"
+          "font": "MartianMono-sWdMd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -335,7 +405,10 @@
           "post_script_name": "MartianMono-sWdBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdBd.otf"
+          "font": "MartianMono-sWdBd.otf",
+          "formats": [
+            "otf"
+          ]
         },
         {
           "family_name": "Martian Mono sWd Rg",
@@ -344,7 +417,10 @@
           "post_script_name": "MartianMono-sWdRg",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdRg.otf"
+          "font": "MartianMono-sWdRg.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -358,7 +434,10 @@
           "post_script_name": "MartianMono-sWdTh",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdTh.otf"
+          "font": "MartianMono-sWdTh.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -372,7 +451,10 @@
           "post_script_name": "MartianMono-sWdxBd",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdxBd.otf"
+          "font": "MartianMono-sWdxBd.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -386,7 +468,10 @@
           "post_script_name": "MartianMono-sWdxLt",
           "version": "1.000",
           "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
-          "font": "MartianMono-sWdxLt.otf"
+          "font": "MartianMono-sWdxLt.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

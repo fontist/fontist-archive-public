@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-07-24T09:20:44Z",
+  "generated_at": "2026-12-01T09:04:46Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-66768-bl2yhr/extracted/archive/AssetData/ProximaNova.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-62771-x7t1go/extracted/archive/AssetData/ProximaNova.ttc",
     "source_sha256": "bcdeb0f908b1494b4e742c2b9e00cc7674af9636683e08c9dbfa8b9087757684",
     "source_format": "otc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 12,
     "family_name": "Proxima Nova",
-    "subfamily_name": "Bold",
-    "full_name": "Proxima Nova Bold",
-    "postscript_name": "ProximaNova-Bold",
+    "subfamily_name": "Italic",
+    "full_name": "Proxima Nova It",
+    "postscript_name": "ProximaNova-RegularIt",
     "version": "15.0d2e3",
     "font_revision": 3.010986328125,
-    "weight_class": 700,
+    "weight_class": 400,
     "width_class": 5,
-    "italic": null,
-    "bold": true,
+    "italic": true,
+    "bold": null,
     "panose": "2 0 5 6 3 0 0 2 0 4",
     "total_codepoints": 1028,
     "total_glyphs": 1414,
@@ -514,9 +514,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:20:44Z"
+    "generated_at": "2026-12-01T09:04:46Z"
   },
   "totals": {
     "assigned_codepoints_total": 9622,

@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/2aca53d99f8c48e85bbbcf93e445db8fe5bc6368.zip"
       ],
       "sha256": "2e4c1e58c373caad686f7d5ee06a2eb3f8775ed79589b606a11dcd43da2f19e5",
-      "file_size": 138867
+      "file_size": 138867,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Bodoni SvtyTwo OS ITC TT Bold",
               "post_script_name": "BodoniSvtyTwoOSITCTT-Bold",
               "version": "13.0d2e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Bodoni SvtyTwo OS ITC TT",
@@ -38,7 +42,10 @@
               "full_name": "Bodoni SvtyTwo OS ITC TT Book",
               "post_script_name": "BodoniSvtyTwoOSITCTT-Book",
               "version": "13.0d2e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Bodoni SvtyTwo OS ITC TT",
@@ -46,7 +53,10 @@
               "full_name": "Bodoni SvtyTwo OS ITC TT BookIt",
               "post_script_name": "BodoniSvtyTwoOSITCTT-BookIt",
               "version": "13.0d2e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

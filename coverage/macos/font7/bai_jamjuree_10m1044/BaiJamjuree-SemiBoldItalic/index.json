@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:28:34Z",
+  "generated_at": "2026-12-01T09:13:05Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-85266-iqbn0f/extracted/archive/AssetData/Baijam.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-81729-1hq1qe/extracted/archive/AssetData/Baijam.ttc",
     "source_sha256": "e3eabb37b3228eb11531682465681b2aea034966206c40134f15684cd560f5e3",
     "source_format": "ttc",
-    "font_index": 10,
+    "font_index": 5,
     "num_fonts_in_source": 12,
-    "family_name": "Bai Jamjuree ExtraLight",
-    "subfamily_name": "Regular",
-    "full_name": "Bai Jamjuree ExtraLight",
-    "postscript_name": "BaiJamjuree-ExtraLight",
+    "family_name": "Bai Jamjuree SemiBold",
+    "subfamily_name": "Italic",
+    "full_name": "Bai Jamjuree SemiBold Italic",
+    "postscript_name": "BaiJamjuree-SemiBoldItalic",
     "version": "Version 1.000",
     "font_revision": 1.0,
-    "weight_class": 275,
+    "weight_class": 600,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 3 0 0 0 0 0 0 0",
+    "panose": "0 0 7 0 0 0 0 0 0 0",
     "total_codepoints": 723,
     "total_glyphs": 773,
     "cmap_subtables": [
@@ -421,9 +421,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:28:34Z"
+    "generated_at": "2026-12-01T09:13:05Z"
   },
   "totals": {
     "assigned_codepoints_total": 8607,

@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:13:15Z",
+  "generated_at": "2026-12-01T08:56:56Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-66768-b1bvnz/extracted/archive/AssetData/Garamond.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-62771-8j3a4d/extracted/archive/AssetData/Garamond.ttc",
     "source_sha256": "d72c1b23ad2c1c2ec1377a980bd37bc0ce7a7a73974b6fa275788301b7e742fc",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 4,
     "family_name": "Garamond",
-    "subfamily_name": "Regular",
-    "full_name": "Garamond",
-    "postscript_name": "Garamond",
+    "subfamily_name": "Bold",
+    "full_name": "Garamond Bold",
+    "postscript_name": "Garamond-Bold",
     "version": "13.0d1e2",
     "font_revision": 2.3600006103515625,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 2 4 4 3 3 1 1 8 3",
+    "bold": true,
+    "panose": "2 2 8 4 3 3 7 1 8 3",
     "total_codepoints": 661,
     "total_glyphs": 663,
     "cmap_subtables": [
@@ -402,9 +402,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:13:15Z"
+    "generated_at": "2026-12-01T08:56:56Z"
   },
   "totals": {
     "assigned_codepoints_total": 9240,

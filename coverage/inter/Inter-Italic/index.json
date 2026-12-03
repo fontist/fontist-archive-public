@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:03:02Z",
+  "generated_at": "2026-12-02T08:33:36Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/tmp/fa-20260724-2310-ofcz0o/extracted/archive/Inter.ttc",
+    "source_file": "/tmp/fa-20261202-2334-qy5jiv/extracted/archive/Inter.ttc",
     "source_sha256": "5bfddba94e8a8fdb01a25a2f91c6dfc62c178320039f97296a23a5250718cf00",
     "source_format": "ttc",
-    "font_index": 2,
+    "font_index": 3,
     "num_fonts_in_source": 36,
-    "family_name": "Inter Black",
+    "family_name": "Inter",
     "subfamily_name": "Italic",
-    "full_name": "Inter Black Italic",
-    "postscript_name": "Inter-BlackItalic",
+    "full_name": "Inter Italic",
+    "postscript_name": "Inter-Italic",
     "version": "Version 4.000;git-a52131595",
     "font_revision": 4.0,
-    "weight_class": 900,
+    "weight_class": 400,
     "width_class": 5,
     "italic": true,
     "bold": null,
-    "panose": "2 0 10 3 0 0 0 2 0 4",
+    "panose": "2 0 5 3 0 0 0 2 0 4",
     "total_codepoints": 2820,
     "total_glyphs": 2889,
     "cmap_subtables": [
@@ -846,9 +846,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:03:03Z"
+    "generated_at": "2026-12-02T08:33:36Z"
   },
   "totals": {
     "assigned_codepoints_total": 12001,

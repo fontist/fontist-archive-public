@@ -5,16 +5,10 @@
   "range": "U+2FF0–U+2FFF",
   "plane": 0,
   "total_assigned": 16,
-  "covered_count": 12,
-  "missing_count": 4,
-  "coverage_percent": 75.0,
-  "status": "PARTIAL",
-  "missing_codepoints": [
-    12284,
-    12285,
-    12286,
-    12287
-  ],
+  "covered_count": 16,
+  "missing_count": 0,
+  "coverage_percent": 100.0,
+  "status": "COMPLETE",
   "covered_codepoints": [
     12272,
     12273,
@@ -27,6 +21,11 @@
     12280,
     12281,
     12282,
-    12283
-  ]
+    12283,
+    12284,
+    12285,
+    12286,
+    12287
+  ],
+  "missing_codepoints": []
 }

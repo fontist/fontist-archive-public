@@ -14,7 +14,8 @@
         "https://modi.jpn.org/download/MODI_emoir-kaku_2018_063020.zip"
       ],
       "sha256": "18d532f707c71eb98c9d3e8ff2e7f277a6c7ddeb629ccd34b9e01339334ad967",
-      "file_size": 1077283
+      "file_size": 1077283,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "emoir-kaku",
           "version": "1.00.20180630",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "emoir-kaku.ttf"
+          "font": "emoir-kaku.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

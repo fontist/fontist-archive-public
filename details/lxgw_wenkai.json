@@ -14,7 +14,8 @@
         "https://github.com/lxgw/LxgwWenKai/releases/download/v1.330/lxgw-wenkai-v1.330.zip"
       ],
       "sha256": "2f317e15480608cabf471cbabdbc5f524066d0bbb177a3f439c7b5ee7b61780c",
-      "file_size": 72743771
+      "file_size": 72743771,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "LXGWWenKai-Bold",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKai-Bold.ttf"
+          "font": "LXGWWenKai-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "LXGW WenKai",
@@ -37,7 +41,10 @@
           "post_script_name": "LXGWWenKai-Regular",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKai-Regular.ttf"
+          "font": "LXGWWenKai-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -51,7 +58,10 @@
           "post_script_name": "LXGWWenKai-Light",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKai-Light.ttf"
+          "font": "LXGWWenKai-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -65,7 +75,10 @@
           "post_script_name": "LXGWWenKaiMono-Bold",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKaiMono-Bold.ttf"
+          "font": "LXGWWenKaiMono-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "LXGW WenKai Mono",
@@ -74,7 +87,10 @@
           "post_script_name": "LXGWWenKaiMono-Regular",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKaiMono-Regular.ttf"
+          "font": "LXGWWenKaiMono-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -88,7 +104,10 @@
           "post_script_name": "LXGWWenKaiMono-Light",
           "version": "1.330;April 28, 2024",
           "copyright": "Copyright 2021-2024 LXGW (https://github.com/lxgw/LxgwWenKai)",
-          "font": "LXGWWenKaiMono-Light.ttf"
+          "font": "LXGWWenKaiMono-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

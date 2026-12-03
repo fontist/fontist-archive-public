@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-07-22T11:56:29Z",
+  "generated_at": "2026-12-01T08:16:05Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260722-3149-co7q18/extracted/archive/AssetData/AlBayan.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-5059-7vpqwy/extracted/archive/AssetData/AlBayan.ttc",
     "source_sha256": "709f6b8e23e0852c0f91701fa4cc51c8e99405e9d01d1ef9e1775af3d9627049",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 2,
     "num_fonts_in_source": 4,
     "family_name": "Al Bayan",
-    "subfamily_name": "Plain",
-    "full_name": "Al Bayan Plain",
-    "postscript_name": "AlBayan",
+    "subfamily_name": "Bold",
+    "full_name": "Al Bayan Bold",
+    "postscript_name": "AlBayan-Bold",
     "version": "13.0d1e6",
     "font_revision": 1.0,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
+    "bold": true,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 272,
+    "total_codepoints": 273,
     "total_glyphs": 279,
     "cmap_subtables": [
       4
@@ -222,10 +222,6 @@
       },
       {
         "first_cp": 64509,
-        "last_cp": 64509
-      },
-      {
-        "first_cp": 64511,
         "last_cp": 64511
       },
       {
@@ -465,13 +461,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T11:56:29Z"
+    "generated_at": "2026-12-01T08:16:05Z"
   },
   "totals": {
     "assigned_codepoints_total": 1516,
-    "covered_codepoints_total": 272,
+    "covered_codepoints_total": 273,
     "blocks_touched": 7,
     "blocks_complete": 0,
     "blocks_partial": 7,
@@ -483,8 +479,8 @@
       "plane": 0,
       "blocks_total": 7,
       "assigned_total": 1516,
-      "covered_total": 272,
-      "coverage_percent": 17.94
+      "covered_total": 273,
+      "coverage_percent": 18.01
     }
   ],
   "block_summaries": [
@@ -1164,9 +1160,9 @@
       "range": "U+FB50–U+FDFF",
       "plane": 0,
       "total_assigned": 656,
-      "covered_count": 62,
-      "missing_count": 594,
-      "coverage_percent": 9.45,
+      "covered_count": 63,
+      "missing_count": 593,
+      "coverage_percent": 9.6,
       "status": "PARTIAL",
       "missing_codepoints": [
         64336,
@@ -1317,7 +1313,6 @@
         64506,
         64507,
         64508,
-        64510,
         64512,
         64513,
         64514,
@@ -1837,8 +1832,8 @@
       "script_name": "Arab",
       "blocks_total": 9,
       "assigned_total": 1413,
-      "covered_total": 221,
-      "coverage_percent": 15.64,
+      "covered_total": 222,
+      "coverage_percent": 15.71,
       "status": "PARTIAL"
     },
     {

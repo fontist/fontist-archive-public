@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/epunda_sans.yml",
+  "faces": [
+    {
+      "ps_name": "EpundaSans-Light",
+      "family_name": "Epunda Sans",
+      "type": "Regular",
+      "font_file": "EpundaSans[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "EpundaSans-LightItalic",
+      "family_name": "Epunda Sans",
+      "type": "Italic",
+      "font_file": "EpundaSans-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

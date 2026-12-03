@@ -13,7 +13,8 @@
         "http://updates-http.cdn-apple.com/2020/mobileassets/001-26051/B1CF7C35-D704-4F2D-82D1-DCE47CD14C5C/com_apple_MobileAsset_Font6/5c78f8307c8ed22dfae2da4759a4a516ff3bf0da.zip"
       ],
       "sha256": "c2e5b03a8ed189bdfaeba76db5603544921526ba46ca874e05d8855d08c5d787",
-      "file_size": 159343
+      "file_size": 159343,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Stone Sans ITC TT Bold",
               "post_script_name": "StoneSansITCTT-Bold",
               "version": "16.0d1e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         },
@@ -43,7 +47,10 @@
               "full_name": "Stone Sans Sem ITC TT Semi",
               "post_script_name": "StoneSansITCTT-Semi",
               "version": "16.0d1e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Stone Sans Sem ITC TT",
@@ -51,7 +58,10 @@
               "full_name": "Stone Sans Sem ITC TT SemiIta",
               "post_script_name": "StoneSansITCTT-SemiIta",
               "version": "16.0d1e1",
-              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved."
+              "copyright": "Copyright � 1997 International Typeface Corporation. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

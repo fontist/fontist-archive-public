@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font7/nanummyeongjo_10m1044.yml",
+  "faces": [
+    {
+      "ps_name": "NanumMyeongjoBold",
+      "family_name": "NanumMyeongjo",
+      "type": "Bold",
+      "font_file": "NanumMyeongjo.ttc",
+      "font_index": 1,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NanumMyeongjo",
+      "family_name": "NanumMyeongjo",
+      "type": "Regular",
+      "font_file": "NanumMyeongjo.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NanumMyeongjoExtraBold",
+      "family_name": "NanumMyeongjoExtraBold",
+      "type": "ExtraBold",
+      "font_file": "NanumMyeongjo.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    }
+  ]
+}

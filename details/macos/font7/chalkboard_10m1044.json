@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2022/mobileassets/071-94074/A35B26C1-991C-4C22-B709-5C253473EE88/com_apple_MobileAsset_Font7/adf179671ef4e02676e44bd83b64c7d05de8eda8.zip"
       ],
       "sha256": "16b8011b33a148db9ff660331477fdd94585a003e9ad9eb8d6bb568c3be3fb58",
-      "file_size": 104800
+      "file_size": 104800,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Chalkboard Bold",
               "post_script_name": "Chalkboard-Bold",
               "version": "13.0d1e2",
-              "copyright": "Copyright 2003-04 Apple Computer, Inc."
+              "copyright": "Copyright 2003-04 Apple Computer, Inc.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Chalkboard",
@@ -38,7 +42,10 @@
               "full_name": "Chalkboard",
               "post_script_name": "Chalkboard",
               "version": "13.0d1e2",
-              "copyright": "Copyright 2003-04 Apple Computer, Inc."
+              "copyright": "Copyright 2003-04 Apple Computer, Inc.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

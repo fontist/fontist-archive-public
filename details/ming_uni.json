@@ -12,7 +12,8 @@
         "https://web.archive.org/web/20181025105830/https://www.ogcio.gov.hk/en/our_work/business/tech_promotion/ccli/terms/doc/ming_uni.ttf.gz"
       ],
       "sha256": "d72ff917fc59046550676cba40d956eb8b6584e1f6e57bf94d3486113a86ff16",
-      "file_size": 22971372
+      "file_size": 22971372,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -26,7 +27,10 @@
           "post_script_name": "Ming",
           "version": "1.08",
           "copyright": "(c) Copyright DynaComware Corp. 2003",
-          "font": "ming_uni.ttf"
+          "font": "ming_uni.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

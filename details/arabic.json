@@ -14,7 +14,8 @@
         "https://web.archive.org/web/20200629071706if_/http://download.microsoft.com/download/9/C/E/9CE2E8D7-4E83-4736-BF72-512A8A2D86A4/OfficeLangPack2013_AR_x86.exe"
       ],
       "sha256": "743730f79a0322209dbf9b8405990dac2db688babf2e03c472e718cc69d07c4e",
-      "file_size": 219394416
+      "file_size": 219394416,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "AGA-Arabesque",
           "version": "2.10",
           "copyright": "Copyright © 1994 MAK Alagha, Applied Graphic Arts. All Rights Reserved.",
-          "font": "ARABSQ.ttf"
+          "font": "ARABSQ.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "AGA-ArabesqueDesktop",
           "version": "2.10",
           "copyright": "© Copyright 1994-1996. MAK Alagha, Applied Graphic Arts. Designed and developed by MAK Alagha.                               All Rights Reserved.",
-          "font": "ARBSQDTP.ttf"
+          "font": "ARBSQDTP.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -56,7 +63,10 @@
           "post_script_name": "AkhbarMT",
           "version": "1.0 - June 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "AKHBR.ttf"
+          "font": "AKHBR.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Akhbar MT",
@@ -65,7 +75,10 @@
           "post_script_name": "AkhbarMT-Bold",
           "version": "1.0 - June 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "AKHBRBD.ttf"
+          "font": "AKHBRBD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -80,7 +93,10 @@
           "version": "1.03",
           "copyright": "© 2000-2003 Microsoft Corporation.  All rights reserved.",
           "description": "Arabic Typesetting  is a new design in the Naskh style, particularly well suited for traditional book typography, an area neglected by digital type. The font provides fine typographic control by marrying the latest OpenType technology to traditional calligraphic and typographic models. It achieves maximum readability by opening bowls and counters, balancing the proportions of stroke and white space in letters that typically cause problems at small sizes, and by contextually differentiating similar forms.",
-          "font": "ARABTYPE.ttf"
+          "font": "ARABTYPE.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -94,7 +110,10 @@
           "post_script_name": "BoldItalicArt",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "BLDITLAR.ttf"
+          "font": "BLDITLAR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -108,7 +127,10 @@
           "post_script_name": "DecoTypeNaskh",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Naskh Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTNASKH0.ttf"
+          "font": "DTNASKH0.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -122,7 +144,10 @@
           "post_script_name": "DecoTypeNaskhExtensions",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Naskh Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTNASKH3.ttf"
+          "font": "DTNASKH3.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -136,7 +161,10 @@
           "post_script_name": "DecoTypeNaskhSpecial",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Naskh Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTNASKH1.ttf"
+          "font": "DTNASKH1.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -150,7 +178,10 @@
           "post_script_name": "DecoTypeNaskhSwashes",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Naskh Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTNASKH4.ttf"
+          "font": "DTNASKH4.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -164,7 +195,10 @@
           "post_script_name": "DecoTypeNaskhVariants",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Naskh Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTNASKH2.ttf"
+          "font": "DTNASKH2.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -178,7 +212,10 @@
           "post_script_name": "DecoTypeThuluth",
           "version": "1.00",
           "copyright": "Dedicated to the memory of Erik Milo. DecoType Thuluth Family of Fonts 2.0 © Copyright 1992-1998 DecoType. MS Office Edition Arabic Persian Urdu. Created by Thomas Milo.",
-          "font": "DTHULUTH.ttf"
+          "font": "DTHULUTH.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -192,7 +229,10 @@
           "post_script_name": "DiwaniBent",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DIWANBNT.ttf"
+          "font": "DIWANBNT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -206,7 +246,10 @@
           "post_script_name": "DiwaniLetter",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DIWANLTR.ttf"
+          "font": "DIWANLTR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -220,7 +263,10 @@
           "post_script_name": "DiwaniOutlineShaded",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DWNOUTSH.ttf"
+          "font": "DWNOUTSH.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -234,7 +280,10 @@
           "post_script_name": "DiwaniSimpleOutline",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DWNSPOUT.ttf"
+          "font": "DWNSPOUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -248,7 +297,10 @@
           "post_script_name": "DiwaniSimpleOutline2",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DWNSH2.ttf"
+          "font": "DWNSH2.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -262,7 +314,10 @@
           "post_script_name": "DiwaniSimpleStriped",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "DWNSPSTR.ttf"
+          "font": "DWNSPSTR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -276,7 +331,10 @@
           "post_script_name": "FarsiSimpleBold",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "FRSSPBL.ttf"
+          "font": "FRSSPBL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -290,7 +348,10 @@
           "post_script_name": "FarsiSimpleOutline",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "FRSSPOUT.ttf"
+          "font": "FRSSPOUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -304,7 +365,10 @@
           "post_script_name": "ItalicOutlineArt",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "ITLOUTAR.ttf"
+          "font": "ITLOUTAR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -318,7 +382,10 @@
           "post_script_name": "KufiExtendedOutline",
           "version": "2.20",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "KFEXTOUT.ttf"
+          "font": "KFEXTOUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -332,7 +399,10 @@
           "post_script_name": "KufiOutlineShaded",
           "version": "2.20",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "KFOUTSHD.ttf"
+          "font": "KFOUTSHD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -346,7 +416,10 @@
           "post_script_name": "LedItalicFont",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "LEDITFNT.ttf"
+          "font": "LEDITFNT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -360,7 +433,10 @@
           "post_script_name": "MT-Extra",
           "version": "3.01",
           "copyright": "Copyright 1990-92 by Design Science, Inc. (310) 433-0685; part of MathType mathematical equation editor",
-          "font": "MTEXTRA.ttf"
+          "font": "MTEXTRA.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -374,7 +450,10 @@
           "post_script_name": "MonotypeKoufi-Bold",
           "version": "1.0 - May 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "KOUFIBD.ttf"
+          "font": "KOUFIBD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -388,7 +467,10 @@
           "post_script_name": "MudirMT",
           "version": "1.0 - May 1993",
           "copyright": "Typeface © Monotype Typography ltd. Data © Monotype Typography ltd, Type Solutions Inc 1990-1993. All rights reserved.",
-          "font": "MUDIR.ttf"
+          "font": "MUDIR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -402,7 +484,10 @@
           "post_script_name": "OldAnticBold",
           "version": "2.10",
           "copyright": "Generated by Fontographer 4.1",
-          "font": "OLDANBLD.ttf"
+          "font": "OLDANBLD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -416,7 +501,10 @@
           "post_script_name": "OldAnticDecorative",
           "version": "2.10",
           "copyright": "Generated by Fontographer 4.1",
-          "font": "OLDANDEC.ttf"
+          "font": "OLDANDEC.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -430,7 +518,10 @@
           "post_script_name": "OldAnticOutline",
           "version": "2.10",
           "copyright": "Generated by Fontographer 4.1",
-          "font": "OLDANOUT.ttf"
+          "font": "OLDANOUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -444,7 +535,10 @@
           "post_script_name": "OldAnticOutlineShaded",
           "version": "2.10",
           "copyright": "Generated by Fontographer 4.1",
-          "font": "OLDOUTSH.ttf"
+          "font": "OLDOUTSH.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -458,7 +552,10 @@
           "post_script_name": "PTBoldArch",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLDARC.ttf"
+          "font": "PTBLDARC.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -472,7 +569,10 @@
           "post_script_name": "PTBoldBroken",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLDBRK.ttf"
+          "font": "PTBLDBRK.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -486,7 +586,10 @@
           "post_script_name": "PTBoldDusky",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLDDSK.ttf"
+          "font": "PTBLDDSK.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -500,7 +603,10 @@
           "post_script_name": "PTBoldHeading",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLDHAD.ttf"
+          "font": "PTBLDHAD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -514,7 +620,10 @@
           "post_script_name": "PTBoldMirror",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLDMRR.ttf"
+          "font": "PTBLDMRR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -528,7 +637,10 @@
           "post_script_name": "PTBoldStars",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTBLSSTR.ttf"
+          "font": "PTBLSSTR.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -542,7 +654,10 @@
           "post_script_name": "PTSeparatedBaloon",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "PTSEPBAL.ttf"
+          "font": "PTSEPBAL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -556,7 +671,10 @@
           "post_script_name": "PTSimpleBoldRuled",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "SPBLDRUL.ttf"
+          "font": "SPBLDRUL.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -570,7 +688,10 @@
           "post_script_name": "SimpleBoldJutOut",
           "version": "2.20",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "SPBLDJUT.ttf"
+          "font": "SPBLDJUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -584,7 +705,10 @@
           "post_script_name": "SimpleIndustOutline",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "SPINDOUT.ttf"
+          "font": "SPINDOUT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -598,7 +722,10 @@
           "post_script_name": "SimpleIndustShaded",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "SPINDSHD.ttf"
+          "font": "SPINDSHD.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -612,7 +739,10 @@
           "post_script_name": "SimpleOutlinePat",
           "version": "2.10",
           "copyright": "Designed for Microsoft Corp. by Platinum Inc.",
-          "font": "SPOUTPAT.ttf"
+          "font": "SPOUTPAT.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

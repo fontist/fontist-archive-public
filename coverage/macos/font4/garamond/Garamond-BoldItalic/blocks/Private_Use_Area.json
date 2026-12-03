@@ -5,9 +5,9 @@
   "range": "U+E000–U+F8FF",
   "plane": 0,
   "total_assigned": 6400,
-  "covered_count": 9,
-  "missing_count": 6391,
-  "coverage_percent": 0.14,
+  "covered_count": 7,
+  "missing_count": 6393,
+  "coverage_percent": 0.11,
   "status": "PARTIAL",
   "missing_codepoints": [
     57344,
@@ -4106,7 +4106,9 @@
     61437,
     61438,
     61439,
-    61440,
+    61444,
+    61448,
+    61449,
     61450,
     61451,
     61452,
@@ -6403,14 +6405,12 @@
     63743
   ],
   "covered_codepoints": [
+    61440,
     61441,
     61442,
     61443,
-    61444,
     61445,
     61446,
-    61447,
-    61448,
-    61449
+    61447
   ]
 }

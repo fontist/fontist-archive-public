@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/red_hat_display.yml",
+  "faces": [
+    {
+      "ps_name": "RedHatDisplay-Regular",
+      "family_name": "Red Hat Display",
+      "type": "Regular",
+      "font_file": "RedHatDisplay[wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "RedHatDisplay-Italic",
+      "family_name": "Red Hat Display",
+      "type": "Italic",
+      "font_file": "RedHatDisplay-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

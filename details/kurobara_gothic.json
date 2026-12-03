@@ -14,7 +14,8 @@
         "https://modi.jpn.org/download/MODI_kurobara-gothic_2018_1102.zip"
       ],
       "sha256": "97c73d3f974642818f385a6eece731d40b86a3d378d15b91ec36d2557b4360ed",
-      "file_size": 10365290
+      "file_size": 10365290,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "kurobara-gothic-black",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-black.ttf"
+          "font": "kurobara-gothic-black.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "kurobara-gothic-bold",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-bold.ttf"
+          "font": "kurobara-gothic-bold.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -56,7 +63,10 @@
           "post_script_name": "kurobara-gothic-heavy",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-heavy.ttf"
+          "font": "kurobara-gothic-heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -70,7 +80,10 @@
           "post_script_name": "kurobara-gothic-light",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-light.ttf"
+          "font": "kurobara-gothic-light.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -84,7 +97,10 @@
           "post_script_name": "kurobara-gothic-medium",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-medium.ttf"
+          "font": "kurobara-gothic-medium.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -98,7 +114,10 @@
           "post_script_name": "kurobara-gothic-regular",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-regular.ttf"
+          "font": "kurobara-gothic-regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -112,7 +131,10 @@
           "post_script_name": "kurobara-gothic-thin",
           "version": "1.00.20181102",
           "copyright": "Copyright(c) 2017 M+ FONTS PROJECT/MODI",
-          "font": "kurobara-gothic-thin.ttf"
+          "font": "kurobara-gothic-thin.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

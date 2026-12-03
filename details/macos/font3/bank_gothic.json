@@ -13,7 +13,8 @@
         "http://appldnld.apple.com/ios10.0/031-72027-2016008009-EE8C6F20-5AAD-11E6-B6EF-CCD8464FE3CA/com_apple_MobileAsset_Font3/607b1f6861dae29e2a5ed5e40287137b170d7c6a.zip"
       ],
       "sha256": "8dcfaf8778b4226b8f11e554f6ceddd437fa76315ec9d30efdcf7c206f2dc292",
-      "file_size": 96284
+      "file_size": 96284,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Bank Gothic Light",
               "post_script_name": "BankGothic-Light",
               "version": "10.0d1e1",
-              "copyright": "Copyright � 1990 Bitstream Inc. Copyright � 2001, 2006 Apple Computer Inc. All rights reserved."
+              "copyright": "Copyright � 1990 Bitstream Inc. Copyright � 2001, 2006 Apple Computer Inc. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Bank Gothic",
@@ -38,7 +42,10 @@
               "full_name": "Bank Gothic Medium",
               "post_script_name": "BankGothic-Medium",
               "version": "10.0d1e1",
-              "copyright": "Copyright � 1990 Bitstream Inc. Copyright � 2001, 2006 Apple Computer Inc. All rights reserved."
+              "copyright": "Copyright � 1990 Bitstream Inc. Copyright � 2001, 2006 Apple Computer Inc. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

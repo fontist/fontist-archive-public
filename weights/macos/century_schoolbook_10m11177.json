@@ -1,0 +1,37 @@
+{
+  "formula_path": "macos/century_schoolbook_10m11177.yml",
+  "faces": [
+    {
+      "ps_name": "CenturySchoolbook-Bold",
+      "family_name": "Century Schoolbook",
+      "type": "Bold",
+      "font_file": "CenturySchoolbook.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CenturySchoolbook-BoldItalic",
+      "family_name": "Century Schoolbook",
+      "type": "Bold Italic",
+      "font_file": "CenturySchoolbook.ttc",
+      "font_index": 3,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "CenturySchoolbook-Italic",
+      "family_name": "Century Schoolbook",
+      "type": "Italic",
+      "font_file": "CenturySchoolbook.ttc",
+      "font_index": 2,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "CenturySchoolbook",
+      "family_name": "Century Schoolbook",
+      "type": "Regular",
+      "font_file": "CenturySchoolbook.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

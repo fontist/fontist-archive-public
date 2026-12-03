@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260506003742/https://modi.jpn.org/download/MODI_cinderella_2017_1022.zip"
       ],
       "sha256": "38e47bd316c181f5266de6a4aabd3d8f0da5adadbcde243e76f52cb5ea8f94b9",
-      "file_size": 320025
+      "file_size": 320025,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "post_script_name": "Cinderella",
           "version": "1.00.20171022",
           "copyright": "MODI",
-          "font": "Cinderella.otf"
+          "font": "Cinderella.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     },
@@ -43,7 +47,10 @@
           "post_script_name": "Cinderella-Bold",
           "version": "1.00.20171022",
           "copyright": "MODI",
-          "font": "Cinderella-Bold.otf"
+          "font": "Cinderella-Bold.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

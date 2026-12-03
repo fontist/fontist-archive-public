@@ -5,27 +5,18 @@
   "range": "U+FE30–U+FE4F",
   "plane": 0,
   "total_assigned": 32,
-  "covered_count": 19,
-  "missing_count": 13,
-  "coverage_percent": 59.38,
+  "covered_count": 30,
+  "missing_count": 2,
+  "coverage_percent": 93.75,
   "status": "PARTIAL",
   "missing_codepoints": [
-    65072,
-    65074,
     65093,
-    65094,
-    65095,
-    65096,
-    65097,
-    65098,
-    65099,
-    65100,
-    65101,
-    65102,
-    65103
+    65094
   ],
   "covered_codepoints": [
+    65072,
     65073,
+    65074,
     65075,
     65076,
     65077,
@@ -43,6 +34,15 @@
     65089,
     65090,
     65091,
-    65092
+    65092,
+    65095,
+    65096,
+    65097,
+    65098,
+    65099,
+    65100,
+    65101,
+    65102,
+    65103
   ]
 }

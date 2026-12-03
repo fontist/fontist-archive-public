@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-07-24T09:35:04Z",
+  "generated_at": "2026-12-01T09:18:22Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-2242-9opxe5/extracted/archive/AssetData/Galvji_Obliques.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-81729-7xicfb/extracted/archive/AssetData/Galvji_Obliques.ttc",
     "source_sha256": "d63d6ad5a0f650bc49ef5bd2044dd017cb31d26c04d70e0283cd7b165602cc72",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
     "family_name": "Galvji",
-    "subfamily_name": "Bold Oblique",
-    "full_name": "Galvji-BoldOblique",
-    "postscript_name": "Galvji-BoldOblique",
+    "subfamily_name": "Oblique",
+    "full_name": "Galvji Oblique",
+    "postscript_name": "Galvji-Oblique",
     "version": "14.0d1e3",
     "font_revision": 1.001007080078125,
-    "weight_class": 700,
+    "weight_class": 400,
     "width_class": 5,
     "italic": true,
-    "bold": true,
+    "bold": null,
     "panose": "2 11 5 4 2 2 2 2 2 4",
     "total_codepoints": 466,
     "total_glyphs": 1039,
@@ -238,8 +238,8 @@
         "last_cp": 9674
       },
       {
-        "first_cp": 9676,
-        "last_cp": 9676
+        "first_cp": 9702,
+        "last_cp": 9702
       },
       {
         "first_cp": 43888,
@@ -254,9 +254,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:35:04Z"
+    "generated_at": "2026-12-01T09:18:22Z"
   },
   "totals": {
     "assigned_codepoints_total": 2046,
@@ -266,7 +266,13 @@
     "blocks_partial": 15,
     "scripts_touched": 5
   },
-  "discrepancies": [],
+  "discrepancies": [
+    {
+      "kind": "os2_unicode_range_bit_without_cmap_codepoints",
+      "detail": "OS/2 ulUnicodeRange bit 60 claims U+E000–U+F8FF but cmap has 0 codepoints in that range",
+      "bit_position": 60
+    }
+  ],
   "plane_summaries": [
     {
       "plane": 0,
@@ -1957,6 +1963,7 @@
         9672,
         9673,
         9675,
+        9676,
         9677,
         9678,
         9679,
@@ -1982,7 +1989,6 @@
         9699,
         9700,
         9701,
-        9702,
         9703,
         9704,
         9705,

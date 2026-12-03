@@ -10,10 +10,11 @@
   "resources": {
     "EuroFix.exe": {
       "urls": [
-        "http://web.archive.org/web/20030118044911/http://download.microsoft.com:80/msdownload/euro/wts/x86/eurofixi.exe"
+        "https://web.archive.org/web/20000820212157/http://download.microsoft.com/msdownload/euro/wts/x86/eurofixi.exe"
       ],
       "sha256": "41f272a33521f6e15f2cce9ff1e049f2badd5ff0dc327fc81b60825766d5b6c7",
-      "file_size": 1930192
+      "file_size": 1930192,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arialbd.ttf"
+          "font": "arialbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -38,7 +42,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arialbi.ttf"
+          "font": "arialbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -48,7 +55,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "ariali.ttf"
+          "font": "ariali.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Arial",
@@ -58,7 +68,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century.  The overall treatment of curves is softer and fuller than in most industrial style sans serif faces.  Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance.  Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "arial.ttf"
+          "font": "arial.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -73,7 +86,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "courbd.ttf"
+          "font": "courbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -83,7 +99,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "courbi.ttf"
+          "font": "courbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -93,7 +112,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "couri.ttf"
+          "font": "couri.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Courier New",
@@ -103,7 +125,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1994. All Rights Reserved",
           "description": "Designed as a typewriter face for IBM, Courier was re drawn by Adrian Frutiger for IBM Selectric series.  A typical fixed pitch design, monotone in weight and slab serif in concept.  Used to emulate typewriter output for reports, tabular work and technical documentation.",
-          "font": "cour.ttf"
+          "font": "cour.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -117,7 +142,10 @@
           "post_script_name": "LucidaConsole",
           "version": "1.60",
           "copyright": "Copyright © 1993 Bigelow & Holmes Inc. All rights reserved.",
-          "font": "lucon.ttf"
+          "font": "lucon.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -132,7 +160,10 @@
           "version": "2.00",
           "copyright": "Copyright © 1993 Bigelow & Holmes Inc. All rights reserved. Pat. Des. 289,420. Pats. Pend.",
           "description": "Characteristics:",
-          "font": "l_10646.ttf"
+          "font": "l_10646.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -146,7 +177,10 @@
           "post_script_name": "SymbolMT",
           "version": "1.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
-          "font": "symbol.ttf"
+          "font": "symbol.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -161,7 +195,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesbd.ttf"
+          "font": "timesbd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -171,7 +208,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesbi.ttf"
+          "font": "timesbi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -181,7 +221,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "timesi.ttf"
+          "font": "timesi.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Times New Roman",
@@ -191,7 +234,10 @@
           "version": "2.50",
           "copyright": "Typeface © The Monotype Corporation plc. Data © The Monotype Corporation plc/Type Solutions Inc. 1990-1992. All Rights Reserved",
           "description": "This remarkable typeface first appeared in 1932 in The Times of London newspaper, for which it was designed.  It has subsequently become one of the worlds most successful type creations.  The original drawings were made under Stanley Morison's direction by Victor Lardent at The Times.  It then went through an extensive iterative process involving further work in Monotype's Type Drawing Office.  Based on experiments Morison had conducted using Perpetua and Plantin, it has many old style characteristics but was adapted to give excellent legibility coupled with good economy.  Widely used in books and magazines, for reports, office documents and also for display and advertising.",
-          "font": "times.ttf"
+          "font": "times.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -205,7 +251,10 @@
           "post_script_name": "Wingdings-Regular",
           "version": "2.50",
           "copyright": "Copyright © 1992-1995 Microsoft Corp. All Rights Reserved. © 1990-1991 Type Solutions, Inc. All Rights Reserved.",
-          "font": "wingding.ttf"
+          "font": "wingding.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

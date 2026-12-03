@@ -1,0 +1,21 @@
+{
+  "formula_path": "macos/font3/hiragino_sans_gb.yml",
+  "faces": [
+    {
+      "ps_name": ".HiraginoSansGBInterface-W6",
+      "family_name": ".Hiragino Sans GB Interface",
+      "type": "W6",
+      "font_file": "Hiragino Sans GB W6.ttc",
+      "font_index": 1,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "HiraginoSansGB-W6",
+      "family_name": "Hiragino Sans GB W6",
+      "type": "Bold",
+      "font_file": "Hiragino Sans GB W6.ttc",
+      "font_index": 0,
+      "weight_class": 600
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/ubuntu_sans.yml",
+  "faces": [
+    {
+      "ps_name": "UbuntuSans-Regular",
+      "family_name": "Ubuntu Sans",
+      "type": "Regular",
+      "font_file": "UbuntuSans[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "UbuntuSans-Italic",
+      "family_name": "Ubuntu Sans",
+      "type": "Italic",
+      "font_file": "UbuntuSans-Italic[wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

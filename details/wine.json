@@ -14,7 +14,8 @@
         "https://dl.winehq.org/wine/source/11.x/wine-11.2.tar.xz"
       ],
       "sha256": "1756227bdb3feb41750afa97b44ac50a22890a88704a1f0fa14d88c4f921e183",
-      "file_size": 33227804
+      "file_size": 33227804,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "courier",
           "version": "001.000",
           "copyright": "Copyright (C) 2004 Huw D M Davies, Dmitry Timoshkov",
-          "font": "courier.ttf"
+          "font": "courier.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "fixedsys_jp",
           "version": "001.000",
           "copyright": "Copyright (C) 2013 Huw D M Davies, Dmitry Timoshkov, et al.",
-          "font": "fixedsys_jp.ttf"
+          "font": "fixedsys_jp.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -56,7 +63,10 @@
           "post_script_name": "fixedsys",
           "version": "001.000",
           "copyright": "Copyright (C) 2013 Huw D M Davies, Dmitry Timoshkov, et al.",
-          "font": "fixedsys.ttf"
+          "font": "fixedsys.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -70,7 +80,10 @@
           "post_script_name": "ms_sans_serif",
           "version": "001.000",
           "copyright": "Copyright (C) 2004 Huw D M Davies, Dmitry Timoshkov",
-          "font": "ms_sans_serif.ttf"
+          "font": "ms_sans_serif.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -84,7 +97,10 @@
           "post_script_name": "marlett",
           "version": "0.2",
           "copyright": "Copyright (C) TransGaming Technologies. All rights reserved.",
-          "font": "marlett.ttf"
+          "font": "marlett.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -98,7 +114,10 @@
           "post_script_name": "small_fonts",
           "version": "001.000",
           "copyright": "Copyright (C) 2006 Huw D M Davies, Dmitry Timoshkov",
-          "font": "small_fonts.ttf"
+          "font": "small_fonts.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Wine Small Fonts",
@@ -107,7 +126,10 @@
           "post_script_name": "small_fonts",
           "version": "001.000",
           "copyright": "Copyright (C) 2006 Huw D M Davies, Dmitry Timoshkov, Aric Stewart",
-          "font": "small_fonts_jp.ttf"
+          "font": "small_fonts_jp.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -121,7 +143,10 @@
           "post_script_name": "WineSymbol",
           "version": "1.1 February 3, 2009, initial release",
           "copyright": "WineSymbol © (Jon Parshall for CodeWeavers). 2009.",
-          "font": "symbol.ttf"
+          "font": "symbol.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -135,7 +160,10 @@
           "post_script_name": "system",
           "version": "001.000",
           "copyright": "Copyright (C) 2004 Huw D M Davies, Dmitry Timoshkov",
-          "font": "system.ttf"
+          "font": "system.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -149,7 +177,10 @@
           "post_script_name": "WineTahomaBold",
           "version": "0.001",
           "copyright": "Copyright (c) 2004 Larry Snyder, Based on Bitstream Vera Sans Copyright (c) 2003 by Bitstream, Inc. Font renamed in accordance with former's license. Please do not contact Bitstream Inc. for any reason regarding this font.",
-          "font": "tahomabd.ttf"
+          "font": "tahomabd.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Wine Tahoma",
@@ -158,7 +189,10 @@
           "post_script_name": "WineTahoma",
           "version": "0.001",
           "copyright": "Copyright (c) 2004 Larry Snyder, Based on Bitstream Vera Sans Copyright (c) 2003 by Bitstream, Inc. Font renamed in accordance with former's license. Please do not contact Bitstream Inc. for any reason regarding this font.",
-          "font": "tahoma.ttf"
+          "font": "tahoma.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -172,7 +206,10 @@
           "post_script_name": "WineWebdings",
           "version": "001.000",
           "copyright": "Copyright (C) 2020 Dmitry Timoshkov",
-          "font": "webdings.ttf"
+          "font": "webdings.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -186,7 +223,10 @@
           "post_script_name": "WineWingdings",
           "version": "001.000",
           "copyright": "Copyright (C) 2013 Dmitry Timoshkov",
-          "font": "wingding.ttf"
+          "font": "wingding.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

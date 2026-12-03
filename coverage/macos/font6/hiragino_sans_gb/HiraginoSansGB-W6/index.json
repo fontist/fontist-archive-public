@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-07-24T09:16:30Z",
+  "generated_at": "2026-12-01T09:00:11Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-66768-2fsf7m/extracted/archive/AssetData/Hiragino_Sans_GB.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-62771-2kwg45/extracted/archive/AssetData/Hiragino_Sans_GB.ttc",
     "source_sha256": "eca1d26a1bc493490f5a2450fd1b931e4a1822cc37288110163ae6e9938d4130",
     "source_format": "otc",
-    "font_index": 3,
+    "font_index": 2,
     "num_fonts_in_source": 4,
-    "family_name": ".Hiragino Sans GB Interface",
-    "subfamily_name": "W6",
-    "full_name": ".Hiragino Sans GB Interface W6",
-    "postscript_name": ".HiraginoSansGBInterface-W6",
+    "family_name": "Hiragino Sans GB W6",
+    "subfamily_name": "Bold",
+    "full_name": "Hiragino Sans GB W6",
+    "postscript_name": "HiraginoSansGB-W6",
     "version": "13.0d2e3",
     "font_revision": 3.1999969482421875,
     "weight_class": 600,
     "width_class": 5,
     "italic": null,
-    "bold": null,
+    "bold": true,
     "panose": "2 11 6 0 0 0 0 0 0 0",
     "total_codepoints": 29026,
     "total_glyphs": 29064,
@@ -707,9 +707,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:16:33Z"
+    "generated_at": "2026-12-01T09:00:14Z"
   },
   "totals": {
     "assigned_codepoints_total": 81649,

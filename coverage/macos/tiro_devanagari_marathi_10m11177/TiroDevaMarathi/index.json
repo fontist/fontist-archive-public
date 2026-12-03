@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-07-24T11:04:32Z",
+  "generated_at": "2026-12-01T10:42:28Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-31499-am8zyr/extracted/archive/AssetData/TiroMarathi.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-19163-zsxe65/extracted/archive/AssetData/TiroMarathi.ttc",
     "source_sha256": "cb0c397d41c8423618edc2b44065bbec6103cfa0b0b7237586a409149e1a49c0",
     "source_format": "otc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
     "family_name": "Tiro Devanagari Marathi",
-    "subfamily_name": "Italic",
-    "full_name": "Tiro Devanagari Marathi Italic",
-    "postscript_name": "TiroDevaMarathi-Italic",
+    "subfamily_name": "Regular",
+    "full_name": "Tiro Devanagari Marathi",
+    "postscript_name": "TiroDevaMarathi",
     "version": "20.0d1e2",
     "font_revision": 1.1999969482421875,
     "weight_class": 400,
     "width_class": 5,
-    "italic": true,
+    "italic": null,
     "bold": null,
     "panose": "2 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 481,
     "total_glyphs": 1593,
     "cmap_subtables": [
-      4
+      4,
+      6
     ],
     "codepoint_ranges": [
       {
@@ -325,9 +326,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T11:04:32Z"
+    "generated_at": "2026-12-01T10:42:28Z"
   },
   "totals": {
     "assigned_codepoints_total": 1819,

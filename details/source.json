@@ -3,18 +3,19 @@
   "name": "Source",
   "description": "Adobe Source Fonts",
   "homepage": "https://www.adobe.com",
-  "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+  "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
   "spdx_license": "OFL-1.1-RFN",
   "license_url": "http://scripts.sil.org/OFL",
   "redistributable": true,
   "source_format": "zip",
   "resources": {
-    "source-fonts.zip": {
+    "source-fonts-1.5.zip": {
       "urls": [
-        "https://github.com/fontist/source-fonts/releases/download/v1.0/source-fonts-1.0.zip"
+        "https://github.com/fontist/source-fonts/releases/download/v1.5/source-fonts-1.5.zip"
       ],
-      "sha256": "0107b5d4ba305cb4dff2ba19138407aa2153632a2c41592f74d20cd0d0261bfd",
-      "file_size": 101440249
+      "sha256": "287fc3c98fcace7b5e9708f3d7ebe45afba681c842b6bbfb3b3198669036cb87",
+      "file_size": 98080181,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -26,8 +27,9 @@
           "type": "Bold",
           "full_name": "Source Code Pro Bold",
           "post_script_name": "SourceCodePro-Bold",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Bold.ttf"
         },
         {
@@ -35,8 +37,9 @@
           "type": "Bold Italic",
           "full_name": "Source Code Pro Bold Italic",
           "post_script_name": "SourceCodePro-BoldIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-BoldIt.ttf"
         },
         {
@@ -44,8 +47,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro Italic",
           "post_script_name": "SourceCodePro-It",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-It.ttf"
         },
         {
@@ -53,8 +57,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro",
           "post_script_name": "SourceCodePro-Regular",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Regular.ttf"
         }
       ]
@@ -67,8 +72,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro Black Italic",
           "post_script_name": "SourceCodePro-BlackIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-BlackIt.ttf"
         },
         {
@@ -76,8 +82,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro Black",
           "post_script_name": "SourceCodePro-Black",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Black.ttf"
         }
       ]
@@ -90,8 +97,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro ExtraLight Italic",
           "post_script_name": "SourceCodePro-ExtraLightIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-ExtraLightIt.ttf"
         },
         {
@@ -99,8 +107,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro ExtraLight",
           "post_script_name": "SourceCodePro-ExtraLight",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-ExtraLight.ttf"
         }
       ]
@@ -113,8 +122,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro Light Italic",
           "post_script_name": "SourceCodePro-LightIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-LightIt.ttf"
         },
         {
@@ -122,8 +132,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro Light",
           "post_script_name": "SourceCodePro-Light",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Light.ttf"
         }
       ]
@@ -136,8 +147,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro Medium Italic",
           "post_script_name": "SourceCodePro-MediumIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-MediumIt.ttf"
         },
         {
@@ -145,8 +157,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro Medium",
           "post_script_name": "SourceCodePro-Medium",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Medium.ttf"
         }
       ]
@@ -159,8 +172,9 @@
           "type": "Italic",
           "full_name": "Source Code Pro Semibold Italic",
           "post_script_name": "SourceCodePro-SemiboldIt",
-          "version": "1.050;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "1.062;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-SemiboldIt.ttf"
         },
         {
@@ -168,8 +182,9 @@
           "type": "Regular",
           "full_name": "Source Code Pro Semibold",
           "post_script_name": "SourceCodePro-Semibold",
-          "version": "2.030;PS 1.000;hotconv 16.6.51;makeotf.lib2.5.65220",
-          "copyright": "Copyright 2010, 2012 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "version": "2.042;hotconv 1.1.0;makeotfexe 2.6.0",
+          "copyright": "© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceCodePro-Semibold.ttf"
         }
       ]
@@ -184,6 +199,7 @@
           "post_script_name": "SourceSansPro-Bold",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-Bold.ttf"
         },
         {
@@ -193,6 +209,7 @@
           "post_script_name": "SourceSansPro-BoldIt",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-BoldIt.ttf"
         },
         {
@@ -202,6 +219,7 @@
           "post_script_name": "SourceSansPro-It",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-It.ttf"
         },
         {
@@ -211,6 +229,7 @@
           "post_script_name": "SourceSansPro-Regular",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-Regular.ttf"
         }
       ]
@@ -225,6 +244,7 @@
           "post_script_name": "SourceSansPro-BlackIt",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-BlackIt.ttf"
         },
         {
@@ -234,6 +254,7 @@
           "post_script_name": "SourceSansPro-Black",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-Black.ttf"
         }
       ]
@@ -248,6 +269,7 @@
           "post_script_name": "SourceSansPro-ExtraLightIt",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-ExtraLightIt.ttf"
         },
         {
@@ -257,6 +279,7 @@
           "post_script_name": "SourceSansPro-ExtraLight",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-ExtraLight.ttf"
         }
       ]
@@ -271,6 +294,7 @@
           "post_script_name": "SourceSansPro-LightIt",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-LightIt.ttf"
         },
         {
@@ -280,6 +304,7 @@
           "post_script_name": "SourceSansPro-Light",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-Light.ttf"
         }
       ]
@@ -294,6 +319,7 @@
           "post_script_name": "SourceSansPro-SemiboldIt",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-SemiboldIt.ttf"
         },
         {
@@ -303,6 +329,7 @@
           "post_script_name": "SourceSansPro-Semibold",
           "version": "3.006;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2010 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSansPro-Semibold.ttf"
         }
       ]
@@ -317,6 +344,7 @@
           "post_script_name": "SourceSerifPro-Bold",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-Bold.ttf"
         },
         {
@@ -326,6 +354,7 @@
           "post_script_name": "SourceSerifPro-BoldIt",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-BoldIt.ttf"
         },
         {
@@ -335,6 +364,7 @@
           "post_script_name": "SourceSerifPro-It",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-It.ttf"
         },
         {
@@ -344,6 +374,7 @@
           "post_script_name": "SourceSerifPro-Regular",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-Regular.ttf"
         }
       ]
@@ -358,6 +389,7 @@
           "post_script_name": "SourceSerifPro-BlackIt",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-BlackIt.ttf"
         },
         {
@@ -367,6 +399,7 @@
           "post_script_name": "SourceSerifPro-Black",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-Black.ttf"
         }
       ]
@@ -381,6 +414,7 @@
           "post_script_name": "SourceSerifPro-ExtraLightIt",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-ExtraLightIt.ttf"
         },
         {
@@ -390,6 +424,7 @@
           "post_script_name": "SourceSerifPro-ExtraLight",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-ExtraLight.ttf"
         }
       ]
@@ -404,6 +439,7 @@
           "post_script_name": "SourceSerifPro-LightIt",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-LightIt.ttf"
         },
         {
@@ -413,6 +449,7 @@
           "post_script_name": "SourceSerifPro-Light",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-Light.ttf"
         }
       ]
@@ -427,6 +464,7 @@
           "post_script_name": "SourceSerifPro-SemiboldIt",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-SemiboldIt.ttf"
         },
         {
@@ -436,6 +474,7 @@
           "post_script_name": "SourceSerifPro-Semibold",
           "version": "3.001;hotconv 1.0.111;makeotfexe 2.5.65597",
           "copyright": "© 2014 - 2019 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
           "font": "SourceSerifPro-Semibold.ttf"
         }
       ]
@@ -453,9 +492,9 @@
               "type": "Bold",
               "full_name": "Source Han Sans Bold",
               "post_script_name": "SourceHanSans-Bold",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -467,9 +506,9 @@
               "type": "Bold",
               "full_name": "Source Han Sans HC Bold",
               "post_script_name": "SourceHanSansHC-Bold",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -481,9 +520,9 @@
               "type": "Bold",
               "full_name": "Source Han Sans K Bold",
               "post_script_name": "SourceHanSansK-Bold",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -495,9 +534,9 @@
               "type": "Bold",
               "full_name": "Source Han Sans SC Bold",
               "post_script_name": "SourceHanSansSC-Bold",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -509,9 +548,9 @@
               "type": "Bold",
               "full_name": "Source Han Sans TC Bold",
               "post_script_name": "SourceHanSansTC-Bold",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -528,9 +567,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans ExtraLight",
               "post_script_name": "SourceHanSans-ExtraLight",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -542,9 +581,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC ExtraLight",
               "post_script_name": "SourceHanSansHC-ExtraLight",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -556,9 +595,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K ExtraLight",
               "post_script_name": "SourceHanSansK-ExtraLight",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -570,9 +609,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC ExtraLight",
               "post_script_name": "SourceHanSansSC-ExtraLight",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -584,9 +623,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC ExtraLight",
               "post_script_name": "SourceHanSansTC-ExtraLight",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -603,9 +642,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC Heavy",
               "post_script_name": "SourceHanSansHC-Heavy",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -617,9 +656,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans Heavy",
               "post_script_name": "SourceHanSans-Heavy",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -631,9 +670,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K Heavy",
               "post_script_name": "SourceHanSansK-Heavy",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -645,9 +684,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC Heavy",
               "post_script_name": "SourceHanSansSC-Heavy",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -659,9 +698,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC Heavy",
               "post_script_name": "SourceHanSansTC-Heavy",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -678,9 +717,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC Light",
               "post_script_name": "SourceHanSansHC-Light",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -692,9 +731,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K Light",
               "post_script_name": "SourceHanSansK-Light",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -706,9 +745,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans Light",
               "post_script_name": "SourceHanSans-Light",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -720,9 +759,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC Light",
               "post_script_name": "SourceHanSansSC-Light",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -734,9 +773,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC Light",
               "post_script_name": "SourceHanSansTC-Light",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -753,9 +792,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC Medium",
               "post_script_name": "SourceHanSansHC-Medium",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -767,9 +806,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K Medium",
               "post_script_name": "SourceHanSansK-Medium",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -781,9 +820,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans Medium",
               "post_script_name": "SourceHanSans-Medium",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -795,9 +834,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC Medium",
               "post_script_name": "SourceHanSansSC-Medium",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -809,9 +848,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC Medium",
               "post_script_name": "SourceHanSansTC-Medium",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -828,9 +867,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC Normal",
               "post_script_name": "SourceHanSansHC-Normal",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -842,9 +881,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K Normal",
               "post_script_name": "SourceHanSansK-Normal",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -856,9 +895,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans Normal",
               "post_script_name": "SourceHanSans-Normal",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -870,9 +909,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC Normal",
               "post_script_name": "SourceHanSansSC-Normal",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -884,9 +923,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC Normal",
               "post_script_name": "SourceHanSansTC-Normal",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }
@@ -903,9 +942,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans",
               "post_script_name": "SourceHanSans-Regular",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -917,9 +956,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans HC",
               "post_script_name": "SourceHanSansHC-Regular",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -931,9 +970,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans K",
               "post_script_name": "SourceHanSansK-Regular",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -945,9 +984,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans SC",
               "post_script_name": "SourceHanSansSC-Regular",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         },
@@ -959,9 +998,9 @@
               "type": "Regular",
               "full_name": "Source Han Sans TC",
               "post_script_name": "SourceHanSansTC-Regular",
-              "version": "2.000;hotconv 1.0.107;makeotfexe 2.5.65593",
-              "copyright": "© 2014, 2015, 2018 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-              "description": "Dr. Ken Lunde (project architect, glyph set definition & overall production); Masataka HATTORI 服部正貴 (production & ideograph elements)"
+              "version": "2.005;addfeatures 5.0.0b21",
+              "copyright": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+              "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
             }
           ]
         }

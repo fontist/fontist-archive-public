@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-24T09:57:56Z",
+  "generated_at": "2026-12-01T09:41:35Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-29351-gmdt7w/extracted/archive/AssetData/TiroSanskrit.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-25305-5i98ed/extracted/archive/AssetData/TiroSanskrit.ttc",
     "source_sha256": "09ca30e3317dccc8b9ab25fba69b915297be9d746d4a0862517eb51cd55d706d",
     "source_format": "otc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 2,
     "family_name": "Tiro Devanagari Sanskrit",
-    "subfamily_name": "Italic",
-    "full_name": "Tiro Devanagari Sanskrit Italic",
-    "postscript_name": "TiroDevaSanskrit-Italic",
+    "subfamily_name": "Regular",
+    "full_name": "Tiro Devanagari Sanskrit",
+    "postscript_name": "TiroDevaSanskrit",
     "version": "20.0d1e2",
     "font_revision": 1.1999969482421875,
     "weight_class": 400,
     "width_class": 5,
-    "italic": true,
+    "italic": null,
     "bold": null,
     "panose": "2 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 557,
@@ -337,9 +337,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:57:56Z"
+    "generated_at": "2026-12-01T09:41:35Z"
   },
   "totals": {
     "assigned_codepoints_total": 2073,

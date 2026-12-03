@@ -1,0 +1,85 @@
+{
+  "formula_path": "macos/font6/druk_bold.yml",
+  "faces": [
+    {
+      "ps_name": "Druk-BoldItalic",
+      "family_name": "Druk Bold",
+      "type": "Italic",
+      "font_file": "Druk.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Druk-Bold",
+      "family_name": "Druk Bold",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "Druk-Heavy",
+      "family_name": "Druk Heavy",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 2,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "Druk-MediumItalic",
+      "family_name": "Druk Medium",
+      "type": "Italic",
+      "font_file": "Druk.ttc",
+      "font_index": 4,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Druk-Medium",
+      "family_name": "Druk Medium",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 3,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "Druk-SuperItalic",
+      "family_name": "Druk Super",
+      "type": "Italic",
+      "font_file": "Druk.ttc",
+      "font_index": 6,
+      "weight_class": 1000
+    },
+    {
+      "ps_name": "Druk-Super",
+      "family_name": "Druk Super",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 5,
+      "weight_class": 1000
+    },
+    {
+      "ps_name": "DrukWide-Bold",
+      "family_name": "Druk Wide Bold",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 8,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DrukWide-BoldItalic",
+      "family_name": "Druk Wide Bold Italic",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 9,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "DrukWide-MediumItalic",
+      "family_name": "Druk Wide Medium Italic",
+      "type": "Regular",
+      "font_file": "Druk.ttc",
+      "font_index": 7,
+      "weight_class": 400
+    }
+  ]
+}

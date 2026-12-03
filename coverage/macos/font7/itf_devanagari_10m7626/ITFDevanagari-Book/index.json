@@ -1,38 +1,30 @@
 {
-  "generated_at": "2026-07-24T09:39:46Z",
+  "generated_at": "2026-12-01T09:23:30Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-2242-u9dy8h/extracted/archive/AssetData/ITFDevanagari.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-97832-a2ghnp/extracted/archive/AssetData/ITFDevanagari.ttc",
     "source_sha256": "e44ae933a94cee4ab67f950e6d4aca342e7380eb701226fda67b15f523bc7b36",
     "source_format": "otc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 10,
     "family_name": "ITF Devanagari",
-    "subfamily_name": "Bold",
-    "full_name": "ITFDevanagari-Bold",
-    "postscript_name": "ITFDevanagari-Bold",
+    "subfamily_name": "Book",
+    "full_name": "ITFDevanagari-Book",
+    "postscript_name": "ITFDevanagari-Book",
     "version": "20.0d1e2",
-    "font_revision": 1.300994873046875,
-    "weight_class": 700,
+    "font_revision": 1.0919952392578125,
+    "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "0 0 8 0 0 0 0 0 0 0",
-    "total_codepoints": 201,
-    "total_glyphs": 1053,
+    "panose": "2 0 0 0 0 0 0 0 0 0",
+    "total_codepoints": 199,
+    "total_glyphs": 1049,
     "cmap_subtables": [
       4,
       6
     ],
     "codepoint_ranges": [
-      {
-        "first_cp": 0,
-        "last_cp": 0
-      },
-      {
-        "first_cp": 13,
-        "last_cp": 13
-      },
       {
         "first_cp": 32,
         "last_cp": 35
@@ -162,13 +154,13 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:39:46Z"
+    "generated_at": "2026-12-01T09:23:30Z"
   },
   "totals": {
     "assigned_codepoints_total": 1041,
-    "covered_codepoints_total": 201,
+    "covered_codepoints_total": 199,
     "blocks_touched": 9,
     "blocks_complete": 1,
     "blocks_partial": 8,
@@ -180,8 +172,8 @@
       "plane": 0,
       "blocks_total": 9,
       "assigned_total": 1041,
-      "covered_total": 201,
-      "coverage_percent": 19.31
+      "covered_total": 199,
+      "coverage_percent": 19.12
     }
   ],
   "block_summaries": [
@@ -192,11 +184,12 @@
       "range": "U+0000–U+007F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 40,
-      "missing_count": 88,
-      "coverage_percent": 31.25,
+      "covered_count": 38,
+      "missing_count": 90,
+      "coverage_percent": 29.69,
       "status": "PARTIAL",
       "missing_codepoints": [
+        0,
         1,
         2,
         3,
@@ -209,6 +202,7 @@
         10,
         11,
         12,
+        13,
         14,
         15,
         16,
@@ -1175,8 +1169,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 73,
-      "coverage_percent": 0.8,
+      "covered_total": 71,
+      "coverage_percent": 0.78,
       "status": "PARTIAL"
     }
   ]

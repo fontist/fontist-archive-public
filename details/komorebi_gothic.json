@@ -14,7 +14,8 @@
         "https://modi.jpn.org/download/MODI_komorebi-gothic_2018_0501.zip"
       ],
       "sha256": "fec7889130f31e84e613bd91883a1929aab791b09d751c0be27a63ff3330625b",
-      "file_size": 4219459
+      "file_size": 4219459,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "post_script_name": "komorebi-gothic",
           "version": "1.02.20180501",
           "copyright": "Author: HORAI Wataru. License: This font is a free software. Unlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially. THIS FONT IS PROVIDED \"AS IS\" WITHOUT WARRANTY.",
-          "font": "komorebi-gothic.ttf"
+          "font": "komorebi-gothic.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -42,7 +46,10 @@
           "post_script_name": "komorebi-gothic-P",
           "version": "1.02.20180501",
           "copyright": "Author: HORAI Wataru. License: This font is a free software. Unlimited permission is granted to use, copy, and distribute it, with or without modification, either commercially and noncommercially. THIS FONT IS PROVIDED \"AS IS\" WITHOUT WARRANTY.",
-          "font": "komorebi-gothic-P.ttf"
+          "font": "komorebi-gothic-P.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

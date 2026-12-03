@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/iowan_old_style_black_10m11177.yml",
+  "faces": [
+    {
+      "ps_name": "IowanOldStyle-Titling",
+      "family_name": "Iowan Old Style",
+      "type": "Titling",
+      "font_file": "IowanOldStyleComplement.ttc",
+      "font_index": 2,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "IowanOldStyle-BlackItalic",
+      "family_name": "Iowan Old Style Black",
+      "type": "Italic",
+      "font_file": "IowanOldStyleComplement.ttc",
+      "font_index": 1,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "IowanOldStyle-Black",
+      "family_name": "Iowan Old Style Black",
+      "type": "Regular",
+      "font_file": "IowanOldStyleComplement.ttc",
+      "font_index": 0,
+      "weight_class": 900
+    }
+  ]
+}

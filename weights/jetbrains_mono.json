@@ -1,0 +1,261 @@
+{
+  "formula_path": "jetbrains_mono.yml",
+  "faces": [
+    {
+      "ps_name": "JetBrainsMono-Bold",
+      "family_name": "JetBrains Mono",
+      "type": "Bold",
+      "font_file": "JetBrainsMono-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "JetBrainsMono-BoldItalic",
+      "family_name": "JetBrains Mono",
+      "type": "Bold Italic",
+      "font_file": "JetBrainsMono-BoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "JetBrainsMono-Italic",
+      "family_name": "JetBrains Mono",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "JetBrainsMono-Regular",
+      "family_name": "JetBrains Mono",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "JetBrainsMono-ExtraBoldItalic",
+      "family_name": "JetBrains Mono ExtraBold",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-ExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "JetBrainsMono-ExtraBold",
+      "family_name": "JetBrains Mono ExtraBold",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-ExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "JetBrainsMono-ExtraLightItalic",
+      "family_name": "JetBrains Mono ExtraLight",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-ExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "JetBrainsMono-ExtraLight",
+      "family_name": "JetBrains Mono ExtraLight",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "JetBrainsMono-LightItalic",
+      "family_name": "JetBrains Mono Light",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-LightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "JetBrainsMono-Light",
+      "family_name": "JetBrains Mono Light",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "JetBrainsMono-MediumItalic",
+      "family_name": "JetBrains Mono Medium",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-MediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "JetBrainsMono-Medium",
+      "family_name": "JetBrains Mono Medium",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Bold",
+      "family_name": "JetBrains Mono NL",
+      "type": "Bold",
+      "font_file": "JetBrainsMonoNL-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-BoldItalic",
+      "family_name": "JetBrains Mono NL",
+      "type": "Bold Italic",
+      "font_file": "JetBrainsMonoNL-BoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Italic",
+      "family_name": "JetBrains Mono NL",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-Italic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Regular",
+      "family_name": "JetBrains Mono NL",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-ExtraBoldItalic",
+      "family_name": "JetBrains Mono NL ExtraBold",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-ExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-ExtraBold",
+      "family_name": "JetBrains Mono NL ExtraBold",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-ExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-ExtraLightItalic",
+      "family_name": "JetBrains Mono NL ExtraLight",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-ExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-ExtraLight",
+      "family_name": "JetBrains Mono NL ExtraLight",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-LightItalic",
+      "family_name": "JetBrains Mono NL Light",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-LightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Light",
+      "family_name": "JetBrains Mono NL Light",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-MediumItalic",
+      "family_name": "JetBrains Mono NL Medium",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-MediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Medium",
+      "family_name": "JetBrains Mono NL Medium",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-SemiBoldItalic",
+      "family_name": "JetBrains Mono NL SemiBold",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-SemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-SemiBold",
+      "family_name": "JetBrains Mono NL SemiBold",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-SemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-ThinItalic",
+      "family_name": "JetBrains Mono NL Thin",
+      "type": "Italic",
+      "font_file": "JetBrainsMonoNL-ThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "JetBrainsMonoNL-Thin",
+      "family_name": "JetBrains Mono NL Thin",
+      "type": "Regular",
+      "font_file": "JetBrainsMonoNL-Thin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "JetBrainsMono-SemiBoldItalic",
+      "family_name": "JetBrains Mono SemiBold",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-SemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "JetBrainsMono-SemiBold",
+      "family_name": "JetBrains Mono SemiBold",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-SemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "JetBrainsMono-ThinItalic",
+      "family_name": "JetBrains Mono Thin",
+      "type": "Italic",
+      "font_file": "JetBrainsMono-ThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "JetBrainsMono-Thin",
+      "family_name": "JetBrains Mono Thin",
+      "type": "Regular",
+      "font_file": "JetBrainsMono-Thin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

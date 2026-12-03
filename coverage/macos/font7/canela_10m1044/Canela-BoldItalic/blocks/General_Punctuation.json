@@ -5,9 +5,9 @@
   "range": "U+2000–U+206F",
   "plane": 0,
   "total_assigned": 111,
-  "covered_count": 16,
-  "missing_count": 95,
-  "coverage_percent": 14.41,
+  "covered_count": 17,
+  "missing_count": 94,
+  "coverage_percent": 15.32,
   "status": "PARTIAL",
   "missing_codepoints": [
     8192,
@@ -19,7 +19,6 @@
     8198,
     8199,
     8200,
-    8201,
     8202,
     8203,
     8204,
@@ -107,6 +106,7 @@
     8303
   ],
   "covered_codepoints": [
+    8201,
     8211,
     8212,
     8216,

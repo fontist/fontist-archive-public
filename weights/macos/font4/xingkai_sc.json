@@ -1,0 +1,37 @@
+{
+  "formula_path": "macos/font4/xingkai_sc.yml",
+  "faces": [
+    {
+      "ps_name": "STXingkaiSC-Bold",
+      "family_name": "Xingkai SC",
+      "type": "Bold",
+      "font_file": "Xingkai.ttc",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "STXingkaiSC-Light",
+      "family_name": "Xingkai SC",
+      "type": "Light",
+      "font_file": "Xingkai.ttc",
+      "font_index": 2,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "STXingkaiTC-Bold",
+      "family_name": "Xingkai TC",
+      "type": "Bold",
+      "font_file": "Xingkai.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "STXingkaiTC-Light",
+      "family_name": "Xingkai TC",
+      "type": "Light",
+      "font_file": "Xingkai.ttc",
+      "font_index": 3,
+      "weight_class": 300
+    }
+  ]
+}

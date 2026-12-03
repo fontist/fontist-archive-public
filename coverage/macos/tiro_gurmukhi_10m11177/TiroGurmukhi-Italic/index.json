@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-07-24T11:04:39Z",
+  "generated_at": "2026-12-01T10:42:33Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-31499-3evysn/extracted/archive/AssetData/TiroGurmukhi.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-19163-vlk7i9/extracted/archive/AssetData/TiroGurmukhi.ttc",
     "source_sha256": "f82c299130b8de6da87adec1400f9c93e7b0dd3333dd144536155e23ac1046d8",
     "source_format": "otc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 2,
     "family_name": "Tiro Gurmukhi",
-    "subfamily_name": "Regular",
-    "full_name": "Tiro Gurmukhi",
-    "postscript_name": "TiroGurmukhi",
+    "subfamily_name": "Italic",
+    "full_name": "Tiro Gurmukhi Italic",
+    "postscript_name": "TiroGurmukhi-Italic",
     "version": "20.0d1e2",
     "font_revision": 1.1999969482421875,
     "weight_class": 400,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
     "panose": "2 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 467,
@@ -382,9 +382,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T11:04:39Z"
+    "generated_at": "2026-12-01T10:42:33Z"
   },
   "totals": {
     "assigned_codepoints_total": 2133,

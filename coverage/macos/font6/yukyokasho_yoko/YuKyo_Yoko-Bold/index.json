@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T09:26:15Z",
+  "generated_at": "2026-12-01T09:10:37Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-85266-15bvls/extracted/archive/AssetData/Kyokasho.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-81729-ombmrm/extracted/archive/AssetData/Kyokasho.ttc",
     "source_sha256": "7c5875a0fc2ee03733890e8df100fc566daf8adc801d0ca05cbce4eaf5163b0b",
     "source_format": "otc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 4,
-    "family_name": "YuKyokasho",
-    "subfamily_name": "Medium",
-    "full_name": "YuKyokasho Medium",
-    "postscript_name": "YuKyo-Medium",
+    "family_name": "YuKyokasho Yoko",
+    "subfamily_name": "Bold",
+    "full_name": "YuKyokasho Yoko Bold",
+    "postscript_name": "YuKyo_Yoko-Bold",
     "version": "16.0d1e6",
     "font_revision": 5.20098876953125,
-    "weight_class": 500,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 0 5 0 0 0 0 0 0 0",
+    "bold": true,
+    "panose": "2 0 7 0 0 0 0 0 0 0",
     "total_codepoints": 8503,
     "total_glyphs": 10932,
     "cmap_subtables": [
@@ -17648,9 +17648,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T09:26:16Z"
+    "generated_at": "2026-12-01T09:10:38Z"
   },
   "totals": {
     "assigned_codepoints_total": 82793,

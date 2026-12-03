@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/intel_one_mono.yml",
+  "faces": [
+    {
+      "ps_name": "IntelOneMono-Light",
+      "family_name": "Intel One Mono",
+      "type": "Regular",
+      "font_file": "IntelOneMono[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "IntelOneMono-LightItalic",
+      "family_name": "Intel One Mono",
+      "type": "Italic",
+      "font_file": "IntelOneMono-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 300
+    }
+  ]
+}

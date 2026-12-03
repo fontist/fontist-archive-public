@@ -1,0 +1,29 @@
+{
+  "formula_path": "macos/font3/snell_roundhand.yml",
+  "faces": [
+    {
+      "ps_name": "SnellRoundhand-Black",
+      "family_name": "Snell Roundhand",
+      "type": "Black",
+      "font_file": "SnellRoundhand.ttc",
+      "font_index": 2,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SnellRoundhand-Bold",
+      "family_name": "Snell Roundhand",
+      "type": "Bold",
+      "font_file": "SnellRoundhand.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SnellRoundhand",
+      "family_name": "Snell Roundhand",
+      "type": "Regular",
+      "font_file": "SnellRoundhand.ttc",
+      "font_index": 0,
+      "weight_class": 500
+    }
+  ]
+}

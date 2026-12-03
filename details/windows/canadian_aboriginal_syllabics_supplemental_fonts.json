@@ -1,0 +1,31 @@
+{
+  "slug": "windows/canadian_aboriginal_syllabics_supplemental_fonts",
+  "name": "Canadian Aboriginal Syllabics Supplemental Fonts",
+  "description": "Canadian Aboriginal Syllabics Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "canadian_aboriginal_syllabics_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Cans~~~und-CANS~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Euphemia",
+      "styles": [
+        {
+          "family_name": "Euphemia",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Euphemia.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

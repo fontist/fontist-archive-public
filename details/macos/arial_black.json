@@ -14,7 +14,8 @@
         "http://updates-http.cdn-apple.com/2019/ios/041-71823-20190919-727D8F22-D598-11E9-BBB9-A15472111DF7/com_apple_MobileAsset_Font6/40feaefe4b32720128c3305ecc919693bd6d869c.zip"
       ],
       "sha256": "291c9c5f2336cf0ee7c627be83de60ac32eb866637e35515fb04ae7a72151e32",
-      "file_size": 75079
+      "file_size": 75079,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "version": "5.00.1x",
           "copyright": "C 2006 The Monotype Corporation. All Rights Reserved.",
           "description": "Monotype Drawing Office 1982. A contemporary sans serif design, Arial contains more humanist characteristics than many of its predecessors and as such is more in tune with the mood of the last decades of the twentieth century. The overall treatment of curves is softer and fuller than in most industrial-style sans serif faces. Terminal strokes are cut on the diagonal which helps to give the face a less mechanical appearance. Arial is an extremely versatile family of typefaces which can be used with equal success for text setting in reports, presentations, magazines etc, and for display use in newspapers, advertising and promotions.",
-          "font": "ariblk.ttf"
+          "font": "ariblk.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

@@ -5,11 +5,12 @@
   "range": "U+0000–U+007F",
   "plane": 0,
   "total_assigned": 128,
-  "covered_count": 97,
-  "missing_count": 31,
-  "coverage_percent": 75.78,
+  "covered_count": 96,
+  "missing_count": 32,
+  "coverage_percent": 75.0,
   "status": "PARTIAL",
   "missing_codepoints": [
+    0,
     1,
     2,
     3,
@@ -43,7 +44,6 @@
     127
   ],
   "covered_codepoints": [
-    0,
     13,
     32,
     33,

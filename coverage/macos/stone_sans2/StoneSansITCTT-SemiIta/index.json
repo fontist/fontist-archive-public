@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T11:03:37Z",
+  "generated_at": "2026-12-01T10:41:43Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-31499-lbdfbs/extracted/archive/AssetData/StoneSans.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-19163-7is76p/extracted/archive/AssetData/StoneSans.ttc",
     "source_sha256": "81636533ad9db303e260393b3c9a0223519483296e4f3ef1c35481167f3d2449",
     "source_format": "ttc",
-    "font_index": 2,
+    "font_index": 1,
     "num_fonts_in_source": 3,
-    "family_name": "Stone Sans ITC TT",
-    "subfamily_name": "Bold",
-    "full_name": "Stone Sans ITC TT Bold",
-    "postscript_name": "StoneSansITCTT-Bold",
+    "family_name": "Stone Sans Sem ITC TT",
+    "subfamily_name": "SemiIta",
+    "full_name": "Stone Sans Sem ITC TT SemiIta",
+    "postscript_name": "StoneSansITCTT-SemiIta",
     "version": "16.0d1e1",
     "font_revision": 1.0,
-    "weight_class": 700,
+    "weight_class": 600,
     "width_class": 5,
-    "italic": null,
-    "bold": true,
-    "panose": "0 0 7 0 0 0 0 0 0 0",
+    "italic": true,
+    "bold": null,
+    "panose": "0 0 6 0 0 0 0 0 0 0",
     "total_codepoints": 705,
     "total_glyphs": 759,
     "cmap_subtables": [
@@ -354,9 +354,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T11:03:37Z"
+    "generated_at": "2026-12-01T10:41:43Z"
   },
   "totals": {
     "assigned_codepoints_total": 8588,

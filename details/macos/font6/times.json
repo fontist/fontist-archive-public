@@ -13,7 +13,8 @@
         "http://updates-http.cdn-apple.com/2019/ios/041-71823-20190919-727D8F22-D598-11E9-BBB9-A15472111DF7/com_apple_MobileAsset_Font6/a918dd307d9dbb4381903642052494b5d4c1f1b8.zip"
       ],
       "sha256": "ce136c2627e90515ffcf3e6ef3934ca996ff7831a4f1abe3d42a5cba01183e50",
-      "file_size": 399115
+      "file_size": 399115,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Times Bold",
               "post_script_name": "Times-Bold",
               "version": "15.0d2e1",
-              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc."
+              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Times",
@@ -38,7 +42,10 @@
               "full_name": "Times Bold Italic",
               "post_script_name": "Times-BoldItalic",
               "version": "15.0d2e1",
-              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc."
+              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Times",
@@ -46,7 +53,10 @@
               "full_name": "Times Italic",
               "post_script_name": "Times-Italic",
               "version": "15.0d2e1",
-              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc."
+              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Times",
@@ -54,7 +64,10 @@
               "full_name": "Times Roman",
               "post_script_name": "Times-Roman",
               "version": "15.0d2e1",
-              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc."
+              "copyright": "� 1990-99 Apple Computer Inc. � 1981 Linotype AG  � 1990-91 Type Solutions Inc. � 1990-91 The Font Bureau Inc.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

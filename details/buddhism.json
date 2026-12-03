@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260504065116/https://fontopo.com/fontdata/5fonts.zip"
       ],
       "sha256": "d72c18c782bcf9b2b6f93d8d7d442036f8a5c95ef1b9343f3554aeb166a016ca",
-      "file_size": 42134
+      "file_size": 42134,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "post_script_name": "Buddhism-Regular",
           "version": "1.100",
           "copyright": "No Rights Reserved",
-          "font": "Buddhism-Regular.ttf"
+          "font": "Buddhism-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -43,7 +47,10 @@
           "post_script_name": "Flower-Regular",
           "version": "1.100",
           "copyright": "No Rights Reserved.",
-          "font": "Flower-Regular.ttf"
+          "font": "Flower-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -57,7 +64,10 @@
           "post_script_name": "HappyHoliday15px-Regular",
           "version": "1.100",
           "copyright": "No Rights Reserved.",
-          "font": "HappyHoliday15px-Regular.ttf"
+          "font": "HappyHoliday15px-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -71,7 +81,10 @@
           "post_script_name": "TokyoFuture-Regular",
           "version": "1.100",
           "copyright": "No Rights Reserved.",
-          "font": "TokyoFuture-Regular.ttf"
+          "font": "TokyoFuture-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     },
@@ -85,7 +98,10 @@
           "post_script_name": "Waterdrop-Regular",
           "version": "1.100",
           "copyright": "No Rights Reserved.",
-          "font": "Waterdrop-Regular.ttf"
+          "font": "Waterdrop-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

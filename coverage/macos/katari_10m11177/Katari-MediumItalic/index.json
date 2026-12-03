@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T10:40:58Z",
+  "generated_at": "2026-12-01T10:21:58Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-77087-1nq2j6/extracted/archive/AssetData/Katari.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-69728-md5g81/extracted/archive/AssetData/Katari.ttc",
     "source_sha256": "880885008aa860c66fe7c327f23b826f37652c3a4614058d5d41289405c86cae",
     "source_format": "otc",
-    "font_index": 6,
+    "font_index": 3,
     "num_fonts_in_source": 8,
     "family_name": "Katari",
-    "subfamily_name": "Black",
-    "full_name": "Katari Black",
-    "postscript_name": "Katari-Black",
+    "subfamily_name": "Medium Italic",
+    "full_name": "Katari Medium Italic",
+    "postscript_name": "Katari-MediumItalic",
     "version": "20.0d1e3",
     "font_revision": 1.001007080078125,
-    "weight_class": 900,
+    "weight_class": 500,
     "width_class": 5,
-    "italic": null,
+    "italic": true,
     "bold": null,
-    "panose": "0 0 10 0 0 0 0 0 0 0",
+    "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 730,
     "total_glyphs": 1809,
     "cmap_subtables": [
@@ -333,9 +333,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T10:40:58Z"
+    "generated_at": "2026-12-01T10:21:59Z"
   },
   "totals": {
     "assigned_codepoints_total": 8683,

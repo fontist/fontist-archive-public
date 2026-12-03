@@ -13,7 +13,8 @@
         "https://master.dl.sourceforge.net/project/corefonts/OldFiles/IELPKTH.CAB"
       ],
       "sha256": "c1be3fb8f0042570be76ec6daa03a99142c88367c1bc810240b85827c715961a",
-      "file_size": 411248
+      "file_size": 411248,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -28,7 +29,10 @@
           "version": "2.60",
           "copyright": "Typeface and data © 1995-1999 Microsoft Corporation. All Rights Reserved.",
           "description": "Tahoma is one of Microsoft's new sans serif typeface families. It consists of two Windows TrueType fonts (regular and bold), and was created to address the challenges of on-screen display, particularly at small sizes in dialog boxes and menus.",
-          "font": "tahoma.ttf"
+          "font": "tahoma.ttf",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Tahoma",
@@ -38,7 +42,10 @@
           "version": "2.60",
           "copyright": "Typeface and data © 1995-1999 Microsoft Corporation. All Rights Reserved.",
           "description": "Tahoma is one of Microsoft's new sans serif typeface families. It consists of two Windows TrueType fonts (regular and bold), and was created to address the challenges of on-screen display, particularly at small sizes in dialog boxes and menus.",
-          "font": "tahomabd.ttf"
+          "font": "tahomabd.ttf",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

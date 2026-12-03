@@ -5,9 +5,9 @@
   "range": "U+2B00–U+2BFF",
   "plane": 0,
   "total_assigned": 254,
-  "covered_count": 4,
-  "missing_count": 250,
-  "coverage_percent": 1.57,
+  "covered_count": 3,
+  "missing_count": 251,
+  "coverage_percent": 1.18,
   "status": "PARTIAL",
   "missing_codepoints": [
     11008,
@@ -33,6 +33,7 @@
     11031,
     11032,
     11033,
+    11034,
     11035,
     11036,
     11037,
@@ -264,7 +265,6 @@
   "covered_codepoints": [
     11013,
     11014,
-    11015,
-    11034
+    11015
   ]
 }

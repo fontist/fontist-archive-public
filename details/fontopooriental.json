@@ -15,7 +15,8 @@
         "https://web.archive.org/web/20260504064521/https://fontopo.com/fontdata/oriental.zip"
       ],
       "sha256": "02e86fbbe2fc2688ac84b9cba51832712b67d1b8bc896bb8a477efe54868c7cd",
-      "file_size": 6518
+      "file_size": 6518,
+      "format": "otf"
     }
   },
   "fonts": [
@@ -29,7 +30,10 @@
           "post_script_name": "FontopoORIENTAL",
           "version": "1.00",
           "copyright": "Fontopo",
-          "font": "FontopoORIENTAL.otf"
+          "font": "FontopoORIENTAL.otf",
+          "formats": [
+            "otf"
+          ]
         }
       ]
     }

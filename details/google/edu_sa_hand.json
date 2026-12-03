@@ -4,50 +4,44 @@
   "description": "Edu SA Hand font family",
   "homepage": "https://fonts.google.com/specimen/Edu+SA+Hand",
   "copyright": "Copyright 2023 The SA School Hand Australia Project Authors (https://github.com/SorkinType/SASchoolHandAustralia)",
-  "spdx_license": "OFL-1.1-no-RFN",
+  "spdx_license": "SIL Open Font License v1.1",
   "license_url": "https://scripts.sil.org/OFL",
-  "redistributable": true,
-  "source_format": "woff2",
+  "redistributable": false,
+  "source_format": "ttf",
   "resources": {
-    "woff2_variable": {
+    "ttf_static": {
       "source": "google",
       "family": "Edu SA Hand",
       "files": [
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymu0SE55OZgw.woff2"
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymvkSE55OZgw.ttf"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymu0SE55OZgw.woff2",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymu0SE55OZgw.woff2"
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymvkSE55OZgw.ttf",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymvkSE55OZgw.ttf"
       ],
-      "format": "woff2",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "ttf"
     },
-    "ttf_variable": {
+    "woff2_static": {
       "source": "google",
       "family": "Edu SA Hand",
       "files": [
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymvkSE55OZgw.ttf"
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymu0SE55OZgw.woff2"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymvkSE55OZgw.ttf",
-        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymvkSE55OZgw.ttf"
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymu0SE55OZgw.woff2",
+        "https://fonts.gstatic.com/s/edusahand/v3/memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymu0SE55OZgw.woff2"
       ],
-      "format": "ttf",
-      "variable_axes": [
-        "wght"
-      ]
+      "format": "woff2"
     }
   },
   "fonts": [
@@ -62,8 +56,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The SA School Hand Australia Project Authors (https://github.com/SorkinType/SASchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXlWumvkSE55OZgw.ttf",
+          "variable_font": false,
+          "font": "EduSAHand-Regular.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -77,8 +71,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The SA School Hand Australia Project Authors (https://github.com/SorkinType/SASchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXcmymvkSE55OZgw.ttf",
+          "variable_font": false,
+          "font": "EduSAHand-Bold.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -97,8 +91,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The SA School Hand Australia Project Authors (https://github.com/SorkinType/SASchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXp2umvkSE55OZgw.ttf",
+          "variable_font": false,
+          "font": "EduSAHand-Medium.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -117,8 +111,8 @@
           "version": "2.000",
           "copyright": "Copyright 2023 The SA School Hand Australia Project Authors (https://github.com/SorkinType/SASchoolHandAustralia)",
           "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
-          "variable_font": true,
-          "font": "memtYaOmw37C-ogAJfd7NocVXTy8nx2cmqvXS2ymvkSE55OZgw.ttf",
+          "variable_font": false,
+          "font": "EduSAHand-SemiBold.ttf",
           "formats": [
             "ttf",
             "woff2"

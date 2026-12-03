@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2024/mobileassets/062-14283/992898D8-65BC-436B-B9F9-EB2D576A24BC/com_apple_MobileAsset_Font7/260d53505f899f288e15cf5f31fa90d6be4747fb.zip"
       ],
       "sha256": "f6ba9895c19243f0db42fd8c90021ca94e205ae6abf9620f313694950748813e",
-      "file_size": 112161
+      "file_size": 112161,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Kannada MN Bold",
               "post_script_name": "KannadaMN-Bold",
               "version": "20.0d1e2",
-              "copyright": "Copyright (c) 2009 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2009 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Kannada MN",
@@ -38,7 +42,10 @@
               "full_name": "Kannada MN",
               "post_script_name": "KannadaMN",
               "version": "20.0d1e2",
-              "copyright": "Copyright (c) 2009 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved."
+              "copyright": "Copyright (c) 2009 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

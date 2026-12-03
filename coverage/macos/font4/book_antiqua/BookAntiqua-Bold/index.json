@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-07-24T08:55:13Z",
+  "generated_at": "2026-12-01T08:41:51Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-43632-2jd4xp/extracted/archive/AssetData/BookAntiqua.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-42170-zi4q0j/extracted/archive/AssetData/BookAntiqua.ttc",
     "source_sha256": "baa72d85c6d101a89a4e1392031aa51307c17bb0a96187b237e82efec5671cf2",
     "source_format": "ttc",
-    "font_index": 0,
+    "font_index": 1,
     "num_fonts_in_source": 4,
     "family_name": "Book Antiqua",
-    "subfamily_name": "Regular",
-    "full_name": "Book Antiqua",
-    "postscript_name": "BookAntiqua",
+    "subfamily_name": "Bold",
+    "full_name": "Book Antiqua Bold",
+    "postscript_name": "BookAntiqua-Bold",
     "version": "13.0d1e2",
     "font_revision": 2.0359954833984375,
-    "weight_class": 400,
+    "weight_class": 700,
     "width_class": 5,
     "italic": null,
-    "bold": null,
-    "panose": "2 4 5 2 5 3 5 3 3 4",
+    "bold": true,
+    "panose": "2 4 8 2 5 3 5 3 3 4",
     "total_codepoints": 671,
     "total_glyphs": 669,
     "cmap_subtables": [
@@ -410,9 +410,9 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:55:13Z"
+    "generated_at": "2026-12-01T08:41:51Z"
   },
   "totals": {
     "assigned_codepoints_total": 9240,

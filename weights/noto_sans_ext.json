@@ -1,0 +1,549 @@
+{
+  "formula_path": "noto_sans_ext.yml",
+  "faces": [
+    {
+      "ps_name": "NotoSans-BlackItalic",
+      "family_name": "Noto Sans Black",
+      "type": "Italic",
+      "font_file": "NotoSans-BlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-Black",
+      "family_name": "Noto Sans Black",
+      "type": "Regular",
+      "font_file": "NotoSans-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-CondensedBold",
+      "family_name": "Noto Sans Condensed",
+      "type": "Bold",
+      "font_file": "NotoSans-CondensedBold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-CondensedBoldItalic",
+      "family_name": "Noto Sans Condensed",
+      "type": "Bold Italic",
+      "font_file": "NotoSans-CondensedBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-CondensedItalic",
+      "family_name": "Noto Sans Condensed",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedItalic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-Condensed",
+      "family_name": "Noto Sans Condensed",
+      "type": "Regular",
+      "font_file": "NotoSans-Condensed.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-CondensedBlackItalic",
+      "family_name": "Noto Sans Condensed Black",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedBlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-CondensedBlack",
+      "family_name": "Noto Sans Condensed Black",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedBlack.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-CondensedExtraBoldItalic",
+      "family_name": "Noto Sans Condensed ExtraBold",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-CondensedExtraBold",
+      "family_name": "Noto Sans Condensed ExtraBold",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-CondensedExtraLightItalic",
+      "family_name": "Noto Sans Condensed ExtraLight",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-CondensedExtraLight",
+      "family_name": "Noto Sans Condensed ExtraLight",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-CondensedLightItalic",
+      "family_name": "Noto Sans Condensed Light",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-CondensedLight",
+      "family_name": "Noto Sans Condensed Light",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedLight.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-CondensedMediumItalic",
+      "family_name": "Noto Sans Condensed Medium",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedMediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-CondensedMedium",
+      "family_name": "Noto Sans Condensed Medium",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedMedium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-CondensedSemiBoldItalic",
+      "family_name": "Noto Sans Condensed SemiBold",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedSemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-CondensedSemiBold",
+      "family_name": "Noto Sans Condensed SemiBold",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedSemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-CondensedThinItalic",
+      "family_name": "Noto Sans Condensed Thin",
+      "type": "Italic",
+      "font_file": "NotoSans-CondensedThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-CondensedThin",
+      "family_name": "Noto Sans Condensed Thin",
+      "type": "Regular",
+      "font_file": "NotoSans-CondensedThin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-ExtraBoldItalic",
+      "family_name": "Noto Sans ExtraBold",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-ExtraBold",
+      "family_name": "Noto Sans ExtraBold",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedBold",
+      "family_name": "Noto Sans ExtraCondensed",
+      "type": "Bold",
+      "font_file": "NotoSans-ExtraCondensedBold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedBoldItalic",
+      "family_name": "Noto Sans ExtraCondensed",
+      "type": "Bold Italic",
+      "font_file": "NotoSans-ExtraCondensedBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedItalic",
+      "family_name": "Noto Sans ExtraCondensed",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedItalic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensed",
+      "family_name": "Noto Sans ExtraCondensed",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensed.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedBlackItalic",
+      "family_name": "Noto Sans ExtraCondensed Black",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedBlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedBlack",
+      "family_name": "Noto Sans ExtraCondensed Black",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedBlack.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedExtraBoldItalic",
+      "family_name": "Noto Sans ExtraCondensed ExtraBold",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedExtraBold",
+      "family_name": "Noto Sans ExtraCondensed ExtraBold",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedExtraLightItalic",
+      "family_name": "Noto Sans ExtraCondensed ExtraLight",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedExtraLight",
+      "family_name": "Noto Sans ExtraCondensed ExtraLight",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedLightItalic",
+      "family_name": "Noto Sans ExtraCondensed Light",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedLight",
+      "family_name": "Noto Sans ExtraCondensed Light",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedLight.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedMediumItalic",
+      "family_name": "Noto Sans ExtraCondensed Medium",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedMediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedMedium",
+      "family_name": "Noto Sans ExtraCondensed Medium",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedMedium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedSemiBoldItalic",
+      "family_name": "Noto Sans ExtraCondensed SemiBold",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedSemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedSemiBold",
+      "family_name": "Noto Sans ExtraCondensed SemiBold",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedSemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedThinItalic",
+      "family_name": "Noto Sans ExtraCondensed Thin",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraCondensedThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-ExtraCondensedThin",
+      "family_name": "Noto Sans ExtraCondensed Thin",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraCondensedThin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-ExtraLightItalic",
+      "family_name": "Noto Sans ExtraLight",
+      "type": "Italic",
+      "font_file": "NotoSans-ExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-ExtraLight",
+      "family_name": "Noto Sans ExtraLight",
+      "type": "Regular",
+      "font_file": "NotoSans-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-LightItalic",
+      "family_name": "Noto Sans Light",
+      "type": "Italic",
+      "font_file": "NotoSans-LightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-Light",
+      "family_name": "Noto Sans Light",
+      "type": "Regular",
+      "font_file": "NotoSans-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-MediumItalic",
+      "family_name": "Noto Sans Medium",
+      "type": "Italic",
+      "font_file": "NotoSans-MediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-Medium",
+      "family_name": "Noto Sans Medium",
+      "type": "Regular",
+      "font_file": "NotoSans-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-SemiBoldItalic",
+      "family_name": "Noto Sans SemiBold",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-SemiBold",
+      "family_name": "Noto Sans SemiBold",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedBold",
+      "family_name": "Noto Sans SemiCondensed",
+      "type": "Bold",
+      "font_file": "NotoSans-SemiCondensedBold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedBoldItalic",
+      "family_name": "Noto Sans SemiCondensed",
+      "type": "Bold Italic",
+      "font_file": "NotoSans-SemiCondensedBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedItalic",
+      "family_name": "Noto Sans SemiCondensed",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedItalic.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensed",
+      "family_name": "Noto Sans SemiCondensed",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensed.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedBlackItalic",
+      "family_name": "Noto Sans SemiCondensed Black",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedBlackItalic.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedBlack",
+      "family_name": "Noto Sans SemiCondensed Black",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedBlack.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedExtraBoldItalic",
+      "family_name": "Noto Sans SemiCondensed ExtraBold",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedExtraBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedExtraBold",
+      "family_name": "Noto Sans SemiCondensed ExtraBold",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedExtraBold.ttf",
+      "font_index": 0,
+      "weight_class": 800
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedExtraLightItalic",
+      "family_name": "Noto Sans SemiCondensed ExtraLight",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedExtraLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedExtraLight",
+      "family_name": "Noto Sans SemiCondensed ExtraLight",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedLightItalic",
+      "family_name": "Noto Sans SemiCondensed Light",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedLightItalic.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedLight",
+      "family_name": "Noto Sans SemiCondensed Light",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedLight.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedMediumItalic",
+      "family_name": "Noto Sans SemiCondensed Medium",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedMediumItalic.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedMedium",
+      "family_name": "Noto Sans SemiCondensed Medium",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedMedium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedSemiBoldItalic",
+      "family_name": "Noto Sans SemiCondensed SemiBold",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedSemiBoldItalic.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedSemiBold",
+      "family_name": "Noto Sans SemiCondensed SemiBold",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedSemiBold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedThinItalic",
+      "family_name": "Noto Sans SemiCondensed Thin",
+      "type": "Italic",
+      "font_file": "NotoSans-SemiCondensedThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-SemiCondensedThin",
+      "family_name": "Noto Sans SemiCondensed Thin",
+      "type": "Regular",
+      "font_file": "NotoSans-SemiCondensedThin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-ThinItalic",
+      "family_name": "Noto Sans Thin",
+      "type": "Italic",
+      "font_file": "NotoSans-ThinItalic.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    },
+    {
+      "ps_name": "NotoSans-Thin",
+      "family_name": "Noto Sans Thin",
+      "type": "Regular",
+      "font_file": "NotoSans-Thin.ttf",
+      "font_index": 0,
+      "weight_class": 100
+    }
+  ]
+}

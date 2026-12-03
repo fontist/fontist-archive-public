@@ -1,0 +1,589 @@
+{
+  "formula_path": "source.yml",
+  "faces": [
+    {
+      "ps_name": "SourceCodePro-Bold",
+      "family_name": "Source Code Pro",
+      "type": "Bold",
+      "font_file": "SourceCodePro-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceCodePro-BoldIt",
+      "family_name": "Source Code Pro",
+      "type": "Bold Italic",
+      "font_file": "SourceCodePro-BoldIt.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceCodePro-It",
+      "family_name": "Source Code Pro",
+      "type": "Italic",
+      "font_file": "SourceCodePro-It.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceCodePro-Regular",
+      "family_name": "Source Code Pro",
+      "type": "Regular",
+      "font_file": "SourceCodePro-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceCodePro-BlackIt",
+      "family_name": "Source Code Pro Black",
+      "type": "Italic",
+      "font_file": "SourceCodePro-BlackIt.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceCodePro-Black",
+      "family_name": "Source Code Pro Black",
+      "type": "Regular",
+      "font_file": "SourceCodePro-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceCodePro-ExtraLightIt",
+      "family_name": "Source Code Pro ExtraLight",
+      "type": "Italic",
+      "font_file": "SourceCodePro-ExtraLightIt.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceCodePro-ExtraLight",
+      "family_name": "Source Code Pro ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceCodePro-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceCodePro-LightIt",
+      "family_name": "Source Code Pro Light",
+      "type": "Italic",
+      "font_file": "SourceCodePro-LightIt.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceCodePro-Light",
+      "family_name": "Source Code Pro Light",
+      "type": "Regular",
+      "font_file": "SourceCodePro-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceCodePro-MediumIt",
+      "family_name": "Source Code Pro Medium",
+      "type": "Italic",
+      "font_file": "SourceCodePro-MediumIt.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceCodePro-Medium",
+      "family_name": "Source Code Pro Medium",
+      "type": "Regular",
+      "font_file": "SourceCodePro-Medium.ttf",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceCodePro-SemiboldIt",
+      "family_name": "Source Code Pro Semibold",
+      "type": "Italic",
+      "font_file": "SourceCodePro-SemiboldIt.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceCodePro-Semibold",
+      "family_name": "Source Code Pro Semibold",
+      "type": "Regular",
+      "font_file": "SourceCodePro-Semibold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceSansPro-Bold",
+      "family_name": "Source Sans Pro",
+      "type": "Bold",
+      "font_file": "SourceSansPro-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceSansPro-BoldIt",
+      "family_name": "Source Sans Pro",
+      "type": "Bold Italic",
+      "font_file": "SourceSansPro-BoldIt.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceSansPro-It",
+      "family_name": "Source Sans Pro",
+      "type": "Italic",
+      "font_file": "SourceSansPro-It.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceSansPro-Regular",
+      "family_name": "Source Sans Pro",
+      "type": "Regular",
+      "font_file": "SourceSansPro-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceSansPro-BlackIt",
+      "family_name": "Source Sans Pro Black",
+      "type": "Italic",
+      "font_file": "SourceSansPro-BlackIt.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceSansPro-Black",
+      "family_name": "Source Sans Pro Black",
+      "type": "Regular",
+      "font_file": "SourceSansPro-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceSansPro-ExtraLightIt",
+      "family_name": "Source Sans Pro ExtraLight",
+      "type": "Italic",
+      "font_file": "SourceSansPro-ExtraLightIt.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceSansPro-ExtraLight",
+      "family_name": "Source Sans Pro ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceSansPro-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceSansPro-LightIt",
+      "family_name": "Source Sans Pro Light",
+      "type": "Italic",
+      "font_file": "SourceSansPro-LightIt.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceSansPro-Light",
+      "family_name": "Source Sans Pro Light",
+      "type": "Regular",
+      "font_file": "SourceSansPro-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceSansPro-SemiboldIt",
+      "family_name": "Source Sans Pro Semibold",
+      "type": "Italic",
+      "font_file": "SourceSansPro-SemiboldIt.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceSansPro-Semibold",
+      "family_name": "Source Sans Pro Semibold",
+      "type": "Regular",
+      "font_file": "SourceSansPro-Semibold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceSerifPro-Bold",
+      "family_name": "Source Serif Pro",
+      "type": "Bold",
+      "font_file": "SourceSerifPro-Bold.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceSerifPro-BoldIt",
+      "family_name": "Source Serif Pro",
+      "type": "Bold Italic",
+      "font_file": "SourceSerifPro-BoldIt.ttf",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceSerifPro-It",
+      "family_name": "Source Serif Pro",
+      "type": "Italic",
+      "font_file": "SourceSerifPro-It.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceSerifPro-Regular",
+      "family_name": "Source Serif Pro",
+      "type": "Regular",
+      "font_file": "SourceSerifPro-Regular.ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceSerifPro-BlackIt",
+      "family_name": "Source Serif Pro Black",
+      "type": "Italic",
+      "font_file": "SourceSerifPro-BlackIt.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceSerifPro-Black",
+      "family_name": "Source Serif Pro Black",
+      "type": "Regular",
+      "font_file": "SourceSerifPro-Black.ttf",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceSerifPro-ExtraLightIt",
+      "family_name": "Source Serif Pro ExtraLight",
+      "type": "Italic",
+      "font_file": "SourceSerifPro-ExtraLightIt.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceSerifPro-ExtraLight",
+      "family_name": "Source Serif Pro ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceSerifPro-ExtraLight.ttf",
+      "font_index": 0,
+      "weight_class": 200
+    },
+    {
+      "ps_name": "SourceSerifPro-LightIt",
+      "family_name": "Source Serif Pro Light",
+      "type": "Italic",
+      "font_file": "SourceSerifPro-LightIt.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceSerifPro-Light",
+      "family_name": "Source Serif Pro Light",
+      "type": "Regular",
+      "font_file": "SourceSerifPro-Light.ttf",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceSerifPro-SemiboldIt",
+      "family_name": "Source Serif Pro Semibold",
+      "type": "Italic",
+      "font_file": "SourceSerifPro-SemiboldIt.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceSerifPro-Semibold",
+      "family_name": "Source Serif Pro Semibold",
+      "type": "Regular",
+      "font_file": "SourceSerifPro-Semibold.ttf",
+      "font_index": 0,
+      "weight_class": 600
+    },
+    {
+      "ps_name": "SourceHanSans-Bold",
+      "family_name": "Source Han Sans",
+      "type": "Bold",
+      "font_file": "SourceHanSans-Bold.ttc",
+      "font_index": 3,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceHanSansHC-Bold",
+      "family_name": "Source Han Sans HC",
+      "type": "Bold",
+      "font_file": "SourceHanSans-Bold.ttc",
+      "font_index": 2,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceHanSansK-Bold",
+      "family_name": "Source Han Sans K",
+      "type": "Bold",
+      "font_file": "SourceHanSans-Bold.ttc",
+      "font_index": 4,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceHanSansSC-Bold",
+      "family_name": "Source Han Sans SC",
+      "type": "Bold",
+      "font_file": "SourceHanSans-Bold.ttc",
+      "font_index": 0,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceHanSansTC-Bold",
+      "family_name": "Source Han Sans TC",
+      "type": "Bold",
+      "font_file": "SourceHanSans-Bold.ttc",
+      "font_index": 1,
+      "weight_class": 700
+    },
+    {
+      "ps_name": "SourceHanSans-ExtraLight",
+      "family_name": "Source Han Sans ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceHanSans-ExtraLight.ttc",
+      "font_index": 3,
+      "weight_class": 250
+    },
+    {
+      "ps_name": "SourceHanSansHC-ExtraLight",
+      "family_name": "Source Han Sans HC ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceHanSans-ExtraLight.ttc",
+      "font_index": 2,
+      "weight_class": 250
+    },
+    {
+      "ps_name": "SourceHanSansK-ExtraLight",
+      "family_name": "Source Han Sans K ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceHanSans-ExtraLight.ttc",
+      "font_index": 4,
+      "weight_class": 250
+    },
+    {
+      "ps_name": "SourceHanSansSC-ExtraLight",
+      "family_name": "Source Han Sans SC ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceHanSans-ExtraLight.ttc",
+      "font_index": 0,
+      "weight_class": 250
+    },
+    {
+      "ps_name": "SourceHanSansTC-ExtraLight",
+      "family_name": "Source Han Sans TC ExtraLight",
+      "type": "Regular",
+      "font_file": "SourceHanSans-ExtraLight.ttc",
+      "font_index": 1,
+      "weight_class": 250
+    },
+    {
+      "ps_name": "SourceHanSansHC-Heavy",
+      "family_name": "Source Han Sans HC Heavy",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Heavy.ttc",
+      "font_index": 2,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceHanSans-Heavy",
+      "family_name": "Source Han Sans Heavy",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Heavy.ttc",
+      "font_index": 3,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceHanSansK-Heavy",
+      "family_name": "Source Han Sans K Heavy",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Heavy.ttc",
+      "font_index": 4,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceHanSansSC-Heavy",
+      "family_name": "Source Han Sans SC Heavy",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Heavy.ttc",
+      "font_index": 0,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceHanSansTC-Heavy",
+      "family_name": "Source Han Sans TC Heavy",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Heavy.ttc",
+      "font_index": 1,
+      "weight_class": 900
+    },
+    {
+      "ps_name": "SourceHanSansHC-Light",
+      "family_name": "Source Han Sans HC Light",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Light.ttc",
+      "font_index": 2,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceHanSansK-Light",
+      "family_name": "Source Han Sans K Light",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Light.ttc",
+      "font_index": 4,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceHanSans-Light",
+      "family_name": "Source Han Sans Light",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Light.ttc",
+      "font_index": 3,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceHanSansSC-Light",
+      "family_name": "Source Han Sans SC Light",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Light.ttc",
+      "font_index": 0,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceHanSansTC-Light",
+      "family_name": "Source Han Sans TC Light",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Light.ttc",
+      "font_index": 1,
+      "weight_class": 300
+    },
+    {
+      "ps_name": "SourceHanSansHC-Medium",
+      "family_name": "Source Han Sans HC Medium",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Medium.ttc",
+      "font_index": 2,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceHanSansK-Medium",
+      "family_name": "Source Han Sans K Medium",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Medium.ttc",
+      "font_index": 4,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceHanSans-Medium",
+      "family_name": "Source Han Sans Medium",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Medium.ttc",
+      "font_index": 3,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceHanSansSC-Medium",
+      "family_name": "Source Han Sans SC Medium",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Medium.ttc",
+      "font_index": 0,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceHanSansTC-Medium",
+      "family_name": "Source Han Sans TC Medium",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Medium.ttc",
+      "font_index": 1,
+      "weight_class": 500
+    },
+    {
+      "ps_name": "SourceHanSansHC-Normal",
+      "family_name": "Source Han Sans HC Normal",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Normal.ttc",
+      "font_index": 2,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SourceHanSansK-Normal",
+      "family_name": "Source Han Sans K Normal",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Normal.ttc",
+      "font_index": 4,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SourceHanSans-Normal",
+      "family_name": "Source Han Sans Normal",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Normal.ttc",
+      "font_index": 3,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SourceHanSansSC-Normal",
+      "family_name": "Source Han Sans SC Normal",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Normal.ttc",
+      "font_index": 0,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SourceHanSansTC-Normal",
+      "family_name": "Source Han Sans TC Normal",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Normal.ttc",
+      "font_index": 1,
+      "weight_class": 350
+    },
+    {
+      "ps_name": "SourceHanSans-Regular",
+      "family_name": "Source Han Sans",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Regular.ttc",
+      "font_index": 3,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceHanSansHC-Regular",
+      "family_name": "Source Han Sans HC",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Regular.ttc",
+      "font_index": 2,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceHanSansK-Regular",
+      "family_name": "Source Han Sans K",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Regular.ttc",
+      "font_index": 4,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceHanSansSC-Regular",
+      "family_name": "Source Han Sans SC",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Regular.ttc",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "SourceHanSansTC-Regular",
+      "family_name": "Source Han Sans TC",
+      "type": "Regular",
+      "font_file": "SourceHanSans-Regular.ttc",
+      "font_index": 1,
+      "weight_class": 400
+    }
+  ]
+}

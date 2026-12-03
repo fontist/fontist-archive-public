@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/red_hat_text.yml",
+  "faces": [
+    {
+      "ps_name": "RedHatText-Regular",
+      "family_name": "Red Hat Text",
+      "type": "Regular",
+      "font_file": "RedHatText[wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "RedHatText-Italic",
+      "family_name": "Red Hat Text",
+      "type": "Italic",
+      "font_file": "RedHatText-Italic[wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

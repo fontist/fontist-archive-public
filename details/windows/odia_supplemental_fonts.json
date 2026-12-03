@@ -1,0 +1,40 @@
+{
+  "slug": "windows/odia_supplemental_fonts",
+  "name": "Odia Supplemental Fonts",
+  "description": "Odia Supplemental Fonts for Windows",
+  "homepage": "https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list",
+  "redistributable": false,
+  "resources": {
+    "odia_supplemental_fonts": {
+      "source": "windows_fod",
+      "capability_name": "Language.Fonts.Orya~~~und-ORYA~0.0.1.0",
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Kalinga",
+      "styles": [
+        {
+          "family_name": "Kalinga",
+          "type": "Regular",
+          "variable_font": false,
+          "font": "Kalinga.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "Kalinga",
+          "type": "Bold",
+          "variable_font": false,
+          "font": "Kalingab.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

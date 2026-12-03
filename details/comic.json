@@ -11,12 +11,13 @@
       "urls": [
         "https://gitlab.com/fontmirror/archive/-/raw/master/comic32.exe",
         "https://web.archive.org/web/20260506003829/https://gitlab.com/fontmirror/archive/-/raw/master/comic32.exe",
-        "https://nchc.dl.sourceforge.net/project/corefonts/the%20fonts/final/comic32.exe",
+        "https://downloads.sourceforge.net/project/corefonts/the%20fonts/final/comic32.exe",
         "http://sft.if.usp.br/msttcorefonts/comic32.exe",
         "https://web.archive.org/web/20260506003920/http://sft.if.usp.br/msttcorefonts/comic32.exe"
       ],
       "sha256": "9c6df3feefde26d4e41d4a4fe5db2a89f9123a772594d7f59afd062625cd204e",
-      "file_size": 246008
+      "file_size": 246008,
+      "format": "ttf"
     }
   },
   "fonts": [
@@ -31,7 +32,10 @@
           "version": "2.10",
           "copyright": "Copyright (c) 1995 Microsoft Corporation. All rights reserved.",
           "description": "Designed by Microsoft's Vincent Connare, this is a face based on the lettering from comic magazines. This casual but legible face has proved very popular with a wide variety of people.",
-          "font": "Comicbd.TTF"
+          "font": "Comicbd.TTF",
+          "formats": [
+            "ttf"
+          ]
         },
         {
           "family_name": "Comic Sans MS",
@@ -41,7 +45,10 @@
           "version": "2.10",
           "copyright": "Copyright (c) 1995 Microsoft Corporation. All rights reserved.",
           "description": "Designed by Microsoft's Vincent Connare, this is a face based on the lettering from comic magazines. This casual but legible face has proved very popular with a wide variety of people.",
-          "font": "Comic.TTF"
+          "font": "Comic.TTF",
+          "formats": [
+            "ttf"
+          ]
         }
       ]
     }

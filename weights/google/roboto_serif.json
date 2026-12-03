@@ -1,0 +1,21 @@
+{
+  "formula_path": "google/roboto_serif.yml",
+  "faces": [
+    {
+      "ps_name": "RobotoSerif-20ptRegular",
+      "family_name": "Roboto Serif",
+      "type": "Regular",
+      "font_file": "RobotoSerif[GRAD,opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    },
+    {
+      "ps_name": "RobotoSerif-20ptItalic",
+      "family_name": "Roboto Serif",
+      "type": "Italic",
+      "font_file": "RobotoSerif-Italic[GRAD,opsz,wdth,wght].ttf",
+      "font_index": 0,
+      "weight_class": 400
+    }
+  ]
+}

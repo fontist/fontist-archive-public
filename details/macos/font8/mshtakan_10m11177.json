@@ -13,7 +13,8 @@
         "https://updates.cdn-apple.com/2025/mobileassets/072-04650/9FABB3FE-D4A6-4563-8CCE-20B5E692A0C9/com_apple_MobileAsset_Font8/199a114eb8b22ca527acde949491480e336c3222.zip"
       ],
       "sha256": "55cf796ed449873013cce19be6d03ee637b692e1f2936752c336ca8421f7e1b2",
-      "file_size": 104472
+      "file_size": 104472,
+      "format": "ttc"
     }
   },
   "fonts": [],
@@ -30,7 +31,10 @@
               "full_name": "Mshtakan Bold",
               "post_script_name": "MshtakanBold",
               "version": "14.0d1e1",
-              "copyright": "Mshtakan-Bold 1.1 � 2002-2003 Michael Everson. All Rights Reserved."
+              "copyright": "Mshtakan-Bold 1.1 � 2002-2003 Michael Everson. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Mshtakan",
@@ -38,7 +42,10 @@
               "full_name": "Mshtakan BoldOblique",
               "post_script_name": "MshtakanBoldOblique",
               "version": "14.0d1e1",
-              "copyright": "Mshtakan-BoldOblique 1.1 � 2002-2003 Michael Everson. All Rights Reserved."
+              "copyright": "Mshtakan-BoldOblique 1.1 � 2002-2003 Michael Everson. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Mshtakan",
@@ -46,7 +53,10 @@
               "full_name": "Mshtakan Oblique",
               "post_script_name": "MshtakanOblique",
               "version": "14.0d1e1",
-              "copyright": "Mshtakan-Oblique 1.1 � 2002-2003 Michael Everson. All Rights Reserved."
+              "copyright": "Mshtakan-Oblique 1.1 � 2002-2003 Michael Everson. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             },
             {
               "family_name": "Mshtakan",
@@ -54,7 +64,10 @@
               "full_name": "Mshtakan",
               "post_script_name": "Mshtakan",
               "version": "14.0d1e1",
-              "copyright": "Mshtakan 1.1 � 2002-2003 Michael Everson. All Rights Reserved."
+              "copyright": "Mshtakan 1.1 � 2002-2003 Michael Everson. All Rights Reserved.",
+              "formats": [
+                "ttc"
+              ]
             }
           ]
         }

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-07-24T08:39:56Z",
+  "generated_at": "2026-12-01T08:27:43Z",
   "ucode_version": "0.3.3",
   "font": {
-    "source_file": "/var/folders/8j/sfr9qqcj73j4p6nhwcfpr0th0000gn/T/fa-20260724-4314-ite1l/extracted/archive/AssetData/Bodoni SvtyTwo.ttc",
+    "source_file": "/var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/fa-20261201-20336-qu0zl6/extracted/archive/AssetData/Bodoni SvtyTwo.ttc",
     "source_sha256": "9130e536454772af14932051bb24219be13f175a3ceb8597188c9581382f0bd7",
     "source_format": "ttc",
-    "font_index": 1,
+    "font_index": 0,
     "num_fonts_in_source": 3,
     "family_name": "Bodoni SvtyTwo ITC TT",
-    "subfamily_name": "BookIta",
-    "full_name": "Bodoni SvtyTwo ITC TT BookIta",
-    "postscript_name": "BodoniSvtyTwoITCTT-BookIta",
+    "subfamily_name": "Book",
+    "full_name": "Bodoni SvtyTwo ITC TT Book",
+    "postscript_name": "BodoniSvtyTwoITCTT-Book",
     "version": "10.0d1e1",
     "font_revision": 1.0,
     "weight_class": 400,
@@ -18,8 +18,8 @@
     "italic": null,
     "bold": null,
     "panose": "0 0 4 0 0 0 0 0 0 0",
-    "total_codepoints": 728,
-    "total_glyphs": 770,
+    "total_codepoints": 759,
+    "total_glyphs": 1078,
     "cmap_subtables": [
       4,
       6
@@ -82,12 +82,32 @@
         "last_cp": 601
       },
       {
+        "first_cp": 610,
+        "last_cp": 610
+      },
+      {
+        "first_cp": 618,
+        "last_cp": 618
+      },
+      {
         "first_cp": 623,
         "last_cp": 623
       },
       {
+        "first_cp": 628,
+        "last_cp": 628
+      },
+      {
+        "first_cp": 630,
+        "last_cp": 630
+      },
+      {
         "first_cp": 633,
         "last_cp": 633
+      },
+      {
+        "first_cp": 640,
+        "last_cp": 641
       },
       {
         "first_cp": 647,
@@ -95,11 +115,19 @@
       },
       {
         "first_cp": 652,
-        "last_cp": 654
+        "last_cp": 655
+      },
+      {
+        "first_cp": 665,
+        "last_cp": 665
+      },
+      {
+        "first_cp": 668,
+        "last_cp": 668
       },
       {
         "first_cp": 670,
-        "last_cp": 670
+        "last_cp": 671
       },
       {
         "first_cp": 699,
@@ -220,6 +248,26 @@
       {
         "first_cp": 1236,
         "last_cp": 1237
+      },
+      {
+        "first_cp": 7424,
+        "last_cp": 7425
+      },
+      {
+        "first_cp": 7428,
+        "last_cp": 7431
+      },
+      {
+        "first_cp": 7434,
+        "last_cp": 7440
+      },
+      {
+        "first_cp": 7448,
+        "last_cp": 7452
+      },
+      {
+        "first_cp": 7456,
+        "last_cp": 7458
       },
       {
         "first_cp": 7680,
@@ -350,26 +398,26 @@
   "baseline": {
     "unicode_version": "17.0.0",
     "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "fontisan_version": "0.4.49",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:39:56Z"
+    "generated_at": "2026-12-01T08:27:43Z"
   },
   "totals": {
-    "assigned_codepoints_total": 8622,
-    "covered_codepoints_total": 728,
-    "blocks_touched": 18,
+    "assigned_codepoints_total": 8750,
+    "covered_codepoints_total": 759,
+    "blocks_touched": 19,
     "blocks_complete": 1,
-    "blocks_partial": 17,
+    "blocks_partial": 18,
     "scripts_touched": 5
   },
   "discrepancies": [],
   "plane_summaries": [
     {
       "plane": 0,
-      "blocks_total": 18,
-      "assigned_total": 8622,
-      "covered_total": 728,
-      "coverage_percent": 8.44
+      "blocks_total": 19,
+      "assigned_total": 8750,
+      "covered_total": 759,
+      "coverage_percent": 8.67
     }
   ],
   "block_summaries": [
@@ -609,9 +657,9 @@
       "range": "U+0250–U+02AF",
       "plane": 0,
       "total_assigned": 96,
-      "covered_count": 9,
-      "missing_count": 87,
-      "coverage_percent": 9.38,
+      "covered_count": 19,
+      "missing_count": 77,
+      "coverage_percent": 19.79,
       "status": "PARTIAL",
       "missing_codepoints": [
         592,
@@ -630,7 +678,6 @@
         607,
         608,
         609,
-        610,
         611,
         612,
         613,
@@ -638,7 +685,6 @@
         615,
         616,
         617,
-        618,
         619,
         620,
         621,
@@ -647,9 +693,7 @@
         625,
         626,
         627,
-        628,
         629,
-        630,
         631,
         632,
         634,
@@ -658,8 +702,6 @@
         637,
         638,
         639,
-        640,
-        641,
         642,
         643,
         644,
@@ -669,7 +711,6 @@
         649,
         650,
         651,
-        655,
         656,
         657,
         658,
@@ -679,12 +720,9 @@
         662,
         663,
         664,
-        665,
         666,
         667,
-        668,
         669,
-        671,
         672,
         673,
         674,
@@ -1273,6 +1311,127 @@
         1277,
         1278,
         1279
+      ]
+    },
+    {
+      "name": "Phonetic_Extensions",
+      "first_cp": 7424,
+      "last_cp": 7551,
+      "range": "U+1D00–U+1D7F",
+      "plane": 0,
+      "total_assigned": 128,
+      "covered_count": 21,
+      "missing_count": 107,
+      "coverage_percent": 16.41,
+      "status": "PARTIAL",
+      "missing_codepoints": [
+        7426,
+        7427,
+        7432,
+        7433,
+        7441,
+        7442,
+        7443,
+        7444,
+        7445,
+        7446,
+        7447,
+        7453,
+        7454,
+        7455,
+        7459,
+        7460,
+        7461,
+        7462,
+        7463,
+        7464,
+        7465,
+        7466,
+        7467,
+        7468,
+        7469,
+        7470,
+        7471,
+        7472,
+        7473,
+        7474,
+        7475,
+        7476,
+        7477,
+        7478,
+        7479,
+        7480,
+        7481,
+        7482,
+        7483,
+        7484,
+        7485,
+        7486,
+        7487,
+        7488,
+        7489,
+        7490,
+        7491,
+        7492,
+        7493,
+        7494,
+        7495,
+        7496,
+        7497,
+        7498,
+        7499,
+        7500,
+        7501,
+        7502,
+        7503,
+        7504,
+        7505,
+        7506,
+        7507,
+        7508,
+        7509,
+        7510,
+        7511,
+        7512,
+        7513,
+        7514,
+        7515,
+        7516,
+        7517,
+        7518,
+        7519,
+        7520,
+        7521,
+        7522,
+        7523,
+        7524,
+        7525,
+        7526,
+        7527,
+        7528,
+        7529,
+        7530,
+        7531,
+        7532,
+        7533,
+        7534,
+        7535,
+        7536,
+        7537,
+        7538,
+        7539,
+        7540,
+        7541,
+        7542,
+        7543,
+        7544,
+        7545,
+        7546,
+        7547,
+        7548,
+        7549,
+        7550,
+        7551
       ]
     },
     {
@@ -8543,8 +8702,8 @@
       "script_name": "Latn",
       "blocks_total": 19,
       "assigned_total": 1492,
-      "covered_total": 545,
-      "coverage_percent": 36.53,
+      "covered_total": 576,
+      "coverage_percent": 38.61,
       "status": "PARTIAL"
     },
     {
