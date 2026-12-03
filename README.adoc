@@ -1,7 +1,7 @@
 = fontist-archive-public
 
 Public archive of Unicode coverage data, open-license WOFF specimens,
-ucode Unicode data, and panglyph universal-font releases for the Fontist project.
+and ucode Unicode data for the Fontist project.
 
 == Purpose
 
@@ -10,7 +10,6 @@ This is the *public consumer* of multiple data streams:
 * ALL coverage data (metadata is public — even for proprietary fonts)
 * Open-license WOFF specimens ONLY (OFL, Apache, MIT, etc.)
 * ucode Unicode data (per-block codepoint feeds + universal glyph set)
-* panglyph releases (universal Unicode 17 font)
 
 It does NOT contain:
 
@@ -48,20 +47,11 @@ unicode/                                ucode Unicode-only artifacts
     glyphs/U+XXXX.svg
   codepoints-{version}.tar.zst          per-codepoint detailed JSONs (release asset)
   codepoints-index.json                 quick lookup index
-
-panglyph/                               panglyph universal-font releases
-  manifest.json                         latest version + version index
-  v17.0.0/                              per-release directory
-    panglyph-unicode17.ttf
-    panglyph-unicode17.woff2
-    panglyph-unicode17.otf
-    coverage-report.json
-    source-manifest.json                OFL provenance per source font
 ----
 
 == Sync pipeline
 
-Three independent pipelines feed this repo:
+Two independent pipelines feed this repo:
 
 [cols="1,2,2", options="header"]
 |===
@@ -69,7 +59,6 @@ Three independent pipelines feed this repo:
 
 |fontist-archive-private |coverage/ + woff/ + fonts.json |per-formula CI runs
 |fontist/ucode |unicode/block-feed + unicode/universal-glyph-set |per-Unicode-version publish workflow
-|fontist/panglyph |panglyph/v{X.Y.Z}/ + manifest.json |per-release tag
 |===
 
 Each pipeline syncs independently to a disjoint directory, so they can
@@ -85,7 +74,6 @@ run concurrently without git conflicts.
 |Coverage YAML |✅ ALL |✅ ALL |Metadata only, no font data
 |WOFF specimens |✅ ALL |✅ Open-only |WOFF is a usable font file
 |ucode Unicode data |(n/a — public source) |✅ ALL |Pure Unicode data, no fonts
-|panglyph universal font |(n/a — assembled from OFL sources) |✅ ALL |OFL
 |Build code |✅ |❌ |Public is consumer only
 |===
 
@@ -93,6 +81,6 @@ run concurrently without git conflicts.
 
 * https://github.com/fontist/fontist-archive-private[fontist-archive-private] — source of truth for per-font data (private)
 * https://github.com/fontist/ucode[fontist/ucode] — Unicode data + audit tool
-* https://github.com/fontist/panglyph[fontist/panglyph] — universal Unicode 17 font assembler
+* https://github.com/essenfont/essenfont[essenfont/essenfont] — universal Unicode 17 font (installed through its fontist formula)
 * https://github.com/fontist/fontisan[fontist/fontisan] — font parsing + WOFF conversion primitives
 * https://github.com/fontist/formulas[fontist/formulas] — formula definitions
