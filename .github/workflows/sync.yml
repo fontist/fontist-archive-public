@@ -33,9 +33,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Always operate on main. workflow_dispatch can be launched from any
-      # branch; without pinning, checkout would follow that ref and the plain
-      # `git push` below would publish to it instead of main. The published
-      # data must only ever live on main.
+      # branch; without pinning, checkout would follow that ref and the sync PR
+      # below would be cut from it instead of main. The published data must
+      # only ever land on main.
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -102,31 +102,39 @@ jobs:
           chmod +x bin/sync-from-private
           ./bin/sync-from-private private
 
-      - name: Commit and push
-        id: commit
+      - name: Record the synced upstream SHA
         if: steps.changed.outputs.run == 'true'
-        run: |
-          git config user.name "Fontist Bot"
-          git config user.email "bot@fontist.org"
-          echo "${{ steps.changed.outputs.upstream }}" > .last-synced-sha
-          # git add -A stages everything: the synced coverage/details/woff and
-          # registries, the updated .last-synced-sha, AND the removal of the
-          # legacy fonts/ tree that sync-from-private just deleted. The private/
-          # checkout is gitignored, so it is not staged.
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "Sync from fontist-archive-private $(date -u +%Y-%m-%dT%H:%M)"
-            # Explicit target: publish only to main regardless of the ref the
-            # workflow was dispatched from.
-            git push origin HEAD:main
-            echo "committed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "No changes"
-            echo "committed=false" >> "$GITHUB_OUTPUT"
-          fi
+        run: echo "${{ steps.changed.outputs.upstream }}" > .last-synced-sha
 
-      - name: Trigger fontist.org rebuild
-        if: steps.commit.outputs.committed == 'true'
+      # main requires the cla/ribose status check, which only exists on a PR —
+      # no direct push can satisfy it (GH006 "Required status check cla/ribose
+      # is expected", run 47014563137). The sync lands as a PR committed by the
+      # PAT's own (CLA-covered) user — not a fabricated bot identity — and
+      # auto-merges once checks pass. add-paths "." stages everything the old
+      # `git add -A` did: the synced trees, registries, .last-synced-sha, and
+      # the removal of the legacy fonts/ tree. A still-open PR is updated in
+      # place by the next run. The fontist.org rebuild fires after the merge
+      # (rebuild.yml).
+      - name: Open the sync PR
+        id: create-pr
+        if: steps.changed.outputs.run == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.FONTIST_CI_PAT_TOKEN }}
+          add-paths: .
+          commit-message: >-
+            Sync from fontist-archive-private ${{ steps.changed.outputs.upstream }}
+            ($(date -u +%Y-%m-%dT%H:%M)))
+          title: Sync from fontist-archive-private ${{ steps.changed.outputs.upstream }}
+          body: Automated 6-hourly sync of fontist/fontist-archive-private at ${{ steps.changed.outputs.upstream }}.
+          branch: sync/archive-private
+          delete-branch: true
+
+      - name: Enable auto-merge
+        if: steps.create-pr.outputs.pull-request-operation == 'created'
         env:
-          FONTIST_CI_PAT_TOKEN: ${{ secrets.FONTIST_CI_PAT_TOKEN }}
-        run: bin/trigger-fontist-org-rebuild
+          GH_TOKEN: ${{ secrets.FONTIST_CI_PAT_TOKEN }}
+        run: |
+          gh pr merge "${{ steps.create-pr.outputs.pull-request-number }}" \
+            --auto --rebase \
+            || echo "::warning::auto-merge not permitted on this repo — the sync PR awaits manual merge"

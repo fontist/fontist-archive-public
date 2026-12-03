@@ -1,0 +1,21 @@
+name: Rebuild fontist.org after a sync merge
+
+# The sync lands as a PR (sync.yml); the published data reaches main only on
+# merge, so the downstream rebuild must fire on the merge — not on PR creation.
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+jobs:
+  rebuild:
+    if: github.event.pull_request.merged == true && startsWith(github.event.pull_request.head.ref, 'sync/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Trigger fontist.org rebuild
+        env:
+          FONTIST_CI_PAT_TOKEN: ${{ secrets.FONTIST_CI_PAT_TOKEN }}
+        run: bin/trigger-fontist-org-rebuild
