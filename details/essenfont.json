@@ -1,0 +1,44 @@
+{
+  "slug": "essenfont",
+  "name": "Essenfont",
+  "description": "Universal Unicode 17 fallback font. One OpenType collection of plane-partitioned faces, with outlines assembled from donor fonts.",
+  "homepage": "https://www.essenfont.org",
+  "spdx_license": "OFL-1.1-no-RFN AND LicenseRef-FSung-NC",
+  "license_url": "https://github.com/essenfont/essenfont/blob/main/references/input-fonts/ATTRIBUTIONS.md",
+  "redistributable": false,
+  "source_format": "otc",
+  "resources": {
+    "Essenfont-Regular.otc": {
+      "urls": [
+        "https://github.com/essenfont/essenfont/releases/download/v0.6.2/Essenfont-Regular.otc"
+      ],
+      "sha256": "a3f20b098c49af2fd5b108aaa585f76f5dfb6813ccb4b44afded01437f949c28",
+      "file_size": 109857260,
+      "format": "otc"
+    }
+  },
+  "fonts": [],
+  "font_collections": [
+    {
+      "filename": "Essenfont-Regular.otc",
+      "fonts": [
+        {
+          "name": "essenfont",
+          "styles": [
+            {
+              "family_name": "essenfont",
+              "type": "Regular",
+              "full_name": "essenfont Regular",
+              "post_script_name": "essenfont-Regular",
+              "version": "Version 0.6",
+              "copyright": "OFL 1.1 + FSung-NC (CJK glyphs)",
+              "formats": [
+                "otc"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

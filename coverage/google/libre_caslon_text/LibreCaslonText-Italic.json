@@ -1,9 +1,9 @@
 {
   "slug": "google/libre_caslon_text",
-  "redistributable": true,
-  "total_codepoints": 444,
-  "supported_blocks": 16,
-  "total_blocks": 16,
+  "redistributable": false,
+  "total_codepoints": 447,
+  "supported_blocks": 17,
+  "total_blocks": 17,
   "planes": {
     "bmp": true,
     "smp": false,
@@ -367,6 +367,7 @@
     731,
     732,
     733,
+    806,
     956,
     7692,
     7693,
@@ -388,6 +389,7 @@
     7813,
     7826,
     7827,
+    7838,
     7864,
     7865,
     7868,
@@ -444,10 +446,11 @@
     8540,
     8541,
     8542,
+    8592,
+    8594,
     8722,
     8725,
     8729,
-    63171,
     64256,
     64257,
     64258,
@@ -490,6 +493,16 @@
         64319,
         64322,
         64325
+      ]
+    },
+    {
+      "name": "Arrows",
+      "range": "U+2190–U+21FF",
+      "start": 8592,
+      "end": 8703,
+      "codepoints": [
+        8592,
+        8594
       ]
     },
     {
@@ -595,6 +608,15 @@
         124,
         125,
         126
+      ]
+    },
+    {
+      "name": "Combining_Diacritical_Marks",
+      "range": "U+0300–U+036F",
+      "start": 768,
+      "end": 879,
+      "codepoints": [
+        806
       ]
     },
     {
@@ -958,6 +980,7 @@
         7813,
         7826,
         7827,
+        7838,
         7864,
         7865,
         7868,
@@ -1007,15 +1030,6 @@
         8540,
         8541,
         8542
-      ]
-    },
-    {
-      "name": "Private_Use_Area",
-      "range": "U+E000–U+F8FF",
-      "start": 57344,
-      "end": 63743,
-      "codepoints": [
-        63171
       ]
     },
     {

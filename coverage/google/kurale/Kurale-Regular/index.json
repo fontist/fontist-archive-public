@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:32:49Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:22:27Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260722-9524-fwrdwh/4iCs6KV9e9dXjho6eAT3v02QFg.ttf",
-    "source_sha256": "84869a4a618cd0aa772d6b203ef01c3c732c489985491e8b65345c8ddbffc10d",
+    "source_file": "/tmp/fa-20261203-6330-tybnzk/4iCs6KV9e9dXjho6eAT3v02QFg.ttf",
+    "source_sha256": "22e42bec0b4e3e7af02336c4ecbe385d19d6d2ad5327feb3aad038e1d8043e44",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,13 +11,13 @@
     "subfamily_name": "Regular",
     "full_name": "Kurale Regular",
     "postscript_name": "Kurale-Regular",
-    "version": "Version 2.000",
+    "version": "Version 2.000; ttfautohint (v1.8.4.7-5d5b)",
     "font_revision": 2.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "0 0 5 0 0 0 0 0 0 0",
+    "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 767,
     "total_glyphs": 879,
     "cmap_subtables": [
@@ -356,10 +356,10 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:32:50Z"
+    "generated_at": "2026-12-03T13:22:27Z"
   },
   "totals": {
     "assigned_codepoints_total": 8759,

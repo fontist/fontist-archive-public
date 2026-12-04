@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:43:28Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:27:10Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260722-11126-h0d7kp/pe0rMIiSN5pO63htf1sxIteQB9Zra1U.ttf",
-    "source_sha256": "776c3a492d303c7bed4b6dfc318bca7417c7fbf97098aeaf97a3ebdf853e129b",
+    "source_file": "/tmp/fa-20261203-7263-i4yedg/pe0rMIiSN5pO63htf1sxIteQB9Zra1U.ttf",
+    "source_sha256": "13f4daf046bb88e88947767347161cbc7cf1f1adf50b2b5c419a6c9b18706edc",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Noto Music Regular",
     "postscript_name": "NotoMusic-Regular",
-    "version": "Version 2.003; ttfautohint (v1.8.4.7-5d5b)",
-    "font_revision": 2.0030059814453125,
+    "version": "Version 2.004;fontc 1.0.0; tilvisan (v0.1.1)",
+    "font_revision": 2.003997802734375,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 11 5 2 4 5 4 2 2 4",
-    "total_codepoints": 890,
-    "total_glyphs": 913,
+    "panose": "0 0 0 0 0 0 0 0 0 0",
+    "total_codepoints": 879,
+    "total_glyphs": 900,
     "cmap_subtables": [
       4,
       12
@@ -91,7 +91,7 @@
       },
       {
         "first_cp": 302,
-        "last_cp": 307
+        "last_cp": 305
       },
       {
         "first_cp": 310,
@@ -106,11 +106,11 @@
         "last_cp": 328
       },
       {
-        "first_cp": 330,
-        "last_cp": 333
+        "first_cp": 336,
+        "last_cp": 341
       },
       {
-        "first_cp": 336,
+        "first_cp": 344,
         "last_cp": 347
       },
       {
@@ -123,6 +123,10 @@
       },
       {
         "first_cp": 362,
+        "last_cp": 363
+      },
+      {
+        "first_cp": 366,
         "last_cp": 382
       },
       {
@@ -156,10 +160,6 @@
       {
         "first_cp": 778,
         "last_cp": 780
-      },
-      {
-        "first_cp": 786,
-        "last_cp": 786
       },
       {
         "first_cp": 806,
@@ -241,14 +241,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:43:29Z"
+    "generated_at": "2026-12-03T13:27:10Z"
   },
   "totals": {
     "assigned_codepoints_total": 2422,
-    "covered_codepoints_total": 890,
+    "covered_codepoints_total": 879,
     "blocks_touched": 16,
     "blocks_complete": 3,
     "blocks_partial": 13,
@@ -260,8 +260,8 @@
       "plane": 0,
       "blocks_total": 13,
       "assigned_total": 1873,
-      "covered_total": 341,
-      "coverage_percent": 18.21
+      "covered_total": 330,
+      "coverage_percent": 17.62
     },
     {
       "plane": 1,
@@ -382,9 +382,9 @@
       "range": "U+0100–U+017F",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 99,
-      "missing_count": 29,
-      "coverage_percent": 77.34,
+      "covered_count": 89,
+      "missing_count": 39,
+      "coverage_percent": 69.53,
       "status": "PARTIAL",
       "missing_codepoints": [
         264,
@@ -399,14 +399,22 @@
         297,
         300,
         301,
+        306,
+        307,
         308,
         309,
         312,
         319,
         320,
         329,
+        330,
+        331,
+        332,
+        333,
         334,
         335,
+        342,
+        343,
         348,
         349,
         354,
@@ -415,6 +423,8 @@
         359,
         360,
         361,
+        364,
+        365,
         383
       ]
     },
@@ -727,9 +737,9 @@
       "range": "U+0300–U+036F",
       "plane": 0,
       "total_assigned": 112,
-      "covered_count": 15,
-      "missing_count": 97,
-      "coverage_percent": 13.39,
+      "covered_count": 14,
+      "missing_count": 98,
+      "coverage_percent": 12.5,
       "status": "PARTIAL",
       "missing_codepoints": [
         773,
@@ -739,6 +749,7 @@
         783,
         784,
         785,
+        786,
         787,
         788,
         789,
@@ -2041,8 +2052,8 @@
       "script_name": "Latn",
       "blocks_total": 19,
       "assigned_total": 1492,
-      "covered_total": 229,
-      "coverage_percent": 15.35,
+      "covered_total": 219,
+      "coverage_percent": 14.68,
       "status": "PARTIAL"
     },
     {
@@ -2050,8 +2061,8 @@
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 37,
-      "coverage_percent": 5.41,
+      "covered_total": 36,
+      "coverage_percent": 5.26,
       "status": "PARTIAL"
     },
     {

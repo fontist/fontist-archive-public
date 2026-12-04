@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:10:55Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:12:53Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260722-4341-2aue0f/1q2EY5yMCld3-O4cLYpOyMQbjEX5fw.ttf",
-    "source_sha256": "816860e84acccd7961bb3494294c38cb94d575b371ca8afc52abbc0ce84e8ebb",
+    "source_file": "/tmp/fa-20261203-3543-57fmxx/Castoro-Italic[wght].ttf",
+    "source_sha256": "c1c0e8a708373f46285058a03594c67ccbf3af9c23c329957270153cdbb4b70a",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,14 +11,14 @@
     "subfamily_name": "Italic",
     "full_name": "Castoro Italic",
     "postscript_name": "Castoro-Italic",
-    "version": "Version 2.04",
-    "font_revision": 2.0399932861328125,
+    "version": "Version 3.000",
+    "font_revision": 3.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": true,
     "bold": null,
-    "panose": "2 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 493,
+    "panose": "0 0 0 0 0 0 0 0 0 0",
+    "total_codepoints": 492,
     "total_glyphs": 903,
     "cmap_subtables": [
       4
@@ -38,6 +38,10 @@
       },
       {
         "first_cp": 160,
+        "last_cp": 172
+      },
+      {
+        "first_cp": 174,
         "last_cp": 328
       },
       {
@@ -264,14 +268,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:10:55Z"
+    "generated_at": "2026-12-03T13:12:53Z"
   },
   "totals": {
     "assigned_codepoints_total": 1659,
-    "covered_codepoints_total": 493,
+    "covered_codepoints_total": 492,
     "blocks_touched": 13,
     "blocks_complete": 0,
     "blocks_partial": 13,
@@ -283,8 +287,8 @@
       "plane": 0,
       "blocks_total": 13,
       "assigned_total": 1659,
-      "covered_total": 493,
-      "coverage_percent": 29.72
+      "covered_total": 492,
+      "coverage_percent": 29.66
     }
   ],
   "block_summaries": [
@@ -340,9 +344,9 @@
       "range": "U+0080–U+00FF",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 96,
-      "missing_count": 32,
-      "coverage_percent": 75.0,
+      "covered_count": 95,
+      "missing_count": 33,
+      "coverage_percent": 74.22,
       "status": "PARTIAL",
       "missing_codepoints": [
         128,
@@ -376,7 +380,8 @@
         156,
         157,
         158,
-        159
+        159,
+        173
       ]
     },
     {
@@ -1661,8 +1666,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 145,
-      "coverage_percent": 1.59,
+      "covered_total": 144,
+      "coverage_percent": 1.58,
       "status": "PARTIAL"
     }
   ]

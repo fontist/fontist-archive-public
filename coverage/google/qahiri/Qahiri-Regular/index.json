@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-24T08:40:42Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:35:30Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260724-2275-y319rz/tsssAp1RZy0C_hGuU3Chrnmupw.ttf",
-    "source_sha256": "1d5e441a780cd705535ba504899371dca9bb95cc871754e834eccec040fb51dd",
+    "source_file": "/tmp/fa-20261203-9053-uw07mb/tsssAp1RZy0C_hGuU3Chrnmupw.ttf",
+    "source_sha256": "626f8eb5fb3816e915f91f61489da1e51431d085e94409def6f5ee9518618238",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Qahiri Regular",
     "postscript_name": "Qahiri-Regular",
-    "version": "Version 3.00",
-    "font_revision": 3.0,
+    "version": "Version 4.000",
+    "font_revision": 4.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 195,
-    "total_glyphs": 542,
+    "total_codepoints": 206,
+    "total_glyphs": 506,
     "cmap_subtables": [
       4
     ],
@@ -69,10 +69,6 @@
         "last_cp": 171
       },
       {
-        "first_cp": 173,
-        "last_cp": 173
-      },
-      {
         "first_cp": 183,
         "last_cp": 183
       },
@@ -106,11 +102,7 @@
       },
       {
         "first_cp": 1600,
-        "last_cp": 1610
-      },
-      {
-        "first_cp": 1620,
-        "last_cp": 1621
+        "last_cp": 1622
       },
       {
         "first_cp": 1632,
@@ -118,10 +110,6 @@
       },
       {
         "first_cp": 1646,
-        "last_cp": 1647
-      },
-      {
-        "first_cp": 1649,
         "last_cp": 1649
       },
       {
@@ -186,7 +174,7 @@
       },
       {
         "first_cp": 1746,
-        "last_cp": 1748
+        "last_cp": 1749
       },
       {
         "first_cp": 1776,
@@ -232,14 +220,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:40:42Z"
+    "generated_at": "2026-12-03T13:35:30Z"
   },
   "totals": {
     "assigned_codepoints_total": 719,
-    "covered_codepoints_total": 195,
+    "covered_codepoints_total": 206,
     "blocks_touched": 5,
     "blocks_complete": 0,
     "blocks_partial": 5,
@@ -251,8 +239,8 @@
       "plane": 0,
       "blocks_total": 5,
       "assigned_total": 719,
-      "covered_total": 195,
-      "coverage_percent": 27.12
+      "covered_total": 206,
+      "coverage_percent": 28.65
     }
   ],
   "block_summaries": [
@@ -323,9 +311,9 @@
       "range": "U+0080–U+00FF",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 7,
-      "missing_count": 121,
-      "coverage_percent": 5.47,
+      "covered_count": 6,
+      "missing_count": 122,
+      "coverage_percent": 4.69,
       "status": "PARTIAL",
       "missing_codepoints": [
         128,
@@ -370,6 +358,7 @@
         169,
         170,
         172,
+        173,
         174,
         175,
         176,
@@ -458,9 +447,9 @@
       "range": "U+0600–U+06FF",
       "plane": 0,
       "total_assigned": 256,
-      "covered_count": 88,
-      "missing_count": 168,
-      "coverage_percent": 34.38,
+      "covered_count": 100,
+      "missing_count": 156,
+      "coverage_percent": 39.06,
       "status": "PARTIAL",
       "missing_codepoints": [
         1536,
@@ -497,16 +486,6 @@
         1597,
         1598,
         1599,
-        1611,
-        1612,
-        1613,
-        1614,
-        1615,
-        1616,
-        1617,
-        1618,
-        1619,
-        1622,
         1623,
         1624,
         1625,
@@ -519,7 +498,6 @@
         1643,
         1644,
         1645,
-        1648,
         1650,
         1651,
         1652,
@@ -598,7 +576,6 @@
         1743,
         1744,
         1745,
-        1749,
         1750,
         1751,
         1752,
@@ -857,8 +834,8 @@
       "script_name": "Arab",
       "blocks_total": 9,
       "assigned_total": 1413,
-      "covered_total": 85,
-      "coverage_percent": 6.02,
+      "covered_total": 87,
+      "coverage_percent": 6.16,
       "status": "PARTIAL"
     },
     {
@@ -875,8 +852,8 @@
       "script_name": "Zinh",
       "blocks_total": 19,
       "assigned_total": 684,
-      "covered_total": 2,
-      "coverage_percent": 0.29,
+      "covered_total": 12,
+      "coverage_percent": 1.75,
       "status": "PARTIAL"
     },
     {
@@ -884,8 +861,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 56,
-      "coverage_percent": 0.61,
+      "covered_total": 55,
+      "coverage_percent": 0.6,
       "status": "PARTIAL"
     }
   ]

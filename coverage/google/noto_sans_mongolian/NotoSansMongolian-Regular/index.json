@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:44:56Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:28:42Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260722-11126-f2n3ph/VdGCAYADGIwE0EopZx8xQfHlgEAMsrToxLsg6-av1x0.ttf",
-    "source_sha256": "7c0edce49dfc23a2f7b5697df7d73b0dad24c8bb751a1ea1a4b9b59fc849f481",
+    "source_file": "/tmp/fa-20261203-7263-kbwk4x/VdGCAYADGIwE0EopZx8xQfHlgEAMsrToxLsg6-av1x0.ttf",
+    "source_sha256": "009317e64d43aae7daa08657d1dd0259c5f603faba1ee8f4b4d729b8c462864d",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Noto Sans Mongolian Regular",
     "postscript_name": "NotoSansMongolian-Regular",
-    "version": "Version 3.002; ttfautohint (v1.8.4.7-5d5b)",
-    "font_revision": 3.0019989013671875,
+    "version": "Version 3.103;fontc 1.0.0; tilvisan (v0.1.1)",
+    "font_revision": 3.102996826171875,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "2 11 5 2 4 5 4 2 2 4",
-    "total_codepoints": 516,
-    "total_glyphs": 1915,
+    "total_codepoints": 517,
+    "total_glyphs": 3528,
     "cmap_subtables": [
       4,
       12
@@ -234,7 +234,7 @@
         "last_cp": 9676
       },
       {
-        "first_cp": 12289,
+        "first_cp": 12288,
         "last_cp": 12290
       },
       {
@@ -251,10 +251,10 @@
       },
       {
         "first_cp": 65292,
-        "last_cp": 65293
+        "last_cp": 65292
       },
       {
-        "first_cp": 65307,
+        "first_cp": 65306,
         "last_cp": 65307
       },
       {
@@ -277,14 +277,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:44:56Z"
+    "generated_at": "2026-12-03T13:28:42Z"
   },
   "totals": {
     "assigned_codepoints_total": 2077,
-    "covered_codepoints_total": 516,
+    "covered_codepoints_total": 517,
     "blocks_touched": 16,
     "blocks_complete": 2,
     "blocks_partial": 14,
@@ -296,8 +296,8 @@
       "plane": 0,
       "blocks_total": 15,
       "assigned_total": 2064,
-      "covered_total": 503,
-      "coverage_percent": 24.37
+      "covered_total": 504,
+      "coverage_percent": 24.42
     },
     {
       "plane": 1,
@@ -1787,12 +1787,11 @@
       "range": "U+3000–U+303F",
       "plane": 0,
       "total_assigned": 64,
-      "covered_count": 10,
-      "missing_count": 54,
-      "coverage_percent": 15.63,
+      "covered_count": 11,
+      "missing_count": 53,
+      "coverage_percent": 17.19,
       "status": "PARTIAL",
       "missing_codepoints": [
-        12288,
         12291,
         12292,
         12293,
@@ -1868,6 +1867,7 @@
         65287,
         65290,
         65291,
+        65293,
         65294,
         65295,
         65296,
@@ -1880,7 +1880,6 @@
         65303,
         65304,
         65305,
-        65306,
         65308,
         65309,
         65310,
@@ -2125,8 +2124,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 113,
-      "coverage_percent": 1.24,
+      "covered_total": 114,
+      "coverage_percent": 1.25,
       "status": "PARTIAL"
     }
   ]
