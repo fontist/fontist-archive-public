@@ -1,7 +1,7 @@
 {
   "slug": "google/noto_sans_mongolian",
-  "redistributable": true,
-  "total_codepoints": 516,
+  "redistributable": false,
+  "total_codepoints": 517,
   "supported_blocks": 16,
   "total_blocks": 16,
   "planes": {
@@ -494,6 +494,7 @@
     8482,
     8722,
     9676,
+    12288,
     12289,
     12290,
     12296,
@@ -508,7 +509,7 @@
     65288,
     65289,
     65292,
-    65293,
+    65306,
     65307,
     65311,
     65339,
@@ -637,6 +638,7 @@
       "start": 12288,
       "end": 12351,
       "codepoints": [
+        12288,
         12289,
         12290,
         12296,
@@ -725,7 +727,7 @@
         65288,
         65289,
         65292,
-        65293,
+        65306,
         65307,
         65311,
         65339,

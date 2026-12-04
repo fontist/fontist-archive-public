@@ -4,9 +4,9 @@
   "description": "Material Icons font family",
   "homepage": "https://fonts.google.com/specimen/Material+Icons",
   "copyright": "Copyright 2018 Google, Inc. All Rights Reserved.",
-  "spdx_license": "Apache-2.0",
+  "spdx_license": "SIL Open Font License v1.1",
   "license_url": "https://scripts.sil.org/OFL",
-  "redistributable": true,
+  "redistributable": false,
   "source_format": "ttf",
   "resources": {
     "ttf_static": {
@@ -44,7 +44,7 @@
           "version": "1.017",
           "copyright": "Copyright 2018 Google, Inc. All Rights Reserved.",
           "variable_font": false,
-          "font": "flUhRq6tzZclQEJ-Vdg-IuiaDsNZIhI8tIHh.ttf",
+          "font": "MaterialIcons-Regular.ttf",
           "formats": [
             "ttf",
             "woff2"

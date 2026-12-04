@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-24T08:57:25Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:42:53Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260724-5418-r95dgd/VuJwdNrS2ZL7rpoPWIz5NIh-YA.ttf",
-    "source_sha256": "8a43b3861f7be6f22863f129ed0962c7e996a3d0a8b9db75284dcec9ffb7c525",
+    "source_file": "/tmp/fa-20261203-10889-dwbjax/VuJwdNrS2ZL7rpoPWIz5NIh-YA.ttf",
+    "source_sha256": "d15a6af615587dfe18f25c9cb8b68caa2d5237baeaefb844aa1e94d97a78daa8",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Yomogi Regular",
     "postscript_name": "Yomogi-Regular",
-    "version": "Version 3.100",
-    "font_revision": 3.100006103515625,
+    "version": "Version 3.206",
+    "font_revision": 3.20599365234375,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
     "panose": "0 0 0 0 0 0 0 0 0 0",
-    "total_codepoints": 8036,
-    "total_glyphs": 8312,
+    "total_codepoints": 8039,
+    "total_glyphs": 8314,
     "cmap_subtables": [
       4,
       12
@@ -191,7 +191,7 @@
       },
       {
         "first_cp": 8194,
-        "last_cp": 8194
+        "last_cp": 8195
       },
       {
         "first_cp": 8210,
@@ -542,8 +542,12 @@
         "last_cp": 10110
       },
       {
-        "first_cp": 12289,
+        "first_cp": 12288,
         "last_cp": 12291
+      },
+      {
+        "first_cp": 12293,
+        "last_cp": 12293
       },
       {
         "first_cp": 12295,
@@ -17213,14 +17217,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-24T08:57:25Z"
+    "generated_at": "2026-12-03T13:42:53Z"
   },
   "totals": {
     "assigned_codepoints_total": 68606,
-    "covered_codepoints_total": 8036,
+    "covered_codepoints_total": 8039,
     "blocks_touched": 35,
     "blocks_complete": 1,
     "blocks_partial": 34,
@@ -17238,8 +17242,8 @@
       "plane": 0,
       "blocks_total": 34,
       "assigned_total": 25886,
-      "covered_total": 8035,
-      "coverage_percent": 31.04
+      "covered_total": 8038,
+      "coverage_percent": 31.05
     },
     {
       "plane": 2,
@@ -18297,14 +18301,13 @@
       "range": "U+2000–U+206F",
       "plane": 0,
       "total_assigned": 111,
-      "covered_count": 24,
-      "missing_count": 87,
-      "coverage_percent": 21.62,
+      "covered_count": 25,
+      "missing_count": 86,
+      "coverage_percent": 22.52,
       "status": "PARTIAL",
       "missing_codepoints": [
         8192,
         8193,
-        8195,
         8196,
         8197,
         8198,
@@ -20054,14 +20057,12 @@
       "range": "U+3000–U+303F",
       "plane": 0,
       "total_assigned": 64,
-      "covered_count": 21,
-      "missing_count": 43,
-      "coverage_percent": 32.81,
+      "covered_count": 23,
+      "missing_count": 41,
+      "coverage_percent": 35.94,
       "status": "PARTIAL",
       "missing_codepoints": [
-        12288,
         12292,
-        12293,
         12294,
         12310,
         12311,
@@ -78334,7 +78335,7 @@
       "script_name": "Hani",
       "blocks_total": 17,
       "assigned_total": 103351,
-      "covered_total": 6720,
+      "covered_total": 6721,
       "coverage_percent": 6.5,
       "status": "PARTIAL"
     },
@@ -78379,8 +78380,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 447,
-      "coverage_percent": 4.9,
+      "covered_total": 449,
+      "coverage_percent": 4.92,
       "status": "PARTIAL"
     }
   ]

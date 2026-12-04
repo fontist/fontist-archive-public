@@ -4,9 +4,9 @@
   "description": "Material Icons Outlined font family",
   "homepage": "https://fonts.google.com/specimen/Material+Icons+Outlined",
   "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
-  "spdx_license": "Apache-2.0",
+  "spdx_license": "SIL Open Font License v1.1",
   "license_url": "https://scripts.sil.org/OFL",
-  "redistributable": true,
+  "redistributable": false,
   "source_format": "otf",
   "resources": {
     "ttf_static": {
@@ -18,7 +18,7 @@
       "urls": [
         "https://fonts.gstatic.com/s/materialiconsoutlined/v110/gok-H7zzDkdnRel8-DQ6KAXJ69wP1tGnf4ZGhUcdl5GuI2Ze.otf"
       ],
-      "format": "ttf"
+      "format": "otf"
     },
     "woff2_static": {
       "source": "google",
@@ -44,7 +44,7 @@
           "version": "2022-08-02T22:00:24.736834",
           "copyright": "Copyright 2019 Google LLC. All Rights Reserved.",
           "variable_font": false,
-          "font": "gok-H7zzDkdnRel8-DQ6KAXJ69wP1tGnf4ZGhUcdl5GuI2Ze.otf",
+          "font": "MaterialIconsOutlined-Regular.otf",
           "formats": [
             "ttf",
             "woff2"

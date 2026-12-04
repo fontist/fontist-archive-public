@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-07-22T12:39:30Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-03T13:25:15Z",
+  "ucode_version": "0.5.2",
   "font": {
-    "source_file": "/tmp/fa-20260722-9524-tswpw2/0QIgMX5C-o-oWWyvBttkm_mv670.ttf",
-    "source_sha256": "a2e34869407f718db358fbbb384f9f420dc2f4ea4e7ac7b04d444d40519fd649",
+    "source_file": "/tmp/fa-20261203-6330-dd6rbt/0QIgMX5C-o-oWWyvBttkm_mv670.ttf",
+    "source_sha256": "fadb40f7d313e4a6affe43885638c2a8c34689c2eda4f7020d345ae840bc696b",
     "source_format": "ttf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Regular",
     "full_name": "Mingzat",
     "postscript_name": "Mingzat-Regular",
-    "version": "Version 1.100",
-    "font_revision": 1.0999908447265625,
+    "version": "Version 1.200",
+    "font_revision": 1.1999969482421875,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
     "bold": null,
-    "panose": "2 0 0 0 0 0 0 0 0 0",
+    "panose": "0 0 0 0 0 0 0 0 0 0",
     "total_codepoints": 371,
-    "total_glyphs": 450,
+    "total_glyphs": 457,
     "cmap_subtables": [
       4
     ],
@@ -208,10 +208,10 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.9",
+    "ucode_version": "0.5.2",
+    "fontisan_version": "0.4.56",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-07-22T12:39:30Z"
+    "generated_at": "2026-12-03T13:25:15Z"
   },
   "totals": {
     "assigned_codepoints_total": 8232,
