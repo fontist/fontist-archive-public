@@ -1,0 +1,60 @@
+{
+  "slug": "tt2020base",
+  "name": "TT2020Base",
+  "description": "TT2020Base: a typewriter face with extensive character coverage.",
+  "homepage": "https://github.com/ctrlcctrlv/TT2020",
+  "spdx_license": "OFL-1.1",
+  "license_url": "https://github.com/ctrlcctrlv/TT2020/blob/v0.2.1/LICENSE",
+  "redistributable": true,
+  "source_format": "ttf",
+  "resources": {
+    "TT2020Base-Italic.ttf": {
+      "urls": [
+        "https://raw.githubusercontent.com/ctrlcctrlv/TT2020/v0.2.1/dist/TT2020Base-Italic.ttf"
+      ],
+      "sha256": "de7cabf4fad66839284bd889bb682bdb36ab1c02331ce2e9ddab58815b8278ac",
+      "file_size": 70600,
+      "format": "ttf"
+    },
+    "TT2020Base-Regular.ttf": {
+      "urls": [
+        "https://raw.githubusercontent.com/ctrlcctrlv/TT2020/v0.2.1/dist/TT2020Base-Regular.ttf"
+      ],
+      "sha256": "d5ae0950a33fcc43eec7bac83b5384a73d612030295cc6f892eadcb7452f0acd",
+      "file_size": 163360,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "TT2020Base",
+      "styles": [
+        {
+          "family_name": "TT2020Base",
+          "type": "Italic",
+          "full_name": "TT2020 Base Italic",
+          "post_script_name": "TT2020Base-Italic",
+          "version": "0.2.000 ",
+          "copyright": "Copyright (c) 2019-2020, Fredrick R. Brennan, <copypaste@kittens.ph>\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "font": "TT2020Base-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "TT2020Base",
+          "type": "Regular",
+          "full_name": "TT2020 Base Regular",
+          "post_script_name": "TT2020Base-Regular",
+          "version": "0.2 ",
+          "copyright": "Copyright (c) 2019-2020, Fredrick R. Brennan, <copypaste@kittens.ph>\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "font": "TT2020Base-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

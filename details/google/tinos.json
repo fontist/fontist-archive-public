@@ -3,26 +3,26 @@
   "name": "tinos",
   "description": "Tinos was designed by Steve Matteson as an innovative, refreshing serif design that is metrically compatible with Times New Roman™. Tinos offers improved on-screen readability characteristics and the pan-European WGL character set and solves the needs of developers looking for width-compatible fonts to address document portability across platforms. Updated in May 2013 with improved hinting and released under the Apache 2.0 license.",
   "homepage": "https://fonts.google.com/specimen/Tinos",
-  "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
-  "spdx_license": "Apache-2.0",
-  "license_url": "http://www.apache.org/licenses/LICENSE-2.0",
-  "redistributable": true,
+  "copyright": "Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)",
+  "spdx_license": "SIL Open Font License v1.1",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": false,
   "source_format": "ttf",
   "resources": {
     "ttf_static": {
       "source": "google",
       "family": "Tinos",
       "files": [
-        "https://fonts.gstatic.com/s/tinos/v25/buE4poGnedXvwgX8dGVh8TI-.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf"
+        "https://fonts.gstatic.com/s/tinos/v26/buE4poGnedXvwgX8dGVh8TI-.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/tinos/v25/buE4poGnedXvwgX8dGVh8TI-.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
-        "https://fonts.gstatic.com/s/tinos/v25/buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf"
+        "https://fonts.gstatic.com/s/tinos/v26/buE4poGnedXvwgX8dGVh8TI-.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
+        "https://fonts.gstatic.com/s/tinos/v26/buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf"
       ],
       "format": "ttf"
     },
@@ -30,16 +30,16 @@
       "source": "google",
       "family": "Tinos",
       "files": [
-        "https://fonts.gstatic.com/s/tinos/v25/buE4poGnedXvwgX5dGVh8TI-.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buE2poGnedXvwjX-fmRD9CI-4NU.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buE1poGnedXvwj1AW0Fs2i43-cxL.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buEzpoGnedXvwjX-Rt1s0C8V_NxLeiw.woff2"
+        "https://fonts.gstatic.com/s/tinos/v26/buE4poGnedXvwgX5dGVh8TI-.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buE2poGnedXvwjX-fmRD9CI-4NU.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buE1poGnedXvwj1AW0Fs2i43-cxL.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buEzpoGnedXvwjX-Rt1s0C8V_NxLeiw.woff2"
       ],
       "urls": [
-        "https://fonts.gstatic.com/s/tinos/v25/buE4poGnedXvwgX5dGVh8TI-.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buE2poGnedXvwjX-fmRD9CI-4NU.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buE1poGnedXvwj1AW0Fs2i43-cxL.woff2",
-        "https://fonts.gstatic.com/s/tinos/v25/buEzpoGnedXvwjX-Rt1s0C8V_NxLeiw.woff2"
+        "https://fonts.gstatic.com/s/tinos/v26/buE4poGnedXvwgX5dGVh8TI-.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buE2poGnedXvwjX-fmRD9CI-4NU.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buE1poGnedXvwj1AW0Fs2i43-cxL.woff2",
+        "https://fonts.gstatic.com/s/tinos/v26/buEzpoGnedXvwjX-Rt1s0C8V_NxLeiw.woff2"
       ],
       "format": "woff2"
     }
@@ -53,11 +53,11 @@
           "type": "Regular",
           "full_name": "Tinos Regular",
           "post_script_name": "Tinos-Regular",
-          "version": "1.23",
-          "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
-          "description": "Licensed under the Apache License, Version 2.0",
+          "version": "1.340; ttfautohint (v1.8.4.16-eb64)",
+          "copyright": "Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
           "variable_font": false,
-          "font": "buE4poGnedXvwgX8dGVh8TI-.ttf",
+          "font": "Tinos-Regular.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -68,11 +68,11 @@
           "type": "Italic",
           "full_name": "Tinos Italic",
           "post_script_name": "Tinos-Italic",
-          "version": "1.23",
-          "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
-          "description": "Licensed under the Apache License, Version 2.0",
+          "version": "1.340; ttfautohint (v1.8.4.16-eb64)",
+          "copyright": "Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
           "variable_font": false,
-          "font": "buE2poGnedXvwjX-fmFD9CI-4NU.ttf",
+          "font": "Tinos-Italic.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -83,11 +83,11 @@
           "type": "Bold",
           "full_name": "Tinos Bold",
           "post_script_name": "Tinos-Bold",
-          "version": "1.23",
-          "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
-          "description": "Licensed under the Apache License, Version 2.0",
+          "version": "1.340; ttfautohint (v1.8.4.16-eb64)",
+          "copyright": "Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
           "variable_font": false,
-          "font": "buE1poGnedXvwj1AW0Fp2i43-cxL.ttf",
+          "font": "Tinos-Bold.ttf",
           "formats": [
             "ttf",
             "woff2"
@@ -98,11 +98,11 @@
           "type": "Bold Italic",
           "full_name": "Tinos Bold Italic",
           "post_script_name": "Tinos-BoldItalic",
-          "version": "1.23",
-          "copyright": "Digitized data copyright (c) 2010-2012 Google Corporation.",
-          "description": "Licensed under the Apache License, Version 2.0",
+          "version": "1.340; ttfautohint (v1.8.4.16-eb64)",
+          "copyright": "Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
           "variable_font": false,
-          "font": "buEzpoGnedXvwjX-Rt1s0CoV_NxLeiw.ttf",
+          "font": "Tinos-BoldItalic.ttf",
           "formats": [
             "ttf",
             "woff2"

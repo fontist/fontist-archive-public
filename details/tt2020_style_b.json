@@ -1,0 +1,59 @@
+{
+  "slug": "tt2020_style_b",
+  "name": "TT2020 Style B",
+  "description": "TT2020 Style B: a typewriter face with extensive character coverage.",
+  "homepage": "https://github.com/ctrlcctrlv/TT2020",
+  "spdx_license": "OFL-1.1",
+  "license_url": "https://github.com/ctrlcctrlv/TT2020/blob/v0.2.1/LICENSE",
+  "redistributable": true,
+  "source_format": "ttf",
+  "resources": {
+    "TT2020StyleB-Italic.ttf": {
+      "urls": [
+        "https://raw.githubusercontent.com/ctrlcctrlv/TT2020/v0.2.1/dist/TT2020StyleB-Italic.ttf"
+      ],
+      "sha256": "08d0e4e834e9b62a8830abccd8e6af9184fbc83b35c84c6e66bc75009e408659",
+      "file_size": 4322492,
+      "format": "ttf"
+    },
+    "TT2020StyleB-Regular.ttf": {
+      "urls": [
+        "https://raw.githubusercontent.com/ctrlcctrlv/TT2020/v0.2.1/dist/TT2020StyleB-Regular.ttf"
+      ],
+      "sha256": "0b09e59b8956e07591c3acea25598b4040c823834fa0abad1de45fef437ec368",
+      "file_size": 3614552,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "TT2020 Style B",
+      "styles": [
+        {
+          "family_name": "TT2020 Style B",
+          "type": "Italic",
+          "full_name": "TT2020 Style B Italic",
+          "post_script_name": "TT2020StyleB-Italic",
+          "version": "0.2.000 ",
+          "copyright": "Copyright (c) 2019-2020, Fredrick R. Brennan, <copypaste@kittens.ph>\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.",
+          "font": "TT2020StyleB-Italic.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "TT2020 Style B",
+          "type": "Regular",
+          "full_name": "TT2020 Style B",
+          "post_script_name": "TT2020StyleB-Regular",
+          "version": "0.2 ",
+          "font": "TT2020StyleB-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "dse_typewriter",
+  "name": "DSE Typewriter",
+  "description": "DSE Typewriter: Darren Embry's typewriter face.",
+  "homepage": "https://github.com/dse/dse-typewriter-font",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://github.com/dse/dse-typewriter-font/blob/master/LICENSE.md",
+  "redistributable": true,
+  "source_format": "ttf",
+  "resources": {
+    "dse-typewriter-font.ttf": {
+      "urls": [
+        "https://raw.githubusercontent.com/dse/dse-typewriter-font/master/ttf/dse-typewriter-font.ttf"
+      ],
+      "sha256": "d247632f3c6a3e55ec4046235569135cdd9107c5ae86db955c10f6331ae659a6",
+      "file_size": 154228,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "DSE Typewriter",
+      "styles": [
+        {
+          "family_name": "DSE Typewriter",
+          "type": "Regular",
+          "full_name": "DSE Typewriter",
+          "post_script_name": "DSETypewriter",
+          "version": "2022.04.01 ",
+          "copyright": "Copyright (c) 2020-2022, Darren Embry\n\nSIL OFL 1.1\n",
+          "font": "dse-typewriter-font.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

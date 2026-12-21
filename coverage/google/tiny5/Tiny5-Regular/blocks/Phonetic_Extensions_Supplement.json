@@ -5,9 +5,9 @@
   "range": "U+1D80–U+1DBF",
   "plane": 0,
   "total_assigned": 64,
-  "covered_count": 1,
-  "missing_count": 63,
-  "coverage_percent": 1.56,
+  "covered_count": 4,
+  "missing_count": 60,
+  "coverage_percent": 6.25,
   "status": "PARTIAL",
   "missing_codepoints": [
     7552,
@@ -46,7 +46,6 @@
     7585,
     7586,
     7587,
-    7588,
     7589,
     7590,
     7591,
@@ -64,17 +63,18 @@
     7603,
     7604,
     7605,
-    7606,
     7607,
     7608,
     7609,
     7610,
     7612,
     7613,
-    7614,
-    7615
+    7614
   ],
   "covered_codepoints": [
-    7611
+    7588,
+    7606,
+    7611,
+    7615
   ]
 }
