@@ -5,9 +5,9 @@
   "range": "U+0370–U+03FF",
   "plane": 0,
   "total_assigned": 135,
-  "covered_count": 1,
-  "missing_count": 134,
-  "coverage_percent": 0.74,
+  "covered_count": 2,
+  "missing_count": 133,
+  "coverage_percent": 1.48,
   "status": "PARTIAL",
   "missing_codepoints": [
     880,
@@ -58,7 +58,6 @@
     934,
     935,
     936,
-    937,
     938,
     939,
     940,
@@ -146,6 +145,7 @@
     1023
   ],
   "covered_codepoints": [
+    937,
     960
   ]
 }

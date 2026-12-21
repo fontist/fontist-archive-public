@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T12:45:37Z",
-  "total_fonts": 6925,
-  "total_formulas": 4355,
+  "generated_at": "2026-12-21T13:57:55Z",
+  "total_fonts": 6954,
+  "total_formulas": 4375,
   "fonts": [
     {
       "canonical_name": ".Al Bayan PUA",
@@ -924,6 +924,102 @@
         "windows/hebrew_supplemental_fonts"
       ],
       "style_count": 12
+    },
+    {
+      "canonical_name": "AJ Anushya",
+      "slug": "aj_anushya",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Anushya ExtraBold",
+      "slug": "aj_anushya_extrabold",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Anushya SemiBold",
+      "slug": "aj_anushya_semibold",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Sahasvi",
+      "slug": "aj_sahasvi",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Sahasvi ExtraBold",
+      "slug": "aj_sahasvi_extrabold",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Sahasvi SemiBold",
+      "slug": "aj_sahasvi_semibold",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Shresti",
+      "slug": "aj_shresti",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Shresti ExtraBold",
+      "slug": "aj_shresti_extrabold",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Shresti SemiBold",
+      "slug": "aj_shresti_semibold",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin",
+      "slug": "aj_talin",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin ExtraBold",
+      "slug": "aj_talin_extrabold",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin SemiBold",
+      "slug": "aj_talin_semibold",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
     },
     {
       "canonical_name": "akabara-cinderella",
@@ -8397,6 +8493,14 @@
       "style_count": 8
     },
     {
+      "canonical_name": "Blinker Light",
+      "slug": "blinker_light",
+      "formulas": [
+        "google/blinker"
+      ],
+      "style_count": 8
+    },
+    {
       "canonical_name": "Blinker SemiBold",
       "slug": "blinker_semibold",
       "formulas": [
@@ -9424,7 +9528,7 @@
       "formulas": [
         "google/cal_sans"
       ],
-      "style_count": 1
+      "style_count": 3
     },
     {
       "canonical_name": "Caladea",
@@ -10932,6 +11036,14 @@
         "google/climate_crisis"
       ],
       "style_count": 2
+    },
+    {
+      "canonical_name": "CMU Typewriter Text",
+      "slug": "cmu_typewriter_text",
+      "formulas": [
+        "cmu_typewriter_text"
+      ],
+      "style_count": 3
     },
     {
       "canonical_name": "Coda",
@@ -13043,6 +13155,38 @@
       "style_count": 0
     },
     {
+      "canonical_name": "DSE Typewriter",
+      "slug": "dse_typewriter",
+      "formulas": [
+        "dse_typewriter"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter AH",
+      "slug": "dse_typewriter_ah",
+      "formulas": [
+        "dse_typewriter_ah"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter LH",
+      "slug": "dse_typewriter_lh",
+      "formulas": [
+        "dse_typewriter_lh"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter NH",
+      "slug": "dse_typewriter_nh",
+      "formulas": [
+        "dse_typewriter_nh"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "Duru Sans",
       "slug": "duru_sans",
       "formulas": [
@@ -14043,16 +14187,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed ExBd",
-      "slug": "encode_sans_semi_condensed_exbd",
+      "canonical_name": "Encode Sans Semi Condensed ExLight",
+      "slug": "encode_sans_semi_condensed_exlight",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed ExLight",
-      "slug": "encode_sans_semi_condensed_exlight",
+      "canonical_name": "Encode Sans Semi Condensed ExtraBold",
+      "slug": "encode_sans_semi_condensed_extrabold",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
@@ -14075,8 +14219,8 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed SmBd",
-      "slug": "encode_sans_semi_condensed_smbd",
+      "canonical_name": "Encode Sans Semi Condensed SemiBold",
+      "slug": "encode_sans_semi_condensed_semibold",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
@@ -14107,16 +14251,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded ExBd",
-      "slug": "encode_sans_semi_expanded_exbd",
+      "canonical_name": "Encode Sans Semi Expanded ExLight",
+      "slug": "encode_sans_semi_expanded_exlight",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded ExLight",
-      "slug": "encode_sans_semi_expanded_exlight",
+      "canonical_name": "Encode Sans Semi Expanded ExtraBold",
+      "slug": "encode_sans_semi_expanded_extrabold",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
@@ -14139,8 +14283,8 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded SmBd",
-      "slug": "encode_sans_semi_expanded_smbd",
+      "canonical_name": "Encode Sans Semi Expanded SemiBold",
+      "slug": "encode_sans_semi_expanded_semibold",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
@@ -14393,6 +14537,14 @@
         "google/erica_one"
       ],
       "style_count": 1
+    },
+    {
+      "canonical_name": "essenfont",
+      "slug": "essenfont",
+      "formulas": [
+        "essenfont"
+      ],
+      "style_count": 0
     },
     {
       "canonical_name": "Esteban",
@@ -25298,68 +25450,72 @@
       "slug": "lato",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Black",
       "slug": "lato_black",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Hairline",
       "slug": "lato_hairline",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Heavy",
       "slug": "lato_heavy",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Light",
       "slug": "lato_light",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Medium",
       "slug": "lato_medium",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Semibold",
       "slug": "lato_semibold",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Thin",
       "slug": "lato_thin",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lava Devanagari",
@@ -30794,6 +30950,14 @@
       "style_count": 216
     },
     {
+      "canonical_name": "MS33558",
+      "slug": "ms33558",
+      "formulas": [
+        "ms33558"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "Mshtakan",
       "slug": "mshtakan",
       "formulas": [
@@ -31742,6 +31906,22 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Nanum Gothic ExtraBold",
+      "slug": "nanum_gothic_extrabold",
+      "formulas": [
+        "google/nanum_gothic"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Nanum Myeongjo ExtraBold",
+      "slug": "nanum_myeongjo_extrabold",
+      "formulas": [
+        "google/nanum_myeongjo"
+      ],
+      "style_count": 3
+    },
+    {
       "canonical_name": "Nanum Pen",
       "slug": "nanum_pen",
       "formulas": [
@@ -31801,14 +31981,6 @@
       "style_count": 2
     },
     {
-      "canonical_name": "NanumGothicExtraBold",
-      "slug": "nanumgothicextrabold",
-      "formulas": [
-        "google/nanum_gothic"
-      ],
-      "style_count": 3
-    },
-    {
       "canonical_name": "NanumMyeongjo",
       "slug": "nanummyeongjo",
       "formulas": [
@@ -31827,7 +31999,6 @@
       "canonical_name": "NanumMyeongjoExtraBold",
       "slug": "nanummyeongjoextrabold",
       "formulas": [
-        "google/nanum_myeongjo",
         "macos/font3/nanummyeongjo",
         "macos/font4/nanummyeongjo",
         "macos/font6/nanummyeongjo",
@@ -31836,7 +32007,7 @@
         "macos/nanummyeongjo",
         "macos/nanummyeongjo_10m11177"
       ],
-      "style_count": 3
+      "style_count": 0
     },
     {
       "canonical_name": "Narkisim",
@@ -38482,24 +38653,24 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar Blk",
-      "slug": "noto_serif_myanmar_blk",
+      "canonical_name": "Noto Serif Myanmar Black",
+      "slug": "noto_serif_myanmar_black",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar ExtBd",
-      "slug": "noto_serif_myanmar_extbd",
+      "canonical_name": "Noto Serif Myanmar ExtraBold",
+      "slug": "noto_serif_myanmar_extrabold",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar ExtLt",
-      "slug": "noto_serif_myanmar_extlt",
+      "canonical_name": "Noto Serif Myanmar ExtraLight",
+      "slug": "noto_serif_myanmar_extralight",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
@@ -38514,16 +38685,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar Med",
-      "slug": "noto_serif_myanmar_med",
+      "canonical_name": "Noto Serif Myanmar Medium",
+      "slug": "noto_serif_myanmar_medium",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar SemBd",
-      "slug": "noto_serif_myanmar_sembd",
+      "canonical_name": "Noto Serif Myanmar SemiBold",
+      "slug": "noto_serif_myanmar_semibold",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
@@ -41970,63 +42141,68 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Open Gorton",
+      "slug": "open_gorton",
+      "formulas": [
+        "open_gorton"
+      ],
+      "style_count": 2
+    },
+    {
       "canonical_name": "Open Sans",
       "slug": "open_sans",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Condensed",
       "slug": "open_sans_condensed",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed ExtraBold",
       "slug": "open_sans_condensed_extrabold",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed Light",
       "slug": "open_sans_condensed_light",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed SemiBold",
       "slug": "open_sans_condensed_semibold",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans ExtraBold",
       "slug": "open_sans_extrabold",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Light",
       "slug": "open_sans_light",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Medium",
@@ -42040,10 +42216,9 @@
       "canonical_name": "Open Sans SemiBold",
       "slug": "open_sans_semibold",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Oradano-mincho-GSRR",
@@ -48751,6 +48926,30 @@
         "route_159"
       ],
       "style_count": 12
+    },
+    {
+      "canonical_name": "Routed Gothic",
+      "slug": "routed_gothic",
+      "formulas": [
+        "routed_gothic"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Routed Gothic Narrow",
+      "slug": "routed_gothic_narrow",
+      "formulas": [
+        "routed_gothic_narrow"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Routed Gothic Wide",
+      "slug": "routed_gothic_wide",
+      "formulas": [
+        "routed_gothic_wide"
+      ],
+      "style_count": 3
     },
     {
       "canonical_name": "Rowdies",
@@ -56034,6 +56233,30 @@
       "style_count": 0
     },
     {
+      "canonical_name": "TT2020 Style B",
+      "slug": "tt2020_style_b",
+      "formulas": [
+        "tt2020_style_b"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "TT2020 Style D",
+      "slug": "tt2020_style_d",
+      "formulas": [
+        "tt2020_style_d"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "TT2020Base",
+      "slug": "tt2020base",
+      "formulas": [
+        "tt2020base"
+      ],
+      "style_count": 2
+    },
+    {
       "canonical_name": "Tuffy",
       "slug": "tuffy",
       "formulas": [
@@ -57306,6 +57529,14 @@
       "slug": "wdxl_lubrifont_tc",
       "formulas": [
         "google/wdxl_lubrifont_tc"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "WeatherFont",
+      "slug": "weatherfont",
+      "formulas": [
+        "metfont"
       ],
       "style_count": 1
     },

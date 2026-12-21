@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T08:26:38Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-15T00:12:07Z",
+  "ucode_version": "0.5.5",
   "font": {
-    "source_file": "/tmp/fa-20261202-2334-btruzl/extracted/archive/EBGaramond-0.016/otf/EBGaramondSC12-Regular.otf",
-    "source_sha256": "5dd95916cf2da34994a63d0d905331eb828b2ca5cc484483b4b7c20fc1f1d2b6",
+    "source_file": "/tmp/fa-20261215-2705-wg6p5j/extracted/archive/EBGaramondSC12-Regular.otf",
+    "source_sha256": "3ad7c7bae61283f2466fa0111fe60fe63f41dea65d5f24b645781fed645c4602",
     "source_format": "otf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,8 +11,8 @@
     "subfamily_name": "Regular",
     "full_name": "EB Garamond SmallCaps 12 Regular",
     "postscript_name": "EBGaramondSC12-Regular",
-    "version": "Version 0.016 ",
-    "font_revision": 0.0159912109375,
+    "version": "Version nightly-next-d04d0f9 ",
+    "font_revision": 4.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": null,
@@ -738,10 +738,10 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.49",
+    "ucode_version": "0.5.5",
+    "fontisan_version": "0.4.59",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-12-02T08:26:38Z"
+    "generated_at": "2026-12-15T00:12:07Z"
   },
   "totals": {
     "assigned_codepoints_total": 11985,
@@ -751,7 +751,13 @@
     "blocks_partial": 31,
     "scripts_touched": 5
   },
-  "discrepancies": [],
+  "discrepancies": [
+    {
+      "kind": "os2_unicode_range_bit_without_cmap_codepoints",
+      "detail": "OS/2 ulUnicodeRange bit 59 claims U+4E00–U+9FFF but cmap has 0 codepoints in that range",
+      "bit_position": 59
+    }
+  ],
   "plane_summaries": [
     {
       "plane": 0,

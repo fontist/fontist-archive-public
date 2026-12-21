@@ -5,9 +5,9 @@
   "range": "U+2150–U+218B",
   "plane": 0,
   "total_assigned": 60,
-  "covered_count": 2,
-  "missing_count": 58,
-  "coverage_percent": 3.33,
+  "covered_count": 6,
+  "missing_count": 54,
+  "coverage_percent": 10.0,
   "status": "PARTIAL",
   "missing_codepoints": [
     8528,
@@ -19,10 +19,6 @@
     8536,
     8537,
     8538,
-    8539,
-    8540,
-    8541,
-    8542,
     8543,
     8544,
     8545,
@@ -71,6 +67,10 @@
   ],
   "covered_codepoints": [
     8531,
-    8532
+    8532,
+    8539,
+    8540,
+    8541,
+    8542
   ]
 }
