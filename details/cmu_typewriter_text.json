@@ -1,0 +1,80 @@
+{
+  "slug": "cmu_typewriter_text",
+  "name": "CMU Typewriter Text",
+  "description": "Computer Modern Typewriter Text faces",
+  "homepage": "https://www.ctan.org/pkg/cm-unicode",
+  "spdx_license": "OFL-1.1",
+  "license_url": "https://github.com/chrissimpkins/codeface/blob/master/fonts/cmu-typewriter/license.txt",
+  "redistributable": true,
+  "source_format": "otf",
+  "resources": {
+    "cmuntt.otf": {
+      "urls": [
+        "https://raw.githubusercontent.com/chrissimpkins/codeface/master/fonts/cmu-typewriter/cmuntt.otf"
+      ],
+      "sha256": "f4302554e94621459f33526dca714e7f9d537128b37556741568ae7115b252b5",
+      "file_size": 301664,
+      "format": "otf"
+    },
+    "cmunit.otf": {
+      "urls": [
+        "https://raw.githubusercontent.com/chrissimpkins/codeface/master/fonts/cmu-typewriter/cmunit.otf"
+      ],
+      "sha256": "140bf950cbf4addac395367990117c8e6f327526fef64bf1512928744cde0289",
+      "file_size": 195444,
+      "format": "otf"
+    },
+    "cmunst.otf": {
+      "urls": [
+        "https://raw.githubusercontent.com/chrissimpkins/codeface/master/fonts/cmu-typewriter/cmunst.otf"
+      ],
+      "sha256": "dd1f5672829e2ab8bcceb5240dd2015bb68b5325aaac9348e0de9ef8007b2acb",
+      "file_size": 244900,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "CMU Typewriter Text",
+      "styles": [
+        {
+          "family_name": "CMU Typewriter Text",
+          "type": "Regular",
+          "full_name": "CMU Typewriter Text Regular",
+          "post_script_name": "CMUTypewriter-Regular",
+          "version": "0.7.0 ",
+          "copyright": "Converted by Andrey V. Panov from TeX fonts. Some glyphs are copied from Blue Sky fonts released by AMS.",
+          "font": "cmuntt.otf",
+          "formats": [
+            "otf"
+          ]
+        },
+        {
+          "family_name": "CMU Typewriter Text",
+          "type": "Italic",
+          "full_name": "CMU Typewriter Text Italic",
+          "post_script_name": "CMUTypewriter-Italic",
+          "version": "0.7.0 ",
+          "copyright": "Converted by Andrey V. Panov from TeX fonts",
+          "font": "cmunit.otf",
+          "formats": [
+            "otf"
+          ]
+        },
+        {
+          "family_name": "CMU Typewriter Text",
+          "type": "Oblique",
+          "full_name": "CMU Typewriter Text Oblique",
+          "post_script_name": "CMUTypewriter-Oblique",
+          "version": "0.7.0 ",
+          "copyright": "Converted by Andrey V. Panov from TeX fonts. Some glyphs are copied from Blue Sky fonts released by AMS.",
+          "font": "cmunst.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

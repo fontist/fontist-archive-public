@@ -1,0 +1,55 @@
+{
+  "slug": "genei_web_honmon",
+  "name": "GenEi Web Honmon",
+  "description": "GenEi Web Honmon — SIL OFL Japanese serif typeface for web use by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2018, o_tamon (https://okoneya.jp/font/), with Reserved Font Name 'GenEi'.| Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com) | Copyright (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiWebHonmon_v1.0.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiWebHonmon_v1.0.zip"
+      ],
+      "sha256": "f1cfd92199ada8fb10f12824021998c2c1c58532f08def4e9e2600eb966712f0",
+      "file_size": 526116,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Web Honmon",
+      "styles": [
+        {
+          "family_name": "GenEi Web Honmon",
+          "type": "B",
+          "full_name": "GenEi Web Honmon Bold",
+          "post_script_name": "GenEiWebHonmon-B",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2018, o_tamon (https://okoneya.jp/font/), with Reserved Font Name 'GenEi'.| Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com) | Copyright (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiWebHonmon-B.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "GenEi Web Honmon",
+          "type": "R",
+          "full_name": "GenEi Web Honmon Regular",
+          "post_script_name": "GenEiWebHonmon-R",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2018, o_tamon (https://okoneya.jp/font/), with Reserved Font Name 'GenEi'.| Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com) | Copyright (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiWebHonmon-R.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

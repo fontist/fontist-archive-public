@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T12:45:37Z",
-  "total_fonts": 6925,
-  "total_formulas": 4355,
+  "generated_at": "2027-01-02T12:22:34Z",
+  "total_fonts": 7366,
+  "total_formulas": 4419,
   "fonts": [
     {
       "canonical_name": ".Al Bayan PUA",
@@ -924,6 +924,102 @@
         "windows/hebrew_supplemental_fonts"
       ],
       "style_count": 12
+    },
+    {
+      "canonical_name": "AJ Anushya",
+      "slug": "aj_anushya",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Anushya ExtraBold",
+      "slug": "aj_anushya_extrabold",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Anushya SemiBold",
+      "slug": "aj_anushya_semibold",
+      "formulas": [
+        "aj_anushya"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Sahasvi",
+      "slug": "aj_sahasvi",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Sahasvi ExtraBold",
+      "slug": "aj_sahasvi_extrabold",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Sahasvi SemiBold",
+      "slug": "aj_sahasvi_semibold",
+      "formulas": [
+        "aj_sahasvi"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "AJ Shresti",
+      "slug": "aj_shresti",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Shresti ExtraBold",
+      "slug": "aj_shresti_extrabold",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Shresti SemiBold",
+      "slug": "aj_shresti_semibold",
+      "formulas": [
+        "aj_shresti"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin",
+      "slug": "aj_talin",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin ExtraBold",
+      "slug": "aj_talin_extrabold",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "AJ Talin SemiBold",
+      "slug": "aj_talin_semibold",
+      "formulas": [
+        "aj_talin"
+      ],
+      "style_count": 6
     },
     {
       "canonical_name": "akabara-cinderella",
@@ -8259,6 +8355,14 @@
       "style_count": 25
     },
     {
+      "canonical_name": "BIZen Antique",
+      "slug": "bizen_antique",
+      "formulas": [
+        "bizen_antique"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "BJCree",
       "slug": "bjcree",
       "formulas": [
@@ -8391,6 +8495,14 @@
     {
       "canonical_name": "Blinker ExtraLight",
       "slug": "blinker_extralight",
+      "formulas": [
+        "google/blinker"
+      ],
+      "style_count": 8
+    },
+    {
+      "canonical_name": "Blinker Light",
+      "slug": "blinker_light",
       "formulas": [
         "google/blinker"
       ],
@@ -9424,7 +9536,7 @@
       "formulas": [
         "google/cal_sans"
       ],
-      "style_count": 1
+      "style_count": 3
     },
     {
       "canonical_name": "Caladea",
@@ -10932,6 +11044,14 @@
         "google/climate_crisis"
       ],
       "style_count": 2
+    },
+    {
+      "canonical_name": "CMU Typewriter Text",
+      "slug": "cmu_typewriter_text",
+      "formulas": [
+        "cmu_typewriter_text"
+      ],
+      "style_count": 3
     },
     {
       "canonical_name": "Coda",
@@ -13043,6 +13163,38 @@
       "style_count": 0
     },
     {
+      "canonical_name": "DSE Typewriter",
+      "slug": "dse_typewriter",
+      "formulas": [
+        "dse_typewriter"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter AH",
+      "slug": "dse_typewriter_ah",
+      "formulas": [
+        "dse_typewriter_ah"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter LH",
+      "slug": "dse_typewriter_lh",
+      "formulas": [
+        "dse_typewriter_lh"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "DSE Typewriter NH",
+      "slug": "dse_typewriter_nh",
+      "formulas": [
+        "dse_typewriter_nh"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "Duru Sans",
       "slug": "duru_sans",
       "formulas": [
@@ -14043,16 +14195,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed ExBd",
-      "slug": "encode_sans_semi_condensed_exbd",
+      "canonical_name": "Encode Sans Semi Condensed ExLight",
+      "slug": "encode_sans_semi_condensed_exlight",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed ExLight",
-      "slug": "encode_sans_semi_condensed_exlight",
+      "canonical_name": "Encode Sans Semi Condensed ExtraBold",
+      "slug": "encode_sans_semi_condensed_extrabold",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
@@ -14075,8 +14227,8 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Condensed SmBd",
-      "slug": "encode_sans_semi_condensed_smbd",
+      "canonical_name": "Encode Sans Semi Condensed SemiBold",
+      "slug": "encode_sans_semi_condensed_semibold",
       "formulas": [
         "google/encode_sans_semi_condensed"
       ],
@@ -14107,16 +14259,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded ExBd",
-      "slug": "encode_sans_semi_expanded_exbd",
+      "canonical_name": "Encode Sans Semi Expanded ExLight",
+      "slug": "encode_sans_semi_expanded_exlight",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded ExLight",
-      "slug": "encode_sans_semi_expanded_exlight",
+      "canonical_name": "Encode Sans Semi Expanded ExtraBold",
+      "slug": "encode_sans_semi_expanded_extrabold",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
@@ -14139,8 +14291,8 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Encode Sans Semi Expanded SmBd",
-      "slug": "encode_sans_semi_expanded_smbd",
+      "canonical_name": "Encode Sans Semi Expanded SemiBold",
+      "slug": "encode_sans_semi_expanded_semibold",
       "formulas": [
         "google/encode_sans_semi_expanded"
       ],
@@ -14393,6 +14545,14 @@
         "google/erica_one"
       ],
       "style_count": 1
+    },
+    {
+      "canonical_name": "essenfont",
+      "slug": "essenfont",
+      "formulas": [
+        "essenfont"
+      ],
+      "style_count": 0
     },
     {
       "canonical_name": "Esteban",
@@ -16931,6 +17091,1110 @@
       "style_count": 8
     },
     {
+      "canonical_name": "Gen Jyuu Gothic Bold",
+      "slug": "gen_jyuu_gothic_bold",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic ExtraLight",
+      "slug": "gen_jyuu_gothic_extralight",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Heavy",
+      "slug": "gen_jyuu_gothic_heavy",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Bold",
+      "slug": "gen_jyuu_gothic_l_monospace_bold",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace ExtraLight",
+      "slug": "gen_jyuu_gothic_l_monospace_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Heavy",
+      "slug": "gen_jyuu_gothic_l_monospace_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Light",
+      "slug": "gen_jyuu_gothic_l_monospace_light",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Medium",
+      "slug": "gen_jyuu_gothic_l_monospace_medium",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Normal",
+      "slug": "gen_jyuu_gothic_l_monospace_normal",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic L Monospace Regular",
+      "slug": "gen_jyuu_gothic_l_monospace_regular",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Light",
+      "slug": "gen_jyuu_gothic_light",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Bold",
+      "slug": "gen_jyuu_gothic_lp_bold",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP ExtraLight",
+      "slug": "gen_jyuu_gothic_lp_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Heavy",
+      "slug": "gen_jyuu_gothic_lp_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Light",
+      "slug": "gen_jyuu_gothic_lp_light",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Medium",
+      "slug": "gen_jyuu_gothic_lp_medium",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Normal",
+      "slug": "gen_jyuu_gothic_lp_normal",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic LP Regular",
+      "slug": "gen_jyuu_gothic_lp_regular",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Medium",
+      "slug": "gen_jyuu_gothic_medium",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Bold",
+      "slug": "gen_jyuu_gothic_monospace_bold",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace ExtraLight",
+      "slug": "gen_jyuu_gothic_monospace_extralight",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Heavy",
+      "slug": "gen_jyuu_gothic_monospace_heavy",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Light",
+      "slug": "gen_jyuu_gothic_monospace_light",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Medium",
+      "slug": "gen_jyuu_gothic_monospace_medium",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Normal",
+      "slug": "gen_jyuu_gothic_monospace_normal",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Monospace Regular",
+      "slug": "gen_jyuu_gothic_monospace_regular",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Normal",
+      "slug": "gen_jyuu_gothic_normal",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Bold",
+      "slug": "gen_jyuu_gothic_p_bold",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P ExtraLight",
+      "slug": "gen_jyuu_gothic_p_extralight",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Heavy",
+      "slug": "gen_jyuu_gothic_p_heavy",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Light",
+      "slug": "gen_jyuu_gothic_p_light",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Medium",
+      "slug": "gen_jyuu_gothic_p_medium",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Normal",
+      "slug": "gen_jyuu_gothic_p_normal",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic P Regular",
+      "slug": "gen_jyuu_gothic_p_regular",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic Regular",
+      "slug": "gen_jyuu_gothic_regular",
+      "formulas": [
+        "gen_jyuu_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Bold",
+      "slug": "gen_jyuu_gothic_x_monospace_bold",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace ExtraLight",
+      "slug": "gen_jyuu_gothic_x_monospace_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Heavy",
+      "slug": "gen_jyuu_gothic_x_monospace_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Light",
+      "slug": "gen_jyuu_gothic_x_monospace_light",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Medium",
+      "slug": "gen_jyuu_gothic_x_monospace_medium",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Normal",
+      "slug": "gen_jyuu_gothic_x_monospace_normal",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic X Monospace Regular",
+      "slug": "gen_jyuu_gothic_x_monospace_regular",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Bold",
+      "slug": "gen_jyuu_gothic_xp_bold",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP ExtraLight",
+      "slug": "gen_jyuu_gothic_xp_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Heavy",
+      "slug": "gen_jyuu_gothic_xp_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Light",
+      "slug": "gen_jyuu_gothic_xp_light",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Medium",
+      "slug": "gen_jyuu_gothic_xp_medium",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Normal",
+      "slug": "gen_jyuu_gothic_xp_normal",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu Gothic XP Regular",
+      "slug": "gen_jyuu_gothic_xp_regular",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Bold",
+      "slug": "gen_jyuu_gothicl_bold",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL ExtraLight",
+      "slug": "gen_jyuu_gothicl_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Heavy",
+      "slug": "gen_jyuu_gothicl_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Light",
+      "slug": "gen_jyuu_gothicl_light",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Medium",
+      "slug": "gen_jyuu_gothicl_medium",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Normal",
+      "slug": "gen_jyuu_gothicl_normal",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicL Regular",
+      "slug": "gen_jyuu_gothicl_regular",
+      "formulas": [
+        "gen_jyuu_gothic_l"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Bold",
+      "slug": "gen_jyuu_gothicx_bold",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX ExtraLight",
+      "slug": "gen_jyuu_gothicx_extralight",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Heavy",
+      "slug": "gen_jyuu_gothicx_heavy",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Light",
+      "slug": "gen_jyuu_gothicx_light",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Medium",
+      "slug": "gen_jyuu_gothicx_medium",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Normal",
+      "slug": "gen_jyuu_gothicx_normal",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Jyuu GothicX Regular",
+      "slug": "gen_jyuu_gothicx_regular",
+      "formulas": [
+        "gen_jyuu_gothic_x"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Bold",
+      "slug": "gen_shin_gothic_bold",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic ExtraLight",
+      "slug": "gen_shin_gothic_extralight",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Heavy",
+      "slug": "gen_shin_gothic_heavy",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Light",
+      "slug": "gen_shin_gothic_light",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Medium",
+      "slug": "gen_shin_gothic_medium",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Bold",
+      "slug": "gen_shin_gothic_monospace_bold",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace ExtraLight",
+      "slug": "gen_shin_gothic_monospace_extralight",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Heavy",
+      "slug": "gen_shin_gothic_monospace_heavy",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Light",
+      "slug": "gen_shin_gothic_monospace_light",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Medium",
+      "slug": "gen_shin_gothic_monospace_medium",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Normal",
+      "slug": "gen_shin_gothic_monospace_normal",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Monospace Regular",
+      "slug": "gen_shin_gothic_monospace_regular",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Normal",
+      "slug": "gen_shin_gothic_normal",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Bold",
+      "slug": "gen_shin_gothic_p_bold",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P ExtraLight",
+      "slug": "gen_shin_gothic_p_extralight",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Heavy",
+      "slug": "gen_shin_gothic_p_heavy",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Light",
+      "slug": "gen_shin_gothic_p_light",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Medium",
+      "slug": "gen_shin_gothic_p_medium",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Normal",
+      "slug": "gen_shin_gothic_p_normal",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic P Regular",
+      "slug": "gen_shin_gothic_p_regular",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "Gen Shin Gothic Regular",
+      "slug": "gen_shin_gothic_regular",
+      "formulas": [
+        "gen_shin_gothic"
+      ],
+      "style_count": 21
+    },
+    {
+      "canonical_name": "GenEi Antique Pv6",
+      "slug": "genei_antique_pv6",
+      "formulas": [
+        "genei_antique_v6"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi Antique v6",
+      "slug": "genei_antique_v6",
+      "formulas": [
+        "genei_antique_v6"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi Brice",
+      "slug": "genei_brice",
+      "formulas": [
+        "genei_brice"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi Chikugo Mincho v3",
+      "slug": "genei_chikugo_mincho_v3",
+      "formulas": [
+        "genei_chikugo_mincho_v3"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi Gothic M ExtraLight",
+      "slug": "genei_gothic_m_extralight",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic M Heavy",
+      "slug": "genei_gothic_m_heavy",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic M Light",
+      "slug": "genei_gothic_m_light",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic M Regular",
+      "slug": "genei_gothic_m_regular",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic M SemiBold",
+      "slug": "genei_gothic_m_semibold",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic M SemiLight",
+      "slug": "genei_gothic_m_semilight",
+      "formulas": [
+        "genei_gothic_m"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N Bold",
+      "slug": "genei_gothic_n_bold",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N ExtraLight",
+      "slug": "genei_gothic_n_extralight",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N H-KL",
+      "slug": "genei_gothic_n_h_kl",
+      "formulas": [
+        "genei_gothic_kl"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "GenEi Gothic N Heavy",
+      "slug": "genei_gothic_n_heavy",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N Light",
+      "slug": "genei_gothic_n_light",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N Regular",
+      "slug": "genei_gothic_n_regular",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N SemiBold",
+      "slug": "genei_gothic_n_semibold",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N SemiLight",
+      "slug": "genei_gothic_n_semilight",
+      "formulas": [
+        "genei_gothic_n"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic N U-KL",
+      "slug": "genei_gothic_n_u_kl",
+      "formulas": [
+        "genei_gothic_kl"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "GenEi Gothic P Bold",
+      "slug": "genei_gothic_p_bold",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P ExtraLight",
+      "slug": "genei_gothic_p_extralight",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P H-KL",
+      "slug": "genei_gothic_p_h_kl",
+      "formulas": [
+        "genei_gothic_kl"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "GenEi Gothic P Heavy",
+      "slug": "genei_gothic_p_heavy",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P Light",
+      "slug": "genei_gothic_p_light",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P Regular",
+      "slug": "genei_gothic_p_regular",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P SemiBold",
+      "slug": "genei_gothic_p_semibold",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Gothic P SemiLight",
+      "slug": "genei_gothic_p_semilight",
+      "formulas": [
+        "genei_gothic_p"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Kiwami Gothic Ultra",
+      "slug": "genei_kiwami_gothic_ultra",
+      "formulas": [
+        "genei_kiwami_gothic"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi Koburi Mincho v6",
+      "slug": "genei_koburi_mincho_v6",
+      "formulas": [
+        "genei_koburi_mincho_v6"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi LateGo P v2",
+      "slug": "genei_latego_p_v2",
+      "formulas": [
+        "genei_latin"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi LateGo v2",
+      "slug": "genei_latego_v2",
+      "formulas": [
+        "genei_latin"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi LateMin P v2",
+      "slug": "genei_latemin_p_v2",
+      "formulas": [
+        "genei_latin"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi LateMin v2",
+      "slug": "genei_latemin_v2",
+      "formulas": [
+        "genei_latin"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi M Gothic v2 Black",
+      "slug": "genei_m_gothic_v2_black",
+      "formulas": [
+        "genei_m_gothic_v2"
+      ],
+      "style_count": 5
+    },
+    {
+      "canonical_name": "GenEi M Gothic v2 Bold",
+      "slug": "genei_m_gothic_v2_bold",
+      "formulas": [
+        "genei_m_gothic_v2"
+      ],
+      "style_count": 5
+    },
+    {
+      "canonical_name": "GenEi M Gothic v2 Heavy",
+      "slug": "genei_m_gothic_v2_heavy",
+      "formulas": [
+        "genei_m_gothic_v2"
+      ],
+      "style_count": 5
+    },
+    {
+      "canonical_name": "GenEi M Gothic v2 Medium",
+      "slug": "genei_m_gothic_v2_medium",
+      "formulas": [
+        "genei_m_gothic_v2"
+      ],
+      "style_count": 5
+    },
+    {
+      "canonical_name": "GenEi M Gothic v2 Regular",
+      "slug": "genei_m_gothic_v2_regular",
+      "formulas": [
+        "genei_m_gothic_v2"
+      ],
+      "style_count": 5
+    },
+    {
+      "canonical_name": "GenEi Mono Code",
+      "slug": "genei_mono_code",
+      "formulas": [
+        "genei_mono_gothic"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi Mono Gothic",
+      "slug": "genei_mono_gothic",
+      "formulas": [
+        "genei_mono_gothic"
+      ],
+      "style_count": 4
+    },
+    {
+      "canonical_name": "GenEi Nombre Roman",
+      "slug": "genei_nombre_roman",
+      "formulas": [
+        "genei_nombre"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi Nombre Venice",
+      "slug": "genei_nombre_venice",
+      "formulas": [
+        "genei_nombre"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi Nu Gothic EB",
+      "slug": "genei_nu_gothic_eb",
+      "formulas": [
+        "genei_nu_gothic_eb"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi POPle Black",
+      "slug": "genei_pople_black",
+      "formulas": [
+        "genei_pople"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi POPle Pw Black",
+      "slug": "genei_pople_pw_black",
+      "formulas": [
+        "genei_pople"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "GenEi Roman Notes",
+      "slug": "genei_roman_notes",
+      "formulas": [
+        "genei_roman_notes"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Black",
+      "slug": "genei_univer_sans_black",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Bold",
+      "slug": "genei_univer_sans_bold",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Heavy",
+      "slug": "genei_univer_sans_heavy",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Light",
+      "slug": "genei_univer_sans_light",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Regular",
+      "slug": "genei_univer_sans_regular",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Semibold",
+      "slug": "genei_univer_sans_semibold",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Univer Sans Semilight",
+      "slug": "genei_univer_sans_semilight",
+      "formulas": [
+        "genei_univer_sans"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "GenEi Web Honmon",
+      "slug": "genei_web_honmon",
+      "formulas": [
+        "genei_web_honmon"
+      ],
+      "style_count": 2
+    },
+    {
       "canonical_name": "Geneva",
       "slug": "geneva",
       "formulas": [
@@ -18006,6 +19270,14 @@
         "office_preview"
       ],
       "style_count": 216
+    },
+    {
+      "canonical_name": "Gourier",
+      "slug": "gourier",
+      "formulas": [
+        "ibm_courier"
+      ],
+      "style_count": 12
     },
     {
       "canonical_name": "Gowun Batang",
@@ -22497,6 +23769,294 @@
       "style_count": 50
     },
     {
+      "canonical_name": "JF Dot Ayu Gothic 18",
+      "slug": "jf_dot_ayu_gothic_18",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Ayu Gothic 20",
+      "slug": "jf_dot_ayu_gothic_20",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Ayu Mincho 18",
+      "slug": "jf_dot_ayu_mincho_18",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Izumi Gothic 16",
+      "slug": "jf_dot_izumi_gothic_16",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16",
+      "slug": "jf_dot_jiskan16",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16-1990",
+      "slug": "jf_dot_jiskan16_1990",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16-2000",
+      "slug": "jf_dot_jiskan16_2000",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16s",
+      "slug": "jf_dot_jiskan16s",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16s-1990",
+      "slug": "jf_dot_jiskan16s_1990",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan16s-2000",
+      "slug": "jf_dot_jiskan16s_2000",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan24",
+      "slug": "jf_dot_jiskan24",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan24-2000",
+      "slug": "jf_dot_jiskan24_2000",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan24h",
+      "slug": "jf_dot_jiskan24h",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot jiskan24h-2000",
+      "slug": "jf_dot_jiskan24h_2000",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot K12",
+      "slug": "jf_dot_k12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot k12x10",
+      "slug": "jf_dot_k12x10",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot K14",
+      "slug": "jf_dot_k14",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot K14-2004",
+      "slug": "jf_dot_k14_2004",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot k6x8",
+      "slug": "jf_dot_k6x8",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Kanamecho 12",
+      "slug": "jf_dot_kanamecho_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Kappa 20",
+      "slug": "jf_dot_kappa_20",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Kappa 20 0213",
+      "slug": "jf_dot_kappa_20_0213",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+ 10",
+      "slug": "jf_dot_m_10",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+ 12",
+      "slug": "jf_dot_m_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+H 10",
+      "slug": "jf_dot_m_h_10",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+H 12",
+      "slug": "jf_dot_m_h_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+Q 10",
+      "slug": "jf_dot_m_q_10",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot M+S 10",
+      "slug": "jf_dot_m_s_10",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot milkjf 16",
+      "slug": "jf_dot_milkjf_16",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Gothic 12",
+      "slug": "jf_dot_shinonome_gothic_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Gothic 14",
+      "slug": "jf_dot_shinonome_gothic_14",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Gothic 16",
+      "slug": "jf_dot_shinonome_gothic_16",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Marumoji 12",
+      "slug": "jf_dot_shinonome_marumoji_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Mincho 12",
+      "slug": "jf_dot_shinonome_mincho_12",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Mincho 14",
+      "slug": "jf_dot_shinonome_mincho_14",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
+      "canonical_name": "JF Dot Shinonome Mincho 16",
+      "slug": "jf_dot_shinonome_mincho_16",
+      "formulas": [
+        "jf_dot"
+      ],
+      "style_count": 54
+    },
+    {
       "canonical_name": "Jim Nightshade",
       "slug": "jim_nightshade",
       "formulas": [
@@ -23718,6 +25278,126 @@
         "google/kenia"
       ],
       "style_count": 1
+    },
+    {
+      "canonical_name": "KH Dot Akihabara 16",
+      "slug": "kh_dot_akihabara_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Dougenzaka 12",
+      "slug": "kh_dot_dougenzaka_12",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Dougenzaka 16",
+      "slug": "kh_dot_dougenzaka_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Hatcyoubori 16",
+      "slug": "kh_dot_hatcyoubori_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Hibiya 24",
+      "slug": "kh_dot_hibiya_24",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Hibiya 32",
+      "slug": "kh_dot_hibiya_32",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kabutochou 16",
+      "slug": "kh_dot_kabutochou_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot kagurazaka 12",
+      "slug": "kh_dot_kagurazaka_12",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot kagurazaka 16",
+      "slug": "kh_dot_kagurazaka_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kodenmachou 12",
+      "slug": "kh_dot_kodenmachou_12",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kodenmachou 12 Ki",
+      "slug": "kh_dot_kodenmachou_12_ki",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kodenmachou 12 Ko",
+      "slug": "kh_dot_kodenmachou_12_ko",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kodenmachou 16",
+      "slug": "kh_dot_kodenmachou_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Kodenmachou 16 Ki",
+      "slug": "kh_dot_kodenmachou_16_ki",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
+    },
+    {
+      "canonical_name": "KH Dot Ningyouchou 16",
+      "slug": "kh_dot_ningyouchou_16",
+      "formulas": [
+        "kh_dot"
+      ],
+      "style_count": 15
     },
     {
       "canonical_name": "Khand",
@@ -25298,68 +26978,72 @@
       "slug": "lato",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Black",
       "slug": "lato_black",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Hairline",
       "slug": "lato_hairline",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Heavy",
       "slug": "lato_heavy",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Light",
       "slug": "lato_light",
       "formulas": [
         "google/lato",
-        "lato"
+        "lato",
+        "typoland/lato"
       ],
-      "style_count": 48
+      "style_count": 56
     },
     {
       "canonical_name": "Lato Medium",
       "slug": "lato_medium",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Semibold",
       "slug": "lato_semibold",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lato Thin",
       "slug": "lato_thin",
       "formulas": [
-        "lato"
+        "typoland/lato"
       ],
-      "style_count": 38
+      "style_count": 36
     },
     {
       "canonical_name": "Lava Devanagari",
@@ -29441,6 +31125,574 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Mgen+ 1c black",
+      "slug": "mgen_1c_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c bold",
+      "slug": "mgen_1c_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c heavy",
+      "slug": "mgen_1c_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c light",
+      "slug": "mgen_1c_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c medium",
+      "slug": "mgen_1c_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c regular",
+      "slug": "mgen_1c_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1c thin",
+      "slug": "mgen_1c_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp black",
+      "slug": "mgen_1cp_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp bold",
+      "slug": "mgen_1cp_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp heavy",
+      "slug": "mgen_1cp_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp light",
+      "slug": "mgen_1cp_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp medium",
+      "slug": "mgen_1cp_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp regular",
+      "slug": "mgen_1cp_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1cp thin",
+      "slug": "mgen_1cp_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1m bold",
+      "slug": "mgen_1m_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1m light",
+      "slug": "mgen_1m_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1m medium",
+      "slug": "mgen_1m_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1m regular",
+      "slug": "mgen_1m_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1m thin",
+      "slug": "mgen_1m_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1mn bold",
+      "slug": "mgen_1mn_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1mn light",
+      "slug": "mgen_1mn_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1mn medium",
+      "slug": "mgen_1mn_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1mn regular",
+      "slug": "mgen_1mn_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1mn thin",
+      "slug": "mgen_1mn_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p black",
+      "slug": "mgen_1p_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p bold",
+      "slug": "mgen_1p_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p heavy",
+      "slug": "mgen_1p_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p light",
+      "slug": "mgen_1p_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p medium",
+      "slug": "mgen_1p_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p regular",
+      "slug": "mgen_1p_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1p thin",
+      "slug": "mgen_1p_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp black",
+      "slug": "mgen_1pp_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp bold",
+      "slug": "mgen_1pp_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp heavy",
+      "slug": "mgen_1pp_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp light",
+      "slug": "mgen_1pp_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp medium",
+      "slug": "mgen_1pp_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp regular",
+      "slug": "mgen_1pp_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 1pp thin",
+      "slug": "mgen_1pp_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c black",
+      "slug": "mgen_2c_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c bold",
+      "slug": "mgen_2c_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c heavy",
+      "slug": "mgen_2c_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c light",
+      "slug": "mgen_2c_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c medium",
+      "slug": "mgen_2c_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c regular",
+      "slug": "mgen_2c_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2c thin",
+      "slug": "mgen_2c_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp black",
+      "slug": "mgen_2cp_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp bold",
+      "slug": "mgen_2cp_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp heavy",
+      "slug": "mgen_2cp_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp light",
+      "slug": "mgen_2cp_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp medium",
+      "slug": "mgen_2cp_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp regular",
+      "slug": "mgen_2cp_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2cp thin",
+      "slug": "mgen_2cp_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2m bold",
+      "slug": "mgen_2m_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2m light",
+      "slug": "mgen_2m_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2m medium",
+      "slug": "mgen_2m_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2m regular",
+      "slug": "mgen_2m_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2m thin",
+      "slug": "mgen_2m_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p black",
+      "slug": "mgen_2p_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p bold",
+      "slug": "mgen_2p_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p heavy",
+      "slug": "mgen_2p_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p light",
+      "slug": "mgen_2p_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p medium",
+      "slug": "mgen_2p_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p regular",
+      "slug": "mgen_2p_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2p thin",
+      "slug": "mgen_2p_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp black",
+      "slug": "mgen_2pp_black",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp bold",
+      "slug": "mgen_2pp_bold",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp heavy",
+      "slug": "mgen_2pp_heavy",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp light",
+      "slug": "mgen_2pp_light",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp medium",
+      "slug": "mgen_2pp_medium",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp regular",
+      "slug": "mgen_2pp_regular",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
+      "canonical_name": "Mgen+ 2pp thin",
+      "slug": "mgen_2pp_thin",
+      "formulas": [
+        "mgen_plus"
+      ],
+      "style_count": 71
+    },
+    {
       "canonical_name": "Michroma",
       "slug": "michroma",
       "formulas": [
@@ -30794,6 +33046,14 @@
       "style_count": 216
     },
     {
+      "canonical_name": "MS33558",
+      "slug": "ms33558",
+      "formulas": [
+        "ms33558"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "Mshtakan",
       "slug": "mshtakan",
       "formulas": [
@@ -31742,6 +34002,22 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Nanum Gothic ExtraBold",
+      "slug": "nanum_gothic_extrabold",
+      "formulas": [
+        "google/nanum_gothic"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Nanum Myeongjo ExtraBold",
+      "slug": "nanum_myeongjo_extrabold",
+      "formulas": [
+        "google/nanum_myeongjo"
+      ],
+      "style_count": 3
+    },
+    {
       "canonical_name": "Nanum Pen",
       "slug": "nanum_pen",
       "formulas": [
@@ -31801,14 +34077,6 @@
       "style_count": 2
     },
     {
-      "canonical_name": "NanumGothicExtraBold",
-      "slug": "nanumgothicextrabold",
-      "formulas": [
-        "google/nanum_gothic"
-      ],
-      "style_count": 3
-    },
-    {
       "canonical_name": "NanumMyeongjo",
       "slug": "nanummyeongjo",
       "formulas": [
@@ -31827,7 +34095,6 @@
       "canonical_name": "NanumMyeongjoExtraBold",
       "slug": "nanummyeongjoextrabold",
       "formulas": [
-        "google/nanum_myeongjo",
         "macos/font3/nanummyeongjo",
         "macos/font4/nanummyeongjo",
         "macos/font6/nanummyeongjo",
@@ -31836,7 +34103,7 @@
         "macos/nanummyeongjo",
         "macos/nanummyeongjo_10m11177"
       ],
-      "style_count": 3
+      "style_count": 0
     },
     {
       "canonical_name": "Narkisim",
@@ -32510,6 +34777,14 @@
       "slug": "nosifer",
       "formulas": [
         "google/nosifer"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "Nosutaru-dot (M+)",
+      "slug": "nosutaru_dot_m",
+      "formulas": [
+        "nosutaru_dot"
       ],
       "style_count": 1
     },
@@ -38482,24 +40757,24 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar Blk",
-      "slug": "noto_serif_myanmar_blk",
+      "canonical_name": "Noto Serif Myanmar Black",
+      "slug": "noto_serif_myanmar_black",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar ExtBd",
-      "slug": "noto_serif_myanmar_extbd",
+      "canonical_name": "Noto Serif Myanmar ExtraBold",
+      "slug": "noto_serif_myanmar_extrabold",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar ExtLt",
-      "slug": "noto_serif_myanmar_extlt",
+      "canonical_name": "Noto Serif Myanmar ExtraLight",
+      "slug": "noto_serif_myanmar_extralight",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
@@ -38514,16 +40789,16 @@
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar Med",
-      "slug": "noto_serif_myanmar_med",
+      "canonical_name": "Noto Serif Myanmar Medium",
+      "slug": "noto_serif_myanmar_medium",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
       "style_count": 9
     },
     {
-      "canonical_name": "Noto Serif Myanmar SemBd",
-      "slug": "noto_serif_myanmar_sembd",
+      "canonical_name": "Noto Serif Myanmar SemiBold",
+      "slug": "noto_serif_myanmar_semibold",
       "formulas": [
         "google/noto_serif_myanmar"
       ],
@@ -41762,6 +44037,22 @@
       "style_count": 1
     },
     {
+      "canonical_name": "OG Courier Zero Dot",
+      "slug": "og_courier_zero_dot",
+      "formulas": [
+        "ibm_courier"
+      ],
+      "style_count": 12
+    },
+    {
+      "canonical_name": "OG Courier Zero Slash",
+      "slug": "og_courier_zero_slash",
+      "formulas": [
+        "ibm_courier"
+      ],
+      "style_count": 12
+    },
+    {
       "canonical_name": "Oi",
       "slug": "oi",
       "formulas": [
@@ -41970,63 +44261,68 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Open Gorton",
+      "slug": "open_gorton",
+      "formulas": [
+        "open_gorton"
+      ],
+      "style_count": 2
+    },
+    {
       "canonical_name": "Open Sans",
       "slug": "open_sans",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Condensed",
       "slug": "open_sans_condensed",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed ExtraBold",
       "slug": "open_sans_condensed_extrabold",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed Light",
       "slug": "open_sans_condensed_light",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans Condensed SemiBold",
       "slug": "open_sans_condensed_semibold",
       "formulas": [
-        "open_sans"
+        "open_sans_condensed"
       ],
-      "style_count": 42
+      "style_count": 10
     },
     {
       "canonical_name": "Open Sans ExtraBold",
       "slug": "open_sans_extrabold",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Light",
       "slug": "open_sans_light",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Open Sans Medium",
@@ -42040,10 +44336,9 @@
       "canonical_name": "Open Sans SemiBold",
       "slug": "open_sans_semibold",
       "formulas": [
-        "google/open_sans",
-        "open_sans"
+        "google/open_sans"
       ],
-      "style_count": 56
+      "style_count": 14
     },
     {
       "canonical_name": "Oradano-mincho-GSRR",
@@ -42225,6 +44520,14 @@
         "google/oswald"
       ],
       "style_count": 7
+    },
+    {
+      "canonical_name": "Otomanopee One",
+      "slug": "otomanopee_one",
+      "formulas": [
+        "otomanopee_one"
+      ],
+      "style_count": 1
     },
     {
       "canonical_name": "Outfit",
@@ -47969,6 +50272,54 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Relief SingleLine CAD",
+      "slug": "relief_singleline_cad",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "Relief SingleLine Ornament",
+      "slug": "relief_singleline_ornament",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "Relief SingleLine Ornament Outline",
+      "slug": "relief_singleline_ornament_outline",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "Relief SingleLine Ornament Regular",
+      "slug": "relief_singleline_ornament_regular",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "Relief SingleLine OTF-SVG Regular",
+      "slug": "relief_singleline_otf_svg_regular",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
+      "canonical_name": "Relief SingleLine Outline",
+      "slug": "relief_singleline_outline",
+      "formulas": [
+        "relief_singleline"
+      ],
+      "style_count": 6
+    },
+    {
       "canonical_name": "REM",
       "slug": "rem",
       "formulas": [
@@ -48641,6 +50992,350 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Rounded M+ 1c black",
+      "slug": "rounded_m_1c_black",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c bold",
+      "slug": "rounded_m_1c_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c heavy",
+      "slug": "rounded_m_1c_heavy",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c light",
+      "slug": "rounded_m_1c_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c medium",
+      "slug": "rounded_m_1c_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c regular",
+      "slug": "rounded_m_1c_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1c thin",
+      "slug": "rounded_m_1c_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1m bold",
+      "slug": "rounded_m_1m_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1m light",
+      "slug": "rounded_m_1m_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1m medium",
+      "slug": "rounded_m_1m_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1m regular",
+      "slug": "rounded_m_1m_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1m thin",
+      "slug": "rounded_m_1m_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1mn bold",
+      "slug": "rounded_m_1mn_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1mn light",
+      "slug": "rounded_m_1mn_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1mn medium",
+      "slug": "rounded_m_1mn_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1mn regular",
+      "slug": "rounded_m_1mn_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1mn thin",
+      "slug": "rounded_m_1mn_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p black",
+      "slug": "rounded_m_1p_black",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p bold",
+      "slug": "rounded_m_1p_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p heavy",
+      "slug": "rounded_m_1p_heavy",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p light",
+      "slug": "rounded_m_1p_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p medium",
+      "slug": "rounded_m_1p_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p regular",
+      "slug": "rounded_m_1p_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 1p thin",
+      "slug": "rounded_m_1p_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c black",
+      "slug": "rounded_m_2c_black",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c bold",
+      "slug": "rounded_m_2c_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c heavy",
+      "slug": "rounded_m_2c_heavy",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c light",
+      "slug": "rounded_m_2c_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c medium",
+      "slug": "rounded_m_2c_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c regular",
+      "slug": "rounded_m_2c_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2c thin",
+      "slug": "rounded_m_2c_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2m bold",
+      "slug": "rounded_m_2m_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2m light",
+      "slug": "rounded_m_2m_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2m medium",
+      "slug": "rounded_m_2m_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2m regular",
+      "slug": "rounded_m_2m_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2m thin",
+      "slug": "rounded_m_2m_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p black",
+      "slug": "rounded_m_2p_black",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p bold",
+      "slug": "rounded_m_2p_bold",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p heavy",
+      "slug": "rounded_m_2p_heavy",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p light",
+      "slug": "rounded_m_2p_light",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p medium",
+      "slug": "rounded_m_2p_medium",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p regular",
+      "slug": "rounded_m_2p_regular",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded M+ 2p thin",
+      "slug": "rounded_m_2p_thin",
+      "formulas": [
+        "rounded_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
       "canonical_name": "Rounded Mplus 1c",
       "slug": "rounded_mplus_1c",
       "formulas": [
@@ -48697,6 +51392,638 @@
       "style_count": 7
     },
     {
+      "canonical_name": "Rounded-L M+ 1c black",
+      "slug": "rounded_l_m_1c_black",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c bold",
+      "slug": "rounded_l_m_1c_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c heavy",
+      "slug": "rounded_l_m_1c_heavy",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c light",
+      "slug": "rounded_l_m_1c_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c medium",
+      "slug": "rounded_l_m_1c_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c regular",
+      "slug": "rounded_l_m_1c_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1c thin",
+      "slug": "rounded_l_m_1c_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1m bold",
+      "slug": "rounded_l_m_1m_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1m light",
+      "slug": "rounded_l_m_1m_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1m medium",
+      "slug": "rounded_l_m_1m_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1m regular",
+      "slug": "rounded_l_m_1m_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1m thin",
+      "slug": "rounded_l_m_1m_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1mn bold",
+      "slug": "rounded_l_m_1mn_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1mn light",
+      "slug": "rounded_l_m_1mn_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1mn medium",
+      "slug": "rounded_l_m_1mn_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1mn regular",
+      "slug": "rounded_l_m_1mn_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1mn thin",
+      "slug": "rounded_l_m_1mn_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p black",
+      "slug": "rounded_l_m_1p_black",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p bold",
+      "slug": "rounded_l_m_1p_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p heavy",
+      "slug": "rounded_l_m_1p_heavy",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p light",
+      "slug": "rounded_l_m_1p_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p medium",
+      "slug": "rounded_l_m_1p_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p regular",
+      "slug": "rounded_l_m_1p_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 1p thin",
+      "slug": "rounded_l_m_1p_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c black",
+      "slug": "rounded_l_m_2c_black",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c bold",
+      "slug": "rounded_l_m_2c_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c heavy",
+      "slug": "rounded_l_m_2c_heavy",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c light",
+      "slug": "rounded_l_m_2c_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c medium",
+      "slug": "rounded_l_m_2c_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c regular",
+      "slug": "rounded_l_m_2c_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2c thin",
+      "slug": "rounded_l_m_2c_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2m bold",
+      "slug": "rounded_l_m_2m_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2m light",
+      "slug": "rounded_l_m_2m_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2m medium",
+      "slug": "rounded_l_m_2m_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2m regular",
+      "slug": "rounded_l_m_2m_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2m thin",
+      "slug": "rounded_l_m_2m_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p black",
+      "slug": "rounded_l_m_2p_black",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p bold",
+      "slug": "rounded_l_m_2p_bold",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p heavy",
+      "slug": "rounded_l_m_2p_heavy",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p light",
+      "slug": "rounded_l_m_2p_light",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p medium",
+      "slug": "rounded_l_m_2p_medium",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p regular",
+      "slug": "rounded_l_m_2p_regular",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-L M+ 2p thin",
+      "slug": "rounded_l_m_2p_thin",
+      "formulas": [
+        "rounded_l_m_plus"
+      ],
+      "style_count": 43
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c black",
+      "slug": "rounded_x_m_1c_black",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c bold",
+      "slug": "rounded_x_m_1c_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c heavy",
+      "slug": "rounded_x_m_1c_heavy",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c light",
+      "slug": "rounded_x_m_1c_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c medium",
+      "slug": "rounded_x_m_1c_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1c regular",
+      "slug": "rounded_x_m_1c_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1m bold",
+      "slug": "rounded_x_m_1m_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1m light",
+      "slug": "rounded_x_m_1m_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1m medium",
+      "slug": "rounded_x_m_1m_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1m regular",
+      "slug": "rounded_x_m_1m_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1mn bold",
+      "slug": "rounded_x_m_1mn_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1mn light",
+      "slug": "rounded_x_m_1mn_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1mn medium",
+      "slug": "rounded_x_m_1mn_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1mn regular",
+      "slug": "rounded_x_m_1mn_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p black",
+      "slug": "rounded_x_m_1p_black",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p bold",
+      "slug": "rounded_x_m_1p_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p heavy",
+      "slug": "rounded_x_m_1p_heavy",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p light",
+      "slug": "rounded_x_m_1p_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p medium",
+      "slug": "rounded_x_m_1p_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 1p regular",
+      "slug": "rounded_x_m_1p_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c black",
+      "slug": "rounded_x_m_2c_black",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c bold",
+      "slug": "rounded_x_m_2c_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c heavy",
+      "slug": "rounded_x_m_2c_heavy",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c light",
+      "slug": "rounded_x_m_2c_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c medium",
+      "slug": "rounded_x_m_2c_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2c regular",
+      "slug": "rounded_x_m_2c_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2m bold",
+      "slug": "rounded_x_m_2m_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2m light",
+      "slug": "rounded_x_m_2m_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2m medium",
+      "slug": "rounded_x_m_2m_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2m regular",
+      "slug": "rounded_x_m_2m_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p black",
+      "slug": "rounded_x_m_2p_black",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p bold",
+      "slug": "rounded_x_m_2p_bold",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p heavy",
+      "slug": "rounded_x_m_2p_heavy",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p light",
+      "slug": "rounded_x_m_2p_light",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p medium",
+      "slug": "rounded_x_m_2p_medium",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
+      "canonical_name": "Rounded-X M+ 2p regular",
+      "slug": "rounded_x_m_2p_regular",
+      "formulas": [
+        "rounded_x_m_plus"
+      ],
+      "style_count": 36
+    },
+    {
       "canonical_name": "Route 159",
       "slug": "route_159",
       "formulas": [
@@ -48751,6 +52078,30 @@
         "route_159"
       ],
       "style_count": 12
+    },
+    {
+      "canonical_name": "Routed Gothic",
+      "slug": "routed_gothic",
+      "formulas": [
+        "routed_gothic"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Routed Gothic Narrow",
+      "slug": "routed_gothic_narrow",
+      "formulas": [
+        "routed_gothic_narrow"
+      ],
+      "style_count": 3
+    },
+    {
+      "canonical_name": "Routed Gothic Wide",
+      "slug": "routed_gothic_wide",
+      "formulas": [
+        "routed_gothic_wide"
+      ],
+      "style_count": 3
     },
     {
       "canonical_name": "Rowdies",
@@ -50298,6 +53649,14 @@
       "style_count": 1
     },
     {
+      "canonical_name": "Satsuki Gendai Mincho",
+      "slug": "satsuki_gendai_mincho",
+      "formulas": [
+        "satsuki_gendai_mincho"
+      ],
+      "style_count": 1
+    },
+    {
       "canonical_name": "Sauber Script",
       "slug": "sauber_script",
       "formulas": [
@@ -50747,6 +54106,14 @@
         "selawik"
       ],
       "style_count": 5
+    },
+    {
+      "canonical_name": "Semamoji (kana) Bold",
+      "slug": "semamoji_kana_bold",
+      "formulas": [
+        "semamoji_kana"
+      ],
+      "style_count": 1
     },
     {
       "canonical_name": "Sen",
@@ -55481,6 +58848,62 @@
       "style_count": 11
     },
     {
+      "canonical_name": "TogeMaru Gothic Black",
+      "slug": "togemaru_gothic_black",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Bold",
+      "slug": "togemaru_gothic_bold",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Heavy",
+      "slug": "togemaru_gothic_heavy",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Light",
+      "slug": "togemaru_gothic_light",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Medium",
+      "slug": "togemaru_gothic_medium",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Regular",
+      "slug": "togemaru_gothic_regular",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
+      "canonical_name": "TogeMaru Gothic Thin",
+      "slug": "togemaru_gothic_thin",
+      "formulas": [
+        "togemaru_gothic"
+      ],
+      "style_count": 7
+    },
+    {
       "canonical_name": "Tokyo Future",
       "slug": "tokyo_future",
       "formulas": [
@@ -56032,6 +59455,30 @@
         "macos/tsukushi_b_round_gothic_10m11177"
       ],
       "style_count": 0
+    },
+    {
+      "canonical_name": "TT2020 Style B",
+      "slug": "tt2020_style_b",
+      "formulas": [
+        "tt2020_style_b"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "TT2020 Style D",
+      "slug": "tt2020_style_d",
+      "formulas": [
+        "tt2020_style_d"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "TT2020Base",
+      "slug": "tt2020base",
+      "formulas": [
+        "tt2020base"
+      ],
+      "style_count": 2
     },
     {
       "canonical_name": "Tuffy",
@@ -57306,6 +60753,14 @@
       "slug": "wdxl_lubrifont_tc",
       "formulas": [
         "google/wdxl_lubrifont_tc"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "WeatherFont",
+      "slug": "weatherfont",
+      "formulas": [
+        "metfont"
       ],
       "style_count": 1
     },
@@ -59291,6 +62746,78 @@
         "google/zilla_slab"
       ],
       "style_count": 10
+    },
+    {
+      "canonical_name": "ほのか新アンティーク丸",
+      "slug": "",
+      "formulas": [
+        "honoka_shin_antique_maru"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "ほのか新アンティーク角 Medium",
+      "slug": "medium",
+      "formulas": [
+        "honoka_shin_antique_kaku"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "ほのか新丸ゴシック",
+      "slug": "",
+      "formulas": [
+        "honoka_shin_maru_gothic"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "ほのか新明朝 Light",
+      "slug": "light",
+      "formulas": [
+        "honoka_shin_mincho"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "コーポレートやわ明 ver3 Medium",
+      "slug": "ver3_medium",
+      "formulas": [
+        "corporate_yawamin_ver3"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "コーポレート・ロゴ ver3 Bold",
+      "slug": "ver3_bold",
+      "formulas": [
+        "corporate_logo_ver3"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "コーポレート・ロゴ ver3 Medium",
+      "slug": "ver3_medium",
+      "formulas": [
+        "corporate_logo_ver3"
+      ],
+      "style_count": 2
+    },
+    {
+      "canonical_name": "コーポレート・ロゴ（ラウンド）ver3 Bold",
+      "slug": "ver3_bold",
+      "formulas": [
+        "corporate_logo_rounded_ver3"
+      ],
+      "style_count": 1
+    },
+    {
+      "canonical_name": "コーポレート明朝 ver3 Medium",
+      "slug": "ver3_medium",
+      "formulas": [
+        "corporate_mincho_ver3"
+      ],
+      "style_count": 1
     }
   ]
 }

@@ -1,0 +1,402 @@
+{
+  "slug": "gen_jyuu_gothic",
+  "name": "Gen Jyuu Gothic",
+  "description": "Gen Jyuu Gothic (源柔ゴシック) — SIL OFL rounded Japanese Gothic font derived from Source Han Sans",
+  "homepage": "http://jikasei.me/font/genjyuu/",
+  "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "genjyuugothic-20150607.zip": {
+      "urls": [
+        "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8642/genjyuugothic-20150607.zip"
+      ],
+      "sha256": "916bbc234b110835b9a66ea47fd62e553fd9a524226b1b1fdac6668f0fc95809",
+      "file_size": 107940304,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Gen Jyuu Gothic Bold",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Bold",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic Bold",
+          "post_script_name": "GenJyuuGothic-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic ExtraLight",
+          "post_script_name": "GenJyuuGothic-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Heavy",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic Heavy",
+          "post_script_name": "GenJyuuGothic-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Light",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Light",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Light",
+          "post_script_name": "GenJyuuGothic-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Medium",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Medium",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Medium",
+          "post_script_name": "GenJyuuGothic-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Bold",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Bold",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic Monospace Bold",
+          "post_script_name": "GenJyuuGothic-Monospace-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Monospace ExtraLight",
+          "post_script_name": "GenJyuuGothic-Monospace-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Heavy",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic Monospace Heavy",
+          "post_script_name": "GenJyuuGothic-Monospace-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Light",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Light",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Monospace Light",
+          "post_script_name": "GenJyuuGothic-Monospace-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Medium",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Medium",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Monospace Medium",
+          "post_script_name": "GenJyuuGothic-Monospace-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Normal",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Normal",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Monospace Normal",
+          "post_script_name": "GenJyuuGothic-Monospace-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Monospace Regular",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Monospace Regular",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Monospace Regular",
+          "post_script_name": "GenJyuuGothic-Monospace-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Monospace-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Normal",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Normal",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Normal",
+          "post_script_name": "GenJyuuGothic-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Bold",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Bold",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic P Bold",
+          "post_script_name": "GenJyuuGothic-P-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic P ExtraLight",
+          "post_script_name": "GenJyuuGothic-P-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Heavy",
+          "type": "Bold",
+          "full_name": "Gen Jyuu Gothic P Heavy",
+          "post_script_name": "GenJyuuGothic-P-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Light",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Light",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic P Light",
+          "post_script_name": "GenJyuuGothic-P-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Medium",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Medium",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic P Medium",
+          "post_script_name": "GenJyuuGothic-P-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Normal",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Normal",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic P Normal",
+          "post_script_name": "GenJyuuGothic-P-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic P Regular",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic P Regular",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic P Regular",
+          "post_script_name": "GenJyuuGothic-P-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-P-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Jyuu Gothic Regular",
+      "styles": [
+        {
+          "family_name": "Gen Jyuu Gothic Regular",
+          "type": "Regular",
+          "full_name": "Gen Jyuu Gothic Regular",
+          "post_script_name": "GenJyuuGothic-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenJyuuGothic-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

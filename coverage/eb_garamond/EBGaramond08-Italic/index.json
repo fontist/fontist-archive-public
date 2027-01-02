@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T08:26:22Z",
-  "ucode_version": "0.3.3",
+  "generated_at": "2026-12-15T00:11:56Z",
+  "ucode_version": "0.5.5",
   "font": {
-    "source_file": "/tmp/fa-20261202-2334-btruzl/extracted/archive/EBGaramond-0.016/otf/EBGaramond08-Italic.otf",
-    "source_sha256": "da569801af7b6cd6dde1f04bdc5616d6a01f821805d05473ec4f03429b172f60",
+    "source_file": "/tmp/fa-20261215-2705-wg6p5j/extracted/archive/EBGaramond08-Italic.otf",
+    "source_sha256": "1ea7c13786b40faf8c2a9803d6b97d52082da2ca2af9cb1aeca043d0a5b4f14f",
     "source_format": "otf",
     "font_index": 0,
     "num_fonts_in_source": 1,
@@ -11,15 +11,15 @@
     "subfamily_name": "Italic",
     "full_name": "EB Garamond 08 Italic",
     "postscript_name": "EBGaramond08-Italic",
-    "version": "Version 0.016 ",
+    "version": "Version nightly-next-d04d0f9 ",
     "font_revision": 1.0,
     "weight_class": 400,
     "width_class": 5,
     "italic": true,
     "bold": null,
     "panose": "2 2 5 2 6 2 6 9 4 4",
-    "total_codepoints": 1165,
-    "total_glyphs": 2135,
+    "total_codepoints": 1167,
+    "total_glyphs": 2137,
     "cmap_subtables": [
       4,
       6
@@ -44,6 +44,10 @@
       {
         "first_cp": 171,
         "last_cp": 171
+      },
+      {
+        "first_cp": 173,
+        "last_cp": 173
       },
       {
         "first_cp": 175,
@@ -103,7 +107,7 @@
       },
       {
         "first_cp": 702,
-        "last_cp": 702
+        "last_cp": 703
       },
       {
         "first_cp": 710,
@@ -481,14 +485,14 @@
   },
   "baseline": {
     "unicode_version": "17.0.0",
-    "ucode_version": "0.3.3",
-    "fontisan_version": "0.4.49",
+    "ucode_version": "0.5.5",
+    "fontisan_version": "0.4.59",
     "source": "ucode SQLite index (blocks + scripts tables)",
-    "generated_at": "2026-12-02T08:26:22Z"
+    "generated_at": "2026-12-15T00:11:56Z"
   },
   "totals": {
     "assigned_codepoints_total": 9616,
-    "covered_codepoints_total": 1165,
+    "covered_codepoints_total": 1167,
     "blocks_touched": 23,
     "blocks_complete": 1,
     "blocks_partial": 22,
@@ -500,8 +504,8 @@
       "plane": 0,
       "blocks_total": 23,
       "assigned_total": 9616,
-      "covered_total": 1165,
-      "coverage_percent": 12.12
+      "covered_total": 1167,
+      "coverage_percent": 12.14
     }
   ],
   "block_summaries": [
@@ -559,9 +563,9 @@
       "range": "U+0080–U+00FF",
       "plane": 0,
       "total_assigned": 128,
-      "covered_count": 85,
-      "missing_count": 43,
-      "coverage_percent": 66.41,
+      "covered_count": 86,
+      "missing_count": 42,
+      "coverage_percent": 67.19,
       "status": "PARTIAL",
       "missing_codepoints": [
         128,
@@ -600,7 +604,6 @@
         165,
         170,
         172,
-        173,
         174,
         185,
         186,
@@ -855,9 +858,9 @@
       "range": "U+02B0–U+02FF",
       "plane": 0,
       "total_assigned": 80,
-      "covered_count": 10,
-      "missing_count": 70,
-      "coverage_percent": 12.5,
+      "covered_count": 11,
+      "missing_count": 69,
+      "coverage_percent": 13.75,
       "status": "PARTIAL",
       "missing_codepoints": [
         688,
@@ -874,7 +877,6 @@
         699,
         700,
         701,
-        703,
         704,
         705,
         706,
@@ -9320,8 +9322,8 @@
       "script_name": "Zyyy",
       "blocks_total": 93,
       "assigned_total": 9123,
-      "covered_total": 119,
-      "coverage_percent": 1.3,
+      "covered_total": 121,
+      "coverage_percent": 1.33,
       "status": "PARTIAL"
     }
   ]

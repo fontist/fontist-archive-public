@@ -1,0 +1,42 @@
+{
+  "slug": "genei_roman_notes",
+  "name": "GenEi Roman Notes",
+  "description": "GenEi Roman Notes — SIL OFL Latin ornament typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2016, o_tamon, with Reserved Font Name 'GenEi'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiRomanNotes-1.0.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiRomanNotes-1.0.zip"
+      ],
+      "sha256": "f197b4b071bea5945c3febcb776aaac1fafd7261a07d70d8a6d83f182e457c13",
+      "file_size": 72172,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Roman Notes",
+      "styles": [
+        {
+          "family_name": "GenEi Roman Notes",
+          "type": "Bold",
+          "full_name": "GenEi Roman Notes W9",
+          "post_script_name": "GenEiRomanNotes-W9",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2016, o_tamon, with Reserved Font Name 'GenEi'.",
+          "description": "Copyright (c) 2016, o_tamon,\nwith Reserved 'GenEi'.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL",
+          "font": "GenEiRomanNotes-W9.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,0 +1,150 @@
+{
+  "slug": "togemaru_gothic",
+  "name": "TogeMaru Gothic",
+  "description": "TogeMaru Gothic — SIL OFL rounded Japanese Gothic family by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "TogeMaruGothic_v1.0.zip": {
+      "urls": [
+        "https://okoneya.jp/font/TogeMaruGothic_v1.0.zip"
+      ],
+      "sha256": "0a1d23fe4fdee73d1d5d1b7e855df4749e4208d077b5c10cb698b204b0e872d1",
+      "file_size": 16312935,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "TogeMaru Gothic Black",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Black",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Black",
+          "post_script_name": "TogeMaruGothic-Black",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-900-Black.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Bold",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Bold",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Bold",
+          "post_script_name": "TogeMaruGothic-Bold",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-700-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Heavy",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Heavy",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Heavy",
+          "post_script_name": "TogeMaruGothic-Heavy",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-800-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Light",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Light",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Light",
+          "post_script_name": "TogeMaruGothic-Light",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-300-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Medium",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Medium",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Medium",
+          "post_script_name": "TogeMaruGothic-Medium",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-600-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Regular",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Regular",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Regular",
+          "post_script_name": "TogeMaruGothic-Regular",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-400-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TogeMaru Gothic Thin",
+      "styles": [
+        {
+          "family_name": "TogeMaru Gothic Thin",
+          "type": "Regular",
+          "full_name": "TogeMaru Gothic Thin",
+          "post_script_name": "TogeMaruGothic-Thin",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright(c) 2002-2018, M+ FONTS PROJECT.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "TogeMaruGothic-200-Thin.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

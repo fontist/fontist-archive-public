@@ -1,0 +1,42 @@
+{
+  "slug": "satsuki_gendai_mincho",
+  "name": "Satsuki Gendai Mincho",
+  "description": "Satsuki Gendai Mincho — SIL OFL Japanese Mincho typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2018, o_tamon. | Copyright  (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "SatsukiGendaiMincho_v1.04.zip": {
+      "urls": [
+        "https://okoneya.jp/font/SatsukiGendaiMincho_v1.04.zip"
+      ],
+      "sha256": "1f506bccf83ab5fd8f27d95aa48a3ee926e81375e294159e5d13323c7bd3a5a3",
+      "file_size": 9901153,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Satsuki Gendai Mincho",
+      "styles": [
+        {
+          "family_name": "Satsuki Gendai Mincho",
+          "type": "Medium",
+          "full_name": "Satsuki Gendai Mincho Medium",
+          "post_script_name": "SatsukiGendaiMincho-M",
+          "version": "1.04",
+          "copyright": "Copyright (c) 2018, o_tamon. | Copyright  (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "SatsukiGendaiMincho-M.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

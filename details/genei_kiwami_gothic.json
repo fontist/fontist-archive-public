@@ -1,0 +1,42 @@
+{
+  "slug": "genei_kiwami_gothic",
+  "name": "GenEi Kiwami Gothic",
+  "description": "GenEi Kiwami Gothic — SIL OFL ultra-bold Japanese Gothic typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2025, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2020, The Dela Gothic Project Authors. | Copyright (c) 2024, Yoshikawa Kinomi. | Copyright (c) 2017, M+ FONTS PROJECT. | Copyright (c) 2014, Indian Type Foundry. | Copyright (c) 2017, Adobe Systems Incorporated, with Reserved Font Name 'Source'. | Copyright (c) 2015, Google Inc.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiKiwamiGo_v1.2.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiKiwamiGo_v1.2.zip"
+      ],
+      "sha256": "c43d2c6afb3717aa9bfcfc57941f9d62be7598123747ceaf868176e3fd6beae5",
+      "file_size": 1695864,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Kiwami Gothic Ultra",
+      "styles": [
+        {
+          "family_name": "GenEi Kiwami Gothic Ultra",
+          "type": "Regular",
+          "full_name": "GenEi Kiwami Gothic Ultra",
+          "post_script_name": "GenEiKiwamiGo-Ultra",
+          "version": "1.2",
+          "copyright": "Copyright (c) 2025, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2020, The Dela Gothic Project Authors. | Copyright (c) 2024, Yoshikawa Kinomi. | Copyright (c) 2017, M+ FONTS PROJECT. | Copyright (c) 2014, Indian Type Foundry. | Copyright (c) 2017, Adobe Systems Incorporated, with Reserved Font Name 'Source'. | Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an ‘AS IS’ BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiKiwamiGo.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

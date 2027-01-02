@@ -1,0 +1,42 @@
+{
+  "slug": "honoka_shin_mincho",
+  "name": "Honoka Shin Mincho",
+  "description": "Honoka Shin Mincho (ほのか新明朝) — SIL OFL Japanese Mincho font",
+  "homepage": "https://font.gloomy.jp/honoka-mincho-dl.html",
+  "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://font.gloomy.jp/honoka-mincho-dl.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "honoka-min2-1.zip": {
+      "urls": [
+        "https://font.gloomy.jp/dl-font-s5a4ik5w/honoka-min2-1.zip"
+      ],
+      "sha256": "bb3cf8a30b971e0ba2852fe195b4ee529737eaaf7b6420ec8e64dd2b7d0282dd",
+      "file_size": 2962720,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "ほのか新明朝 Light",
+      "styles": [
+        {
+          "family_name": "ほのか新明朝 Light",
+          "type": "Regular",
+          "full_name": "Honoka Shin Mincho L",
+          "post_script_name": "Honoka_Shin_Mincho_L",
+          "version": "2.110;FEAKit 1.0",
+          "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Honoka_Shin_Mincho_L.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

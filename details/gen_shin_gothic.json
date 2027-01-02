@@ -1,0 +1,402 @@
+{
+  "slug": "gen_shin_gothic",
+  "name": "Gen Shin Gothic",
+  "description": "Gen Shin Gothic (源真ゴシック) — SIL OFL Japanese TrueType font derived from Source Han Sans",
+  "homepage": "http://jikasei.me/font/genshin/",
+  "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "genshingothic-20150607.zip": {
+      "urls": [
+        "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8637/genshingothic-20150607.zip"
+      ],
+      "sha256": "b8e00f00a6e2517bfe75ceb2a732b596fe002457b89c05c181d6b71373aada58",
+      "file_size": 63178843,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Gen Shin Gothic Bold",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Bold",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic Bold",
+          "post_script_name": "GenShinGothic-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic ExtraLight",
+          "post_script_name": "GenShinGothic-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Heavy",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic Heavy",
+          "post_script_name": "GenShinGothic-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Light",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Light",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Light",
+          "post_script_name": "GenShinGothic-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Medium",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Medium",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Medium",
+          "post_script_name": "GenShinGothic-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Bold",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Bold",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic Monospace Bold",
+          "post_script_name": "GenShinGothic-Monospace-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Monospace ExtraLight",
+          "post_script_name": "GenShinGothic-Monospace-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Heavy",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic Monospace Heavy",
+          "post_script_name": "GenShinGothic-Monospace-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Light",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Light",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Monospace Light",
+          "post_script_name": "GenShinGothic-Monospace-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Medium",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Medium",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Monospace Medium",
+          "post_script_name": "GenShinGothic-Monospace-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Normal",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Normal",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Monospace Normal",
+          "post_script_name": "GenShinGothic-Monospace-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Monospace Regular",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Monospace Regular",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Monospace Regular",
+          "post_script_name": "GenShinGothic-Monospace-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Monospace-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Normal",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Normal",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Normal",
+          "post_script_name": "GenShinGothic-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Bold",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Bold",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic P Bold",
+          "post_script_name": "GenShinGothic-P-Bold",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P ExtraLight",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P ExtraLight",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic P ExtraLight",
+          "post_script_name": "GenShinGothic-P-ExtraLight",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-ExtraLight.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Heavy",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Heavy",
+          "type": "Bold",
+          "full_name": "Gen Shin Gothic P Heavy",
+          "post_script_name": "GenShinGothic-P-Heavy",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Heavy.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Light",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Light",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic P Light",
+          "post_script_name": "GenShinGothic-P-Light",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Light.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Medium",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Medium",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic P Medium",
+          "post_script_name": "GenShinGothic-P-Medium",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Medium.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Normal",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Normal",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic P Normal",
+          "post_script_name": "GenShinGothic-P-Normal",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Normal.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic P Regular",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic P Regular",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic P Regular",
+          "post_script_name": "GenShinGothic-P-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-P-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gen Shin Gothic Regular",
+      "styles": [
+        {
+          "family_name": "Gen Shin Gothic Regular",
+          "type": "Regular",
+          "full_name": "Gen Shin Gothic Regular",
+          "post_script_name": "GenShinGothic-Regular",
+          "version": "1.002.20150607",
+          "copyright": "[Source Han Sans]\nCopyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n[M+ OUTLINE FONTS]\nCopyright(c) 2015 M+ FONTS PROJECT",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenShinGothic-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

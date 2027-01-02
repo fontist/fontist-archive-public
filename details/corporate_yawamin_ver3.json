@@ -1,0 +1,42 @@
+{
+  "slug": "corporate_yawamin_ver3",
+  "name": "Corporate Yawamin ver3",
+  "description": "Corporate Yawamin ver3 (コーポレートやわ明 ver3) — SIL OFL soft Japanese Mincho logo font by LOGOTYPE.JP",
+  "homepage": "https://logotype.jp/corp-yawamin.html",
+  "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://logotype.jp/corp-yawamin.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Corporate-Yawamin-ver3.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2022/10/Corporate-Yawamin-ver3.zip"
+      ],
+      "sha256": "a865d3677b06d4e56ab41aaece94719c350cf73bc18c8e5a6459e942b213240b",
+      "file_size": 3571903,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "コーポレートやわ明 ver3 Medium",
+      "styles": [
+        {
+          "family_name": "コーポレートやわ明 ver3 Medium",
+          "type": "Regular",
+          "full_name": "Corporate Yawamin ver3",
+          "post_script_name": "Corporate-Yawamin-ver3",
+          "version": "12.000;FEAKit 1.0",
+          "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Corporate-Yawamin-ver3.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

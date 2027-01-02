@@ -1,0 +1,96 @@
+{
+  "slug": "genei_latin",
+  "name": "GenEi Latin",
+  "description": "GenEi Latin (GenEi LateGo / LateMin) — SIL OFL Latin serif and sans-serif families by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2014-2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiLatin-Separate_v2.1.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiLatin-Separate_v2.1.zip"
+      ],
+      "sha256": "2e0bf6f454b10fd668fe420ef947b7e6a46284f728baa66501b7b6107ac68279",
+      "file_size": 19833900,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi LateGo P v2",
+      "styles": [
+        {
+          "family_name": "GenEi LateGo P v2",
+          "type": "Medium",
+          "full_name": "GenEi LateGo P v2 Medium",
+          "post_script_name": "GenEiLateGoP_v2",
+          "version": "2.1;Original Version 1.004",
+          "copyright": "Copyright (c) 2014-2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiLateGoP_v2.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GenEi LateGo v2",
+      "styles": [
+        {
+          "family_name": "GenEi LateGo v2",
+          "type": "Medium",
+          "full_name": "GenEi LateGo v2 Medium",
+          "post_script_name": "GenEiLateGo_v2",
+          "version": "2.1;Original Version 1.004",
+          "copyright": "Copyright (c) 2014-2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiLateGoN_v2.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GenEi LateMin P v2",
+      "styles": [
+        {
+          "family_name": "GenEi LateMin P v2",
+          "type": "Medium",
+          "full_name": "GenEi LateMin P v2 Medium",
+          "post_script_name": "GenEiLateMinP_v2",
+          "version": "2.1;Original Version 1.004",
+          "copyright": "Copyright (c) 2014-2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiLateMinP_v2.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GenEi LateMin v2",
+      "styles": [
+        {
+          "family_name": "GenEi LateMin v2",
+          "type": "Medium",
+          "full_name": "GenEi LateMin v2 Medium",
+          "post_script_name": "GenEiLateMin_v2",
+          "version": "2.1;Original Version 1.004",
+          "copyright": "Copyright (c) 2014-2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright © 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiLateMinN_v2.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}
