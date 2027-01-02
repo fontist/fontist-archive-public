@@ -1,0 +1,86 @@
+{
+  "slug": "genei_mono_gothic",
+  "name": "GenEi Mono Gothic",
+  "description": "GenEi Mono Gothic and GenEi Mono Code — SIL OFL monospaced Japanese typefaces by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2020, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. |Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). Copyright (c) 2015, Google Inc.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiMonoGothic_v1.0.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiMonoGothic_v1.0.zip"
+      ],
+      "sha256": "aa2bfa4c6084e313e7d474093db6e595e142f9bb1520947e838f1ef985b4a573",
+      "file_size": 11490195,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Mono Code",
+      "styles": [
+        {
+          "family_name": "GenEi Mono Code",
+          "type": "Bold",
+          "full_name": "GenEi Mono Code Bold",
+          "post_script_name": "GenEi-Mono-Code-Bold",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2020, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. |Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiMonoCode-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "GenEi Mono Code",
+          "type": "Regular",
+          "full_name": "GenEi Mono Code Regular",
+          "post_script_name": "GenEi-Mono-Code-Regular",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2020, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. |Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiMonoCode-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GenEi Mono Gothic",
+      "styles": [
+        {
+          "family_name": "GenEi Mono Gothic",
+          "type": "Bold",
+          "full_name": "GenEi Mono Gothic Bold",
+          "post_script_name": "GenEi-Mono-Gothic-Bold",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2020, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. |Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiMonoGothic-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        },
+        {
+          "family_name": "GenEi Mono Gothic",
+          "type": "Regular",
+          "full_name": "GenEi Mono Gothic Regular",
+          "post_script_name": "GenEi-Mono-Gothic-Regular",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2020, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. |Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiMonoGothic-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

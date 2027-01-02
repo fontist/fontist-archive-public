@@ -1,0 +1,42 @@
+{
+  "slug": "genei_nu_gothic_eb",
+  "name": "GenEi Nu Gothic EB",
+  "description": "GenEi Nu Gothic EB — SIL OFL extra-bold Japanese Gothic typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright  (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiNuGothic-EB_v1.1.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiNuGothic-EB_v1.1.zip"
+      ],
+      "sha256": "ad74ca707906276d5e11e3ccb053a0cc72abafc29c5b1788715f4e2efaa21b4d",
+      "file_size": 4579845,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Nu Gothic EB",
+      "styles": [
+        {
+          "family_name": "GenEi Nu Gothic EB",
+          "type": "Regular",
+          "full_name": "GenEi Nu Gothic EB",
+          "post_script_name": "GenEiNuGothic-EB",
+          "version": "1.00",
+          "copyright": "Copyright (c) 2018, o_tamon, with Reserved Font Name 'GenEi'. | Copyright  (c) 2014, 2015 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (C) FONT 910 | Copyright (c) 2003-2012, Philipp H. Poll | Copyright (c) 2008-2014, Classical Letter Project | Copyright 2013 Google Inc. | Font Awesome",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiNuGothic-EB.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

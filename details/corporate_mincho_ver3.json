@@ -1,0 +1,42 @@
+{
+  "slug": "corporate_mincho_ver3",
+  "name": "Corporate Mincho ver3",
+  "description": "Corporate Mincho ver3 (コーポレート明朝 ver3) — SIL OFL Japanese Mincho logo font by LOGOTYPE.JP",
+  "homepage": "https://logotype.jp/osusume-font-corpmin.html",
+  "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://logotype.jp/osusume-font-corpmin.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Corporate-Mincho-ver3.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2022/10/Corporate-Mincho-ver3.zip"
+      ],
+      "sha256": "3cf0fbf3fb072e53e51b10a4264adc99c2ad2640a64d1ef3c88a0cb8df7b0b8a",
+      "file_size": 3032633,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "コーポレート明朝 ver3 Medium",
+      "styles": [
+        {
+          "family_name": "コーポレート明朝 ver3 Medium",
+          "type": "Regular",
+          "full_name": "Corporate Mincho ver3",
+          "post_script_name": "Corporate-Mincho-ver3",
+          "version": "12.000;FEAKit 1.0",
+          "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Corporate-Mincho-ver3.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

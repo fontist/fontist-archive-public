@@ -1,0 +1,42 @@
+{
+  "slug": "honoka_shin_antique_maru",
+  "name": "Honoka Shin Antique Maru",
+  "description": "Honoka Shin Antique-Maru (ほのか新アンティーク丸) — SIL OFL Japanese Antique font",
+  "homepage": "https://font.gloomy.jp/honoka-antique-maru-dl.html",
+  "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://font.gloomy.jp/honoka-antique-maru-dl.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "antique-maru2-1.zip": {
+      "urls": [
+        "https://font.gloomy.jp/dl-font-s5a4ik5w/antique-maru2-1.zip"
+      ],
+      "sha256": "c491706258017292035bd39f9e0312a03017ade76ae85ac271fc380a6f8b67ab",
+      "file_size": 3122048,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "ほのか新アンティーク丸",
+      "styles": [
+        {
+          "family_name": "ほのか新アンティーク丸",
+          "type": "Regular",
+          "full_name": "Honoka Shin Antique-Maru R",
+          "post_script_name": "Honoka-Shin-Antique-Maru_R",
+          "version": "2.110;FEAKit 1.0",
+          "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Honoka-Shin-Antique-Maru_R.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

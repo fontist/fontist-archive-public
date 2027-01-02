@@ -1,0 +1,41 @@
+{
+  "slug": "semamoji_kana",
+  "name": "Semamoji Kana",
+  "description": "Semamoji (kana) — free Japanese kana display font by LOGOTYPE.JP (M+ derived Latin glyphs)",
+  "homepage": "https://logotype.jp/semamoji.html",
+  "copyright": "[M+] Copyright 2015 M+ FONTS PROJECT [KANA] LOGOTYPE.JP",
+  "spdx_license": "LicenseRef-semamoji-license",
+  "license_url": "https://logotype.jp/semamoji.html",
+  "redistributable": false,
+  "source_format": "zip",
+  "resources": {
+    "semamojittf.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2020/04/semamojittf.zip"
+      ],
+      "sha256": "039bb008c4686dc89ce78d0622deb9a3364dfab978cf196e1e6a29edd277fdcb",
+      "file_size": 35175,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Semamoji (kana) Bold",
+      "styles": [
+        {
+          "family_name": "Semamoji (kana) Bold",
+          "type": "Regular",
+          "full_name": "Semamoji kana Bold",
+          "post_script_name": "Semamojikana-Bold",
+          "version": "1.000",
+          "copyright": "[M+] Copyright 2015 M+ FONTS PROJECT [KANA] LOGOTYPE.JP",
+          "font": "Semamojikana-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

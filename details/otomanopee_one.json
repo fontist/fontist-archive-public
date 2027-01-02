@@ -1,0 +1,42 @@
+{
+  "slug": "otomanopee_one",
+  "name": "Otomanopee One",
+  "description": "Otomanopee One (オとマのペ) — SIL OFL Japanese display typeface by Gutenberg Labo",
+  "homepage": "https://github.com/Gutenberg-Labo/Otomanopee",
+  "copyright": "Copyright 2020 The Otomanopee Project Authors (https://github.com/Gutenberg-Labo), all rights reserved.",
+  "spdx_license": "OFL-1.1-no-RFN",
+  "license_url": "https://github.com/Gutenberg-Labo/Otomanopee/blob/master/OFL.txt",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Otomanopee-c0b4e60c.zip": {
+      "urls": [
+        "https://github.com/Gutenberg-Labo/Otomanopee/archive/c0b4e60c50c5df2898e758f03beb9c636540abb1.zip"
+      ],
+      "sha256": "5da021cb6f18fdcc675d8680bf89ae902c715cc1d904e2a099cfff48b157b1b5",
+      "file_size": 2111077,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Otomanopee One",
+      "styles": [
+        {
+          "family_name": "Otomanopee One",
+          "type": "Regular",
+          "full_name": "Otomanopee One Regular",
+          "post_script_name": "OtomanopeeOne-Regular",
+          "version": "3.007",
+          "copyright": "Copyright 2020 The Otomanopee Project Authors (https://github.com/Gutenberg-Labo), all rights reserved.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org/",
+          "font": "OtomanopeeOne-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

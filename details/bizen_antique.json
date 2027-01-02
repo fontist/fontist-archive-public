@@ -1,0 +1,42 @@
+{
+  "slug": "bizen_antique",
+  "name": "BIZen Antique",
+  "description": "BIZen Antique — SIL OFL Japanese Antique typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2022, o_tamon, with Reserved Font Name 'GenEi' and '源暎'. | Copyright(c) 2019 Morisawa Inc. All rights reserved. | Copyright (c) 2021 The Zen Antique Project Authors (https://github.com/googlefonts/zen-antique)",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "BIZenAntique.zip": {
+      "urls": [
+        "https://okoneya.jp/font/BIZenAntique.zip"
+      ],
+      "sha256": "ea15f1bf950f0588d6a8617b56b241b09323b93215d03e4526112e4825e25b5d",
+      "file_size": 4190294,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "BIZen Antique",
+      "styles": [
+        {
+          "family_name": "BIZen Antique",
+          "type": "Bold",
+          "full_name": "BIZen Antique Bold",
+          "post_script_name": "BIZenAntique-Bold",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2022, o_tamon, with Reserved Font Name 'GenEi' and '源暎'. | Copyright(c) 2019 Morisawa Inc. All rights reserved. | Copyright (c) 2021 The Zen Antique Project Authors (https://github.com/googlefonts/zen-antique)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "BIZenAntique-Bold.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "relief_singleline",
+  "name": "Relief SingleLine",
+  "description": "Relief SingleLine — SIL OFL single-line and outline display fonts by isdat",
+  "homepage": "https://github.com/isdat-type/Relief-SingleLine",
+  "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+  "spdx_license": "OFL-1.1-no-RFN",
+  "license_url": "https://github.com/isdat-type/Relief-SingleLine/blob/main/OFL.txt",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Relief-SingleLine-01dfc577.zip": {
+      "urls": [
+        "https://github.com/isdat-type/Relief-SingleLine/archive/01dfc5779ec1e9e4b288d96c6c96c23bfccbaf9d.zip"
+      ],
+      "sha256": "8dca71e2fb724d0f22e287838612a7a98612a69dc8606c5edd13f2dde9c61bed",
+      "file_size": 10390270
+    }
+  },
+  "fonts": [
+    {
+      "name": "Relief SingleLine CAD",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine CAD",
+          "type": "Regular",
+          "full_name": "Relief SingleLine CAD Regular",
+          "post_script_name": "ReliefSingleLineCAD-Regular",
+          "version": "2.000",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLineCAD-Regular.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief SingleLine Ornament",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine Ornament",
+          "type": "Regular",
+          "full_name": "Relief SingleLine Ornament Reg",
+          "post_script_name": "ReliefSingleLineOrnament-Regular",
+          "version": "1.000",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLine-Ornament.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief SingleLine Ornament Outline",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine Ornament Outline",
+          "type": "Regular",
+          "full_name": "Relief SingleLine Ornament Outline Regular",
+          "post_script_name": "ReliefSingleLineOrnamentOutline-Regular",
+          "version": "1.000;FEAKit 1.0",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLineOrnamentOutline-Regular.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief SingleLine Ornament Regular",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine Ornament Regular",
+          "type": "Regular",
+          "full_name": "Relief SingleLine Ornament Regular",
+          "post_script_name": "ReliefSingleLineOrnament-Regular",
+          "version": "1.000;hotconv 1.0.117;makeotfexe 2.5.65602 DEVELOPMENT",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLineOTF-SVGOrnament-Regular.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief SingleLine OTF-SVG Regular",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine OTF-SVG Regular",
+          "type": "Regular",
+          "full_name": "Relief SingleLine OTF-SVG Regular",
+          "post_script_name": "ReliefSingleLineOTF-SVG-Regular",
+          "version": "2.000;hotconv 1.0.109;makeotfexe 2.5.65596 DEVELOPMENT",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLineOTF-SVG-Regular.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relief SingleLine Outline",
+      "styles": [
+        {
+          "family_name": "Relief SingleLine Outline",
+          "type": "Regular",
+          "full_name": "Relief SingleLine Outline Regular",
+          "post_script_name": "ReliefSingleLineOutline-Regular",
+          "version": "2.000;Glyphs 3.3.1 (3343)",
+          "copyright": "Copyright 2021 The Relief SingleLine Project Authors (https://github.com/isdat-type/Relief-SingleLine)",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "font": "ReliefSingleLineOutline-Regular.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

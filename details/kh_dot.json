@@ -1,0 +1,294 @@
+{
+  "slug": "kh_dot",
+  "name": "KH Dot",
+  "description": "KH Dot Font — SIL OFL dot-matrix TrueType fonts by Keitarou Hiraki",
+  "homepage": "http://jikasei.me/font/kh-dotfont/",
+  "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+  "spdx_license": "OFL-1.1-no-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "khdotfont-20150527.zip": {
+      "urls": [
+        "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8546/khdotfont-20150527.zip"
+      ],
+      "sha256": "51b3798dd66a6a17905fbad58745cef5f2c2547dde1ee9c0a971536db724a04b",
+      "file_size": 10578266,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "KH Dot Akihabara 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Akihabara 16",
+          "type": "Regular",
+          "full_name": "KH Dot Akihabara 16",
+          "post_script_name": "KH-Dot-Akihabara-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Akihabara-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Dougenzaka 12",
+      "styles": [
+        {
+          "family_name": "KH Dot Dougenzaka 12",
+          "type": "Regular",
+          "full_name": "KH Dot Dougenzaka 12",
+          "post_script_name": "KH-Dot-Dougenzaka-12",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Dougenzaka-12.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Dougenzaka 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Dougenzaka 16",
+          "type": "Regular",
+          "full_name": "KH Dot Dougenzaka 16",
+          "post_script_name": "KH-Dot-Dougenzaka-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Dougenzaka-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Hatcyoubori 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Hatcyoubori 16",
+          "type": "Regular",
+          "full_name": "KH Dot Hatcyoubori 16",
+          "post_script_name": "KH-Dot-Hatcyoubori-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Hatchoubori-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Hibiya 24",
+      "styles": [
+        {
+          "family_name": "KH Dot Hibiya 24",
+          "type": "Regular",
+          "full_name": "KH Dot Hibiya 24",
+          "post_script_name": "KH-Dot-Hibiya-24",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Hibiya-24.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Hibiya 32",
+      "styles": [
+        {
+          "family_name": "KH Dot Hibiya 32",
+          "type": "Regular",
+          "full_name": "KH Dot Hibiya 32",
+          "post_script_name": "KH-Dot-Hibiya-32",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Hibiya-32.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kabutochou 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Kabutochou 16",
+          "type": "Regular",
+          "full_name": "KH Dot Kabutochou 16",
+          "post_script_name": "KH-Dot-Kabutochou-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kabutochou-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot kagurazaka 12",
+      "styles": [
+        {
+          "family_name": "KH Dot kagurazaka 12",
+          "type": "Regular",
+          "full_name": "KH Dot kagurazaka 12",
+          "post_script_name": "KH-Dot-kagurazaka-12",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kagurazaka-12.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot kagurazaka 16",
+      "styles": [
+        {
+          "family_name": "KH Dot kagurazaka 16",
+          "type": "Regular",
+          "full_name": "KH Dot kagurazaka 16",
+          "post_script_name": "KH-Dot-kagurazaka-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kagurazaka-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kodenmachou 12",
+      "styles": [
+        {
+          "family_name": "KH Dot Kodenmachou 12",
+          "type": "Regular",
+          "full_name": "KH Dot Kodenmachou 12",
+          "post_script_name": "KH-Dot-Kodenmachou-12",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kodenmachou-12.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kodenmachou 12 Ki",
+      "styles": [
+        {
+          "family_name": "KH Dot Kodenmachou 12 Ki",
+          "type": "Regular",
+          "full_name": "KH Dot Kodenmachou 12 Ki",
+          "post_script_name": "KH-Dot-Kodenmachou-12-Ki",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kodenmachou-12-Ki.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kodenmachou 12 Ko",
+      "styles": [
+        {
+          "family_name": "KH Dot Kodenmachou 12 Ko",
+          "type": "Regular",
+          "full_name": "KH Dot Kodenmachou 12 Ko",
+          "post_script_name": "KH-Dot-Kodenmachou-12-Ko",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kodenmachou-12-Ko.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kodenmachou 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Kodenmachou 16",
+          "type": "Regular",
+          "full_name": "KH Dot Kodenmachou 16",
+          "post_script_name": "KH-Dot-Kodenmachou-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kodenmachou-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Kodenmachou 16 Ki",
+      "styles": [
+        {
+          "family_name": "KH Dot Kodenmachou 16 Ki",
+          "type": "Regular",
+          "full_name": "KH Dot Kodenmachou 16 Ki",
+          "post_script_name": "KH-Dot-Kodenmachou-16-Ki",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Kodenmachou-16-Ki.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "KH Dot Ningyouchou 16",
+      "styles": [
+        {
+          "family_name": "KH Dot Ningyouchou 16",
+          "type": "Regular",
+          "full_name": "KH Dot Ningyouchou 16",
+          "post_script_name": "KH-Dot-Ningyouchou-16",
+          "version": "1.00.20150527",
+          "copyright": "Copyright (c) Keitarou Hiraki, Font Silo. 1990-2015",
+          "description": "This Font Software is licensed under the SIL Open Font Lisence Version 1.1. This Font Software is distributed on an AS IS BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.",
+          "font": "KH-Dot-Ningyouchou-16.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

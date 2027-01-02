@@ -1,0 +1,42 @@
+{
+  "slug": "corporate_logo_rounded_ver3",
+  "name": "Corporate Logo Rounded ver3",
+  "description": "Corporate Logo Rounded ver3 (コーポレート・ロゴ（ラウンド）ver3) — SIL OFL rounded logo font by LOGOTYPE.JP",
+  "homepage": "https://logotype.jp/font-corpmaru.html",
+  "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://logotype.jp/font-corpmaru.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Corporate-Logo-Rounded-Bold-ver3.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2022/10/Corporate-Logo-Rounded-Bold-ver3.zip"
+      ],
+      "sha256": "8146e09adb21515cddd9c1f783c91fb029480844bcbdcf051a3d6ac35b99751d",
+      "file_size": 2975457,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "コーポレート・ロゴ（ラウンド）ver3 Bold",
+      "styles": [
+        {
+          "family_name": "コーポレート・ロゴ（ラウンド）ver3 Bold",
+          "type": "Regular",
+          "full_name": "Corporate Logo Rounded Bold ver3",
+          "post_script_name": "Corporate-Logo-Rounded-Bold-ver3",
+          "version": "12.001;FEAKit 1.0",
+          "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Corporate-Logo-Rounded-Bold-ver3.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "genei_pople",
+  "name": "GenEi POPle",
+  "description": "GenEi POPle — SIL OFL Japanese POP Gothic typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2022-2023, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2020, FONTDASU | Copyright (c) 2022, LINE.(https://seed.line.me/). | Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). | \tCopyright (c) 2017, Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (c) 2015, Google Inc.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiPOPle_v1.0.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiPOPle_v1.0.zip"
+      ],
+      "sha256": "ed10a28fc517c7f375a65590a62b740cc291844da51459ce768e5be9dc8edc65",
+      "file_size": 3917474,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi POPle Black",
+      "styles": [
+        {
+          "family_name": "GenEi POPle Black",
+          "type": "Regular",
+          "full_name": "GenEi POPle Black",
+          "post_script_name": "GenEiPOPle-Bk",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2022-2023, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2020, FONTDASU | Copyright (c) 2022, LINE.(https://seed.line.me/). | Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). | \tCopyright (c) 2017, Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiPOPle-Bk.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GenEi POPle Pw Black",
+      "styles": [
+        {
+          "family_name": "GenEi POPle Pw Black",
+          "type": "Regular",
+          "full_name": "GenEi POPle Pw Black",
+          "post_script_name": "GenEiPOPlePw-Bk",
+          "version": "1.0",
+          "copyright": "Copyright (c) 2022-2023, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2020, FONTDASU | Copyright (c) 2022, LINE.(https://seed.line.me/). | Copyright (c) 2014, Indian Type Foundry (info@indiantypefoundry.com). | \tCopyright (c) 2017, Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Copyright (c) 2015, Google Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiPOPlePw-Bk.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

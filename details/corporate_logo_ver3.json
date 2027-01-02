@@ -1,0 +1,68 @@
+{
+  "slug": "corporate_logo_ver3",
+  "name": "Corporate Logo ver3",
+  "description": "Corporate Logo ver3 (コーポレート・ロゴ ver3) — SIL OFL Japanese logo fonts by LOGOTYPE.JP",
+  "homepage": "https://logotype.jp/corporate-logo-font-dl.html",
+  "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://logotype.jp/corporate-logo-font-dl.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "Corporate-Logo-Bold-ver3.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2022/10/Corporate-Logo-Bold-ver3.zip"
+      ],
+      "sha256": "0c964fd694a993505c0245012b1aa8e9ec0c24b765e27c548a13a8365bbac784",
+      "file_size": 2396785,
+      "format": "otf"
+    },
+    "Corporate-Logo-Medium-ver3.zip": {
+      "urls": [
+        "https://logotype.jp/wp-content/uploads/2022/10/Corporate-Logo-Medium-ver3.zip"
+      ],
+      "sha256": "e81c3286e7a58c4c01245b88cef3bd9f5a4675da12cd29f09f3953ba6ef8431a",
+      "file_size": 2350136,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "コーポレート・ロゴ ver3 Bold",
+      "styles": [
+        {
+          "family_name": "コーポレート・ロゴ ver3 Bold",
+          "type": "Regular",
+          "full_name": "Corporate Logo Bold ver3",
+          "post_script_name": "Corporate-Logo-Bold-ver3",
+          "version": "12.001;FEAKit 1.0",
+          "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Corporate-Logo-Bold-ver3.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "コーポレート・ロゴ ver3 Medium",
+      "styles": [
+        {
+          "family_name": "コーポレート・ロゴ ver3 Medium",
+          "type": "Regular",
+          "full_name": "Corporate Logo Medium  ver3",
+          "post_script_name": "Corporate-Logo-Medium-ver3",
+          "version": "12.001;FEAKit 1.0",
+          "copyright": "[KANA_main] LOGOTYPE.JP [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Corporate-Logo-Medium-ver3.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

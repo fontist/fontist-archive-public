@@ -1,0 +1,42 @@
+{
+  "slug": "honoka_shin_antique_kaku",
+  "name": "Honoka Shin Antique Kaku",
+  "description": "Honoka Shin Antique-Kaku (ほのか新アンティーク角) — SIL OFL Japanese Antique font",
+  "homepage": "https://font.gloomy.jp/honoka-antique-kaku-dl.html",
+  "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://font.gloomy.jp/honoka-antique-kaku-dl.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "antique-kaku2-1.zip": {
+      "urls": [
+        "https://font.gloomy.jp/dl-font-s5a4ik5w/antique-kaku2-1.zip"
+      ],
+      "sha256": "3b03b676efd1e72ab1c8ace80b7e0dd573036e5594bcc4f53f692f220392b7a7",
+      "file_size": 2345482,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "ほのか新アンティーク角 Medium",
+      "styles": [
+        {
+          "family_name": "ほのか新アンティーク角 Medium",
+          "type": "Regular",
+          "full_name": "Honoka Shin Antique-Kaku M",
+          "post_script_name": "Honoka-Shin-Antique-Kaku_M",
+          "version": "2.110;FEAKit 1.0",
+          "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Honoka-Shin-Antique-Kaku_M.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

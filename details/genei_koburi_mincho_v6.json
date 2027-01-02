@@ -1,0 +1,42 @@
+{
+  "slug": "genei_koburi_mincho_v6",
+  "name": "GenEi Koburi Mincho v6",
+  "description": "GenEi Koburi Mincho v6 — SIL OFL Japanese Mincho typeface by o_tamon (okoneya.jp)",
+  "homepage": "https://okoneya.jp/font/download.html",
+  "copyright": "Copyright (c) 2017-2019, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Linux Libertine by Philipp H. Poll | Gutenberg Labo | Google Inc. | Fonticons, Inc.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://scripts.sil.org/OFL",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "GenEiKoburiMin_v6.1.zip": {
+      "urls": [
+        "https://okoneya.jp/font/GenEiKoburiMin_v6.1.zip"
+      ],
+      "sha256": "b17d4def22c048e704955912423c7bac8a03a3dbf1acaa722f254a7e9ece148a",
+      "file_size": 5053229,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "GenEi Koburi Mincho v6",
+      "styles": [
+        {
+          "family_name": "GenEi Koburi Mincho v6",
+          "type": "Regular",
+          "full_name": "GenEi Koburi Mincho v6 Regular",
+          "post_script_name": "GenEiKoburiMin6-R",
+          "version": "6.1",
+          "copyright": "Copyright (c) 2017-2019, o_tamon, with Reserved Font Name 'GenEi'. | Copyright (c) 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. | Linux Libertine by Philipp H. Poll | Gutenberg Labo | Google Inc. | Fonticons, Inc.",
+          "description": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an 'AS IS' BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "font": "GenEiKoburiMin6-R.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

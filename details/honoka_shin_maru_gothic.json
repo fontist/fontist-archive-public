@@ -1,0 +1,42 @@
+{
+  "slug": "honoka_shin_maru_gothic",
+  "name": "Honoka Shin Maru Gothic",
+  "description": "Honoka Shin Maru-Gothic (ほのか新丸ゴシック) — SIL OFL Japanese rounded Gothic font",
+  "homepage": "https://font.gloomy.jp/honoka-maru-gothic-dl.html",
+  "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "spdx_license": "OFL-1.1-RFN",
+  "license_url": "https://font.gloomy.jp/honoka-maru-gothic-dl.html",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "honoka-marugo2-1.zip": {
+      "urls": [
+        "https://font.gloomy.jp/dl-font-s5a4ik5w/honoka-marugo2-1.zip"
+      ],
+      "sha256": "c476b6583ef82f3e58dcac42b3459606986503f46daf5e565e5051ab87b37bd8",
+      "file_size": 3136018,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "ほのか新丸ゴシック",
+      "styles": [
+        {
+          "family_name": "ほのか新丸ゴシック",
+          "type": "Regular",
+          "full_name": "Honoka Shin Maru-Gothic R",
+          "post_script_name": "Honoka-Shin-Maru-Gothic_R",
+          "version": "2.110;FEAKit 1.0",
+          "copyright": "[Kana] HONOKA Project [Source Han Sans] © 2014-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+          "description": "SIL Open Font License 1.1",
+          "font": "Honoka-Shin-Maru-Gothic_R.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

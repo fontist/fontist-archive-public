@@ -1,0 +1,41 @@
+{
+  "slug": "ms33558",
+  "name": "MS33558",
+  "description": "MS33558C: the US military stencil lettering standard (MIL-STD-33558) as a typeface, by Flanker.",
+  "homepage": "https://www.studiodilena.com/en/2573.html",
+  "spdx_license": "CC-BY-ND-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "MS33558C.zip": {
+      "urls": [
+        "https://www.studiodilena.com/wp-content/uploads/2020/10/MS33558C.zip",
+        "https://web.archive.org/web/20260228033217/https://www.studiodilena.com/wp-content/uploads/2020/10/MS33558C.zip"
+      ],
+      "sha256": "6b0ba49bfa4268bb305eba18510a3c6a412913e4416ffd99294315695f6ec892",
+      "file_size": 18676,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "MS33558",
+      "styles": [
+        {
+          "family_name": "MS33558",
+          "type": "Regular",
+          "full_name": "MS33558",
+          "post_script_name": "MS33558",
+          "version": "1.100",
+          "copyright": "Copyright (c) 2020 by Flanker. All rights reserved.",
+          "font": "MS33558C.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

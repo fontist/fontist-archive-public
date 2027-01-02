@@ -1,0 +1,58 @@
+{
+  "slug": "open_gorton",
+  "name": "Open Gorton",
+  "description": "Open source font for the keycap designer community",
+  "homepage": "https://github.com/dakotafelder/open-gorton",
+  "spdx_license": "MIT",
+  "license_url": "https://github.com/dakotafelder/open-gorton/blob/master/LICENSE",
+  "redistributable": true,
+  "source_format": "otf",
+  "resources": {
+    "OpenGorton-Regular.otf": {
+      "urls": [
+        "https://raw.githubusercontent.com/dakotafelder/open-gorton/master/OpenGorton-Regular.otf"
+      ],
+      "sha256": "ff61c9fd236f8f4cd28679a23bee86ab921149c04371fbae8924115ac8226624",
+      "file_size": 8828,
+      "format": "otf"
+    },
+    "OpenGorton-Bold.otf": {
+      "urls": [
+        "https://raw.githubusercontent.com/dakotafelder/open-gorton/master/OpenGorton-Bold.otf"
+      ],
+      "sha256": "8223eb022d04f95397912d38fe1e6e4012ea226087e03955951b672e0641bf27",
+      "file_size": 8908,
+      "format": "otf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "Open Gorton",
+      "styles": [
+        {
+          "family_name": "Open Gorton",
+          "type": "Regular",
+          "full_name": "Open Gorton Regular",
+          "post_script_name": "OpenGorton-Regular",
+          "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+          "font": "OpenGorton-Regular.otf",
+          "formats": [
+            "otf"
+          ]
+        },
+        {
+          "family_name": "Open Gorton",
+          "type": "Bold",
+          "full_name": "Open Gorton Bold",
+          "post_script_name": "OpenGorton-Bold",
+          "version": "1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+          "font": "OpenGorton-Bold.otf",
+          "formats": [
+            "otf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}

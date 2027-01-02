@@ -1,0 +1,40 @@
+{
+  "slug": "metfont",
+  "name": "MetFont",
+  "description": "WeatherFont: 541 WMO/ICAO meteorological symbols in the Unicode private use area (U+E000-E7FF), by Ribose for the OGC MetOcean DWG. The release archive also carries COLRv1/v2 and WOFF2 variants.",
+  "homepage": "https://www.metfont.org",
+  "spdx_license": "CC-BY-3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "redistributable": true,
+  "source_format": "zip",
+  "resources": {
+    "MetFont-v1.0.1.zip": {
+      "urls": [
+        "https://github.com/MetFont/metfont/releases/download/v1.0.1/MetFont-v1.0.1.zip"
+      ],
+      "sha256": "b6a438cb53c620bcc2d0461c0c69a2b15b81ece62c3cff4e64f0dc7242cc5d5e",
+      "file_size": 448145,
+      "format": "ttf"
+    }
+  },
+  "fonts": [
+    {
+      "name": "WeatherFont",
+      "styles": [
+        {
+          "family_name": "WeatherFont",
+          "type": "Regular",
+          "full_name": "WeatherFont Regular",
+          "post_script_name": "WeatherFont-Regular",
+          "version": "main",
+          "copyright": "WeatherFont (c) 2013-2024 OGC MetOcean DWG. CC-BY-3.0",
+          "font": "MetFont-glyf.ttf",
+          "formats": [
+            "ttf"
+          ]
+        }
+      ]
+    }
+  ],
+  "font_collections": []
+}
